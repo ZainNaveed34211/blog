@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="440" viewBox="0 0 984 440" role="img" aria-label="Line chart: median campaign clicks, start indexed to 100, dipping lowest in months 3 to 4, back above the start from month 5, about 111 by month 9">
+<rect width="984" height="440" fill="#ffffff"/>
+<g font-family="sans-serif">
+<text x="60" y="46" font-size="19" font-weight="700" fill="#111111">The normal shape of an SEO campaign: a dip before the climb</text>
+<text x="60" y="72" font-size="14" fill="rgba(0,0,0,0.55)">Median campaign clicks, start month indexed to 100 (SmartSites, campaigns started spring–summer 2025)</text>
+<line x1="90" y1="120" x2="90" y2="330" stroke="#e0e0e0" stroke-width="1"/>
+<line x1="90" y1="330" x2="924" y2="330" stroke="#e0e0e0" stroke-width="1"/>
+<text x="84" y="126" text-anchor="end" font-size="13" fill="rgba(0,0,0,0.55)">120</text>
+<text x="84" y="176" text-anchor="end" font-size="13" fill="rgba(0,0,0,0.55)">110</text>
+<text x="84" y="226" text-anchor="end" font-size="13" fill="rgba(0,0,0,0.55)">100</text>
+<text x="84" y="276" text-anchor="end" font-size="13" fill="rgba(0,0,0,0.55)">90</text>
+<text x="84" y="326" text-anchor="end" font-size="13" fill="rgba(0,0,0,0.55)">80</text>
+<line x1="90" y1="226" x2="924" y2="226" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="932" y="230" font-size="13" fill="rgba(0,0,0,0.55)">start = 100</text>
+<polyline points="90,226 173,236 256,251 340,261 423,256 507,231 590,211 673,196 756,181 840,171" fill="none" stroke="#0f766e" stroke-width="3"/>
+<circle cx="90" cy="226" r="5" fill="#0f766e"/>
+<circle cx="840" cy="171" r="5" fill="#0f766e"/>
+<text x="90" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#111111">100</text>
+<text x="840" y="151" text-anchor="middle" font-size="15" font-weight="700" fill="#111111">~111</text>
+<text x="381" y="292" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">lowest in months 3–4</text>
+<text x="90" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">Start</text>
+<text x="173" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">M1</text>
+<text x="256" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">M2</text>
+<text x="340" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">M3</text>
+<text x="423" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">M4</text>
+<text x="507" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">M5</text>
+<text x="590" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">M6</text>
+<text x="673" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">M7</text>
+<text x="756" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">M8</text>
+<text x="840" y="356" text-anchor="middle" font-size="13" fill="rgba(0,0,0,0.55)">M9</text>
+<text x="60" y="392" font-size="15" fill="#333333">Months 2–4 are the heavy lifting: pages rewritten, URLs cleaned up, profiles fixed.</text>
+<text x="60" y="416" font-size="15" fill="#333333">On a larger set of campaigns the median read 92 at month 3 and 109 at month 6.</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="300" viewBox="0 0 984 300" role="img" aria-label="Three boxes in a row: Crawling, Indexing, Serving, with arrows between them">
+<rect width="984" height="300" fill="#ffffff"/>
+<g font-family="sans-serif">
+<rect x="40" y="60" width="260" height="160" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+<text x="170" y="112" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#0f766e">1 · CRAWLING</text>
+<text x="170" y="148" text-anchor="middle" font-size="17" fill="#333333">Googlebot discovers</text>
+<text x="170" y="174" text-anchor="middle" font-size="17" fill="#333333">and fetches the page</text>
+<rect x="332" y="125" width="48" height="2" fill="#0f766e"/>
+<polygon points="380,117 396,126 380,135" fill="#0f766e"/>
+<rect x="412" y="60" width="260" height="160" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+<text x="542" y="112" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#0f766e">2 · INDEXING</text>
+<text x="542" y="148" text-anchor="middle" font-size="17" fill="#333333">Google analyses the page</text>
+<text x="542" y="174" text-anchor="middle" font-size="17" fill="#333333">and decides to keep it —</text>
+<text x="542" y="198" text-anchor="middle" font-size="17" fill="#333333">or not</text>
+<rect x="704" y="125" width="48" height="2" fill="#0f766e"/>
+<polygon points="752,117 768,126 752,135" fill="#0f766e"/>
+<rect x="784" y="60" width="160" height="160" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+<text x="864" y="112" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#0f766e">3 · SERVING</text>
+<text x="864" y="148" text-anchor="middle" font-size="17" fill="#333333">Google returns</text>
+<text x="864" y="174" text-anchor="middle" font-size="17" fill="#333333">the best pages</text>
+<text x="864" y="198" text-anchor="middle" font-size="17" fill="#333333">for each search</text>
+<text x="492" y="268" text-anchor="middle" font-size="14" fill="rgba(0,0,0,0.55)">A page must pass all three stages to appear in results. Indexing is not guaranteed at any stage.</text>
+</g>
+</svg>

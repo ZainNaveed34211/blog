@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="300" viewBox="0 0 984 300" role="img" aria-label="Three boxes in a row: Clock 1 Indexing, hours to days; Clock 2 Ranking, weeks to months; Clock 3 Leads, four to six months">
+<rect width="984" height="300" fill="#ffffff"/>
+<g font-family="sans-serif">
+<rect x="40" y="60" width="260" height="160" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+<text x="170" y="112" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#0f766e">CLOCK 1 · INDEXING</text>
+<text x="170" y="148" text-anchor="middle" font-size="17" fill="#333333">Google knows the page</text>
+<text x="170" y="174" text-anchor="middle" font-size="17" fill="#333333">exists</text>
+<text x="170" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#111111">Hours to days</text>
+<rect x="332" y="125" width="48" height="2" fill="#0f766e"/>
+<polygon points="380,117 396,126 380,135" fill="#0f766e"/>
+<rect x="412" y="60" width="260" height="160" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+<text x="542" y="112" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#0f766e">CLOCK 2 · RANKING</text>
+<text x="542" y="148" text-anchor="middle" font-size="17" fill="#333333">Google shows the page</text>
+<text x="542" y="174" text-anchor="middle" font-size="17" fill="#333333">for real searches</text>
+<text x="542" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#111111">Weeks to months</text>
+<rect x="704" y="125" width="48" height="2" fill="#0f766e"/>
+<polygon points="752,117 768,126 752,135" fill="#0f766e"/>
+<rect x="784" y="60" width="160" height="160" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
+<text x="864" y="112" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#0f766e">CLOCK 3 · LEADS</text>
+<text x="864" y="148" text-anchor="middle" font-size="17" fill="#333333">Search brings</text>
+<text x="864" y="174" text-anchor="middle" font-size="17" fill="#333333">customers</text>
+<text x="864" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#111111">4–6 months</text>
+<text x="492" y="262" text-anchor="middle" font-size="14" fill="rgba(0,0,0,0.55)">Each clock runs on its own time. Most guides quote only the third clock and hide the first two.</text>
+</g>
+</svg>

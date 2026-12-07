@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="520" viewBox="0 0 984 520" role="img" aria-label="Bar chart: click-through rate loss for the top-ranking page when an AI Overview appears, from minus 58 percent at position 1 to minus 19.4 percent at position 10">
+<rect width="984" height="520" fill="#ffffff"/>
+<g font-family="sans-serif">
+<text x="60" y="46" font-size="19" font-weight="700" fill="#111111">What an AI Overview costs the top-ranking page, by position</text>
+<text x="60" y="72" font-size="14" fill="rgba(0,0,0,0.55)">Change in click-through rate on queries with an AI Overview, December 2025 vs December 2023 (Ahrefs)</text>
+<line x1="60" y1="110" x2="924" y2="110" stroke="#e0e0e0" stroke-width="1"/>
+<text x="60" y="136" font-size="15" fill="#333333">Position 1</text>
+<rect x="180" y="122" width="580" height="26" fill="#0f766e"/>
+<text x="772" y="141" font-size="15" font-weight="700" fill="#111111">−58%</text>
+<text x="60" y="176" font-size="15" fill="#333333">Position 2</text>
+<rect x="180" y="162" width="508" height="26" fill="#0f766e"/>
+<text x="700" y="181" font-size="15" font-weight="700" fill="#111111">−50.8%</text>
+<text x="60" y="216" font-size="15" fill="#333333">Position 3</text>
+<rect x="180" y="202" width="464" height="26" fill="#0f766e"/>
+<text x="656" y="221" font-size="15" font-weight="700" fill="#111111">−46.4%</text>
+<text x="60" y="256" font-size="15" fill="#333333">Position 4</text>
+<rect x="180" y="242" width="388" height="26" fill="#0f766e"/>
+<text x="580" y="261" font-size="15" font-weight="700" fill="#111111">−38.8%</text>
+<text x="60" y="296" font-size="15" fill="#333333">Position 5</text>
+<rect x="180" y="282" width="326" height="26" fill="#0f766e"/>
+<text x="518" y="301" font-size="15" font-weight="700" fill="#111111">−32.6%</text>
+<text x="60" y="336" font-size="15" fill="#333333">Position 6</text>
+<rect x="180" y="322" width="305" height="26" fill="#0f766e"/>
+<text x="497" y="341" font-size="15" font-weight="700" fill="#111111">−30.5%</text>
+<text x="60" y="376" font-size="15" fill="#333333">Position 7</text>
+<rect x="180" y="362" width="297" height="26" fill="#0f766e"/>
+<text x="489" y="381" font-size="15" font-weight="700" fill="#111111">−29.7%</text>
+<text x="60" y="416" font-size="15" fill="#333333">Position 8</text>
+<rect x="180" y="402" width="288" height="26" fill="#0f766e"/>
+<text x="480" y="421" font-size="15" font-weight="700" fill="#111111">−28.8%</text>
+<text x="60" y="456" font-size="15" fill="#333333">Position 9</text>
+<rect x="180" y="442" width="297" height="26" fill="#0f766e"/>
+<text x="489" y="461" font-size="15" font-weight="700" fill="#111111">−29.7%</text>
+<text x="60" y="496" font-size="15" fill="#333333">Position 10</text>
+<rect x="180" y="482" width="194" height="26" fill="#0f766e"/>
+<text x="386" y="501" font-size="15" font-weight="700" fill="#111111">−19.4%</text>
+</g>
+</svg>

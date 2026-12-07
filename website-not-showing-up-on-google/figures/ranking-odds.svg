@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="420" viewBox="0 0 984 420" role="img" aria-label="Bar chart: 1.74 percent of one million random URLs reached Google's top 10 within a year; 6.11 percent of two million non-empty English URLs did">
+<rect width="984" height="420" fill="#ffffff"/>
+<g font-family="sans-serif">
+<text x="60" y="46" font-size="19" font-weight="700" fill="#111111">Share of new pages reaching Google&#8217;s top 10 within a year</text>
+<text x="60" y="72" font-size="14" fill="rgba(0,0,0,0.55)">Ahrefs 2025 ranking study (Patrick Stox, 15 May 2025)</text>
+<line x1="60" y1="110" x2="924" y2="110" stroke="#e0e0e0" stroke-width="1"/>
+<text x="60" y="136" font-size="15" fill="#333333">All random URLs (1 million)</text>
+<rect x="60" y="150" width="212" height="34" fill="#0f766e"/>
+<text x="286" y="173" font-size="17" font-weight="700" fill="#111111">1.74%</text>
+<text x="60" y="226" font-size="15" fill="#333333">Non-empty English URLs (2 million)</text>
+<rect x="60" y="240" width="746" height="34" fill="#0f766e"/>
+<text x="820" y="263" font-size="17" font-weight="700" fill="#111111">6.11%</text>
+<line x1="60" y1="300" x2="924" y2="300" stroke="#e0e0e0" stroke-width="1"/>
+<text x="60" y="330" font-size="15" fill="#333333">Of the pages that did reach the top 10, <tspan font-weight="700" fill="#111111">40.82%</tspan> got there within the first month.</text>
+<text x="60" y="358" font-size="15" fill="#333333"><tspan font-weight="700" fill="#111111">72.9%</tspan> of pages in Google&#8217;s top 10 are more than three years old; the average page at #1 is <tspan font-weight="700" fill="#111111">5 years old</tspan>.</text>
+<text x="60" y="396" font-size="13" fill="rgba(0,0,0,0.55)">Source: Ahrefs, &#8220;How Long Does It Take to Rank in Google&#8221; (2025). The 6.11% filter is the fairer figure — the 1.74% sample includes dead and empty pages.</text>
+</g>
+</svg>
