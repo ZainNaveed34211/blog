@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="374" viewBox="0 0 984 374" role="img" aria-label="Bar chart: 37.9 percent of URLs cited in Google AI Overviews ranked in Google&#x27;s top 10, against 28.6 percent for Perplexity and about 8 percent each for Gemini, Copilot and ChatGPT">
+<rect width="984" height="374" fill="#ffffff"/>
+<g font-family="sans-serif">
+<text x="60" y="46" font-size="19" font-weight="700" fill="#111111">Ranking is not citing</text>
+<text x="60" y="72" font-size="14" fill="rgba(0,0,0,0.55)">Share of cited URLs that also ranked in Google&#x27;s top 10 for the same question (Ahrefs)</text>
+<line x1="60" y1="92" x2="924" y2="92" stroke="#e0e0e0" stroke-width="1"/>
+<text x="60" y="136" font-size="15" fill="#333333">Google AI Overviews (Mar 2026)</text>
+<rect x="300" y="118" width="520" height="26" fill="#0f766e"/>
+<text x="832" y="136" font-size="15" font-weight="700" fill="#111111">37.9%</text>
+<text x="60" y="180" font-size="15" fill="#333333">Perplexity</text>
+<rect x="300" y="162" width="392" height="26" fill="#0f766e"/>
+<text x="704" y="180" font-size="15" font-weight="700" fill="#111111">28.6%</text>
+<text x="60" y="224" font-size="15" fill="#333333">Gemini</text>
+<rect x="300" y="206" width="118" height="26" fill="#0f766e"/>
+<text x="430" y="224" font-size="15" font-weight="700" fill="#111111">8.6%</text>
+<text x="60" y="268" font-size="15" fill="#333333">Copilot</text>
+<rect x="300" y="250" width="113" height="26" fill="#0f766e"/>
+<text x="425" y="268" font-size="15" font-weight="700" fill="#111111">8.2%</text>
+<text x="60" y="312" font-size="15" fill="#333333">ChatGPT (in-text citations)</text>
+<rect x="300" y="294" width="110" height="26" fill="#0f766e"/>
+<text x="422" y="312" font-size="15" font-weight="700" fill="#111111">8.0%</text>
+</g></svg>

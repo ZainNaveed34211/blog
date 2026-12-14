@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="330" viewBox="0 0 984 330" role="img" aria-label="Bar chart: in the GEO experiment, adding quotations raised visibility in the generated answer by 40.9 percent, statistics by 30.6 percent, fluency by 28 percent and citing sources by 27.5 percent">
+<rect width="984" height="330" fill="#ffffff"/>
+<g font-family="sans-serif">
+<text x="60" y="46" font-size="19" font-weight="700" fill="#111111">What the GEO experiment measured</text>
+<text x="60" y="72" font-size="14" fill="rgba(0,0,0,0.55)">Visibility gain inside an AI-written answer, by content edit (Aggarwal et al., GEO-bench)</text>
+<line x1="60" y1="92" x2="924" y2="92" stroke="#e0e0e0" stroke-width="1"/>
+<text x="60" y="136" font-size="15" fill="#333333">Add quotations</text>
+<rect x="300" y="118" width="520" height="26" fill="#0f766e"/>
+<text x="832" y="136" font-size="15" font-weight="700" fill="#111111">+40.9%</text>
+<text x="60" y="180" font-size="15" fill="#333333">Add statistics</text>
+<rect x="300" y="162" width="389" height="26" fill="#0f766e"/>
+<text x="701" y="180" font-size="15" font-weight="700" fill="#111111">+30.6%</text>
+<text x="60" y="224" font-size="15" fill="#333333">Improve fluency</text>
+<rect x="300" y="206" width="356" height="26" fill="#0f766e"/>
+<text x="668" y="224" font-size="15" font-weight="700" fill="#111111">+28.0%</text>
+<text x="60" y="268" font-size="15" fill="#333333">Cite sources</text>
+<rect x="300" y="250" width="350" height="26" fill="#0f766e"/>
+<text x="662" y="268" font-size="15" font-weight="700" fill="#111111">+27.5%</text>
+</g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="374" viewBox="0 0 984 374" role="img" aria-label="Bar chart: AI use for local recommendations rose from 6 percent in 2025 to 45 percent in 2026; 23 percent used AI in their most recent search, 2 percent relied on AI alone, and 88 percent check a recommendation before acting">
+<rect width="984" height="374" fill="#ffffff"/>
+<g font-family="sans-serif">
+<text x="60" y="46" font-size="19" font-weight="700" fill="#111111">AI went from fringe to third source in one year</text>
+<text x="60" y="72" font-size="14" fill="rgba(0,0,0,0.55)">Consumers who used AI tools for local business recommendations (BrightLocal, US adults)</text>
+<line x1="60" y1="92" x2="924" y2="92" stroke="#e0e0e0" stroke-width="1"/>
+<text x="60" y="136" font-size="15" fill="#333333">Used AI, past 12 months (2025)</text>
+<rect x="300" y="118" width="35" height="26" fill="#0f766e"/>
+<text x="347" y="136" font-size="15" font-weight="700" fill="#111111">6%</text>
+<text x="60" y="180" font-size="15" fill="#333333">Used AI, past 12 months (2026)</text>
+<rect x="300" y="162" width="266" height="26" fill="#0f766e"/>
+<text x="578" y="180" font-size="15" font-weight="700" fill="#111111">45%</text>
+<text x="60" y="224" font-size="15" fill="#333333">Used AI in most recent local search</text>
+<rect x="300" y="206" width="136" height="26" fill="#0f766e"/>
+<text x="448" y="224" font-size="15" font-weight="700" fill="#111111">23%</text>
+<text x="60" y="268" font-size="15" fill="#333333">Started latest search on AI only</text>
+<rect x="300" y="250" width="12" height="26" fill="#0f766e"/>
+<text x="324" y="268" font-size="15" font-weight="700" fill="#111111">2%</text>
+<text x="60" y="312" font-size="15" fill="#333333">Check an AI recommendation before acting</text>
+<rect x="300" y="294" width="520" height="26" fill="#0f766e"/>
+<text x="832" y="312" font-size="15" font-weight="700" fill="#111111">88%</text>
+</g></svg>
