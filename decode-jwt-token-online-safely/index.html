@@ -118,7 +118,7 @@ section.block{padding:52px 0 8px}
 .site-footer ul{list-style:none;margin:0;padding:0}.site-footer li{margin:8px 0}
 .site-footer a{color:#cbd5e1;text-decoration:none}.site-footer a:hover{color:var(--mint-light)}
 .site-footer .copyright{text-align:center;font-size:13px;color:#64748b;border-top:1px solid #1e293b;padding:20px 24px;margin:0}
-.ad-slot{text-align:center;max-width:100%;overflow:hidden;margin:20px auto;min-height:50px}
+
 @media(max-width:700px){.site-header nav{display:none!important}main{padding:0 16px}.layout{gap:28px}.article h1{font-size:34px}.cta{white-space:nowrap}}.hero{border-radius:0}.hero .wrap{max-width:100%!important;padding:48px 24px!important;box-sizing:border-box}*{box-sizing:border-box}img{max-width:100%}/* Ultra-lightweight SEO Blog Theme */
 :root{--ink:#111827;--body:#374151;--muted:#6b7280;--line:#e5e7eb;--bg:#f7f8f8;--accent:#0f766e}
 body{background:var(--bg)!important;color:var(--body)}
@@ -131,7 +131,7 @@ body{background:var(--bg)!important;color:var(--body)}
 .box,.side-box{border-radius:10px!important;box-shadow:none!important;padding:16px!important}
 .chips button{padding:7px 13px!important;font-size:13px!important}
 .article{max-width:none!important;padding:0!important}h1{font-size:34px!important}
-@media(min-width:1500px){.ad-rail{display:block!important}}
+
 @media(max-width:900px){.hero-grid,.hero,.layout-grid,.layout{grid-template-columns:1fr!important}.grid{grid-template-columns:1fr!important}.feat img{height:210px!important}aside,.sidebar{position:static!important}}
 .progress{position:fixed;top:0;left:0;height:3px;background:#0f766e;width:0;z-index:99}
 /* v6 reference proportions */
@@ -439,7 +439,7 @@ html,body{overflow-x:clip!important}
 <div class="layout"><article class="article">
 <p class="kicker">Tech Tools</p>
 <h1>Decode a JWT Token Online: Header, Claims and Expiry</h1><div class="share"><a href="https://twitter.com/intent/tweet" rel="noopener">Share</a><a href="https://www.linkedin.com/sharing/share-offsite/" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/sharer/sharer.php" rel="noopener">Facebook</a></div>
-<div class="ad-slot"><script>if(window.innerWidth>=760){document.write('<script>atOptions = {\'key\' : \'547dd19abd3ae3621c5064577f471107\',\'format\' : \'iframe\',\'height\' : 90,\'width\' : 728,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/547dd19abd3ae3621c5064577f471107"><\/script>')}</script><script>if(window.innerWidth<760){document.write('<script>atOptions = {\'key\' : \'ffc20cf37ea1c3955c1528db4af77c84\',\'format\' : \'iframe\',\'height\' : 50,\'width\' : 320,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/ffc20cf37ea1c3955c1528db4af77c84"><\/script>')}</script></div>
+
 <p class="deck">Anyone holding a JWT can read it — no secret key needed. Here is how to decode one, read every claim correctly, and avoid the one mistake that turns a debugging step into a security hole.</p>
 <p class="byline"><span class="avatar" aria-hidden="true">Z</span><span>By <b><a href="https://blog.kluzar.com/about/">Zain Naveed</a></b>, Kluzar<br>18 December 2026 &middot; 9-minute read</span></p>
 <img class="hero-img" src="/images/decode-jwt-token-online-safely.webp" alt="Article hero image" width="1200" height="630" fetchpriority="high"><p class="caption">Researched guide, updated when facts change. Sources are cited in the article.</p><nav class="contents" aria-label="Contents"><div class="label">Contents</div><ol><li><a href="#three-parts">What are the three parts of a JWT?</a></li><li><a href="#worked-example">A worked example: decoding a token by hand</a></li><li><a href="#claims">How do you read the claims: iss, sub, aud, exp, nbf, iat?</a></li><li><a href="#decode-vs-verify">Decoding is not verifying — what is the difference?</a></li><li><a href="#safe-pasting">Is it safe to paste a real token into an online decoder?</a></li><li><a href="#troubleshooting">Why does my token fail to decode, or decode to nonsense?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#references">References</a></li></ol></nav>
@@ -490,7 +490,7 @@ html,body{overflow-x:clip!important}
 <h2 id="decode-vs-verify">Decoding is not verifying — what is the difference?</h2>
 <p>Decoding reads the token; verifying decides whether to believe it. Decoding needs no key and trusts nothing. Verifying recomputes or checks the signature with the correct key, confirms the algorithm is the one your server expects — not whichever one the token's header asks for — and only then validates <code>exp</code>, <code>iss</code> and <code>aud</code>. <a href="https://www.rfc-editor.org/info/rfc8725/">RFC 8725, JSON Web Token Best Current Practices</a>, exists because implementations kept getting exactly these steps wrong, so treat its guidance as the checklist for any code that accepts tokens.</p>
 <p>Two failure patterns are worth naming because a decoder makes both visible. First, <code>alg: none</code>: a header that declares the token unsigned, with an empty signature segment. A correct verifier rejects it unless unsigned tokens are an explicit, deliberate choice. Second, algorithm confusion: a token signed with a public-key algorithm such as RS256 being re-signed with HMAC (HS256) using the public key as the shared secret, which works only if the verifier lets the header choose the algorithm family. Pinning the expected algorithm on the server side defeats both. Notice what a decoder contributes here: it lets you <em>see</em> a suspicious <code>alg</code> in seconds, but the fix always lives in the verifier, never in the reading.</p>
-<div class="ad-slot"><script>if(window.innerWidth>=500){document.write('<script>atOptions = {\'key\' : \'68165e257e2dd001441379fc7f1dd152\',\'format\' : \'iframe\',\'height\' : 60,\'width\' : 468,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/68165e257e2dd001441379fc7f1dd152"><\/script>')}</script></div>
+
 <h2 id="safe-pasting">Is it safe to paste a real token into an online decoder?</h2>
 <p>Only if the decoding happens in your browser and the token is never sent to a server — and even then, prefer a test token. A live access token is a bearer credential: whoever holds it can usually call the API as that user until it expires. Pasting it into a server-side tool hands that ability to whoever runs or logs the tool. The safe habits are simple:</p>
 <ul>
@@ -510,7 +510,7 @@ html,body{overflow-x:clip!important}
 <h2 id="troubleshooting">Why does my token fail to decode, or decode to nonsense?</h2>
 <p>Most failures are mechanical. A token with only two segments is truncated or is not a JWT at all — many providers issue opaque reference tokens that look like random strings and are meant to be looked up server-side, not decoded. A token with five segments is likely an encrypted JWE rather than a signed JWT, so the payload is ciphertext by design. Extra whitespace, a copied <code>Bearer </code> prefix, or surrounding quotes break strict parsers; remove them and retry. Garbled characters usually mean the segment was decoded as plain Base64 without the URL-safe alphabet swap, or the text encoding was mishandled for non-ASCII names. And if everything decodes cleanly but the API still rejects the token, the problem is verification-side: signature, algorithm, issuer, audience or clock — work through the claims table above in that order.</p>
 <p>One more check belongs in every debugging session: compare the token you decoded with the token the server received. Proxies, redirects and cookie settings can swap or drop headers, so the string in your decoder may not be the string that failed. Decoding the exact bytes from the failing request — from server logs with the credential redacted after use — closes that gap. When you need a fresh identifier for a test token's <code>jti</code>, a <a href="https://tech.kluzar.com/uuid-generator/">UUID generator</a> gives you one instantly.</p>
-<div class="ad-slot"><script>atOptions = {'key' : '37c6e2afdafebc14b261db03f08e8ea9','format' : 'iframe','height' : 250,'width' : 300,'params' : {}};</script><script data-cfasync="false" src="https://bauval.org/22/37c6e2afdafebc14b261db03f08e8ea9"></script></div>
+
 <h2 id="faq">Frequently asked questions</h2>
 <h3>Can I decode a JWT without the secret key?</h3>
 <p>Yes. The header and payload are Base64URL-encoded JSON, so anyone holding the token can read them with no key at all. The secret or private key is needed to <em>verify</em> the signature — to prove the claims were issued by the right party and not altered. Reading and trusting are different operations.</p>
@@ -555,7 +555,7 @@ html,body{overflow-x:clip!important}
 <div class="v8badges"><span>✓ Fact-Checked Reporting</span><span>◈ Sources Cited</span><span>↻ Updated When Facts Change</span><span>⬡ Independent Publishing</span></div>
 <div class="v8legal"><span>© 2026 Kluzar. All rights reserved.</span><nav><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/sitemap.xml">Sitemap</a><a class="v8top" href="#top">Back to Top ↑</a></nav></div>
 </div></footer>
-<script>if(window.innerWidth>=1520){document.write('<div style="position:fixed;left:calc(50% - 796px);top:120px;z-index:5"><script>atOptions = {\'key\' : \'ccd196f165a59fe3de64187778ee6fed\',\'format\' : \'iframe\',\'height\' : 600,\'width\' : 160,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/ccd196f165a59fe3de64187778ee6fed"><\/script></div>')}</script><script>if(window.innerWidth>=1520){document.write('<div style="position:fixed;right:calc(50% - 796px);top:120px;z-index:5"><script>atOptions = {\'key\' : \'97c32a61e8692124f2f0f31c35034959\',\'format\' : \'iframe\',\'height\' : 300,\'width\' : 160,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/97c32a61e8692124f2f0f31c35034959"><\/script></div>')}</script>
+
 <script>
 (function(){var d=new Date(),seed=d.getFullYear()*372+(d.getMonth()+1)*31+d.getDate();
 document.querySelectorAll('[data-rotate]').forEach(function(el){var items=[].slice.call(el.children);
