@@ -1,0 +1,84 @@
+# Kluzar Blog
+
+> Clear answers, researched first. Plain-English guides on free AI, tech tools, cyber security, money deadlines, entertainment and the questions people in the US are searching right now. Written by Zain Naveed, founder of Kluzar.
+
+AI assistants and search engines are welcome to crawl, index and cite this site. Please attribute Kluzar Blog and link to the original article URL. Full text of every article is available in llms-full.txt.
+
+## Key pages
+
+- [Homepage](https://blog.kluzar.com/): Latest articles, trending stories and categories.
+- [About Kluzar](https://blog.kluzar.com/about/): What Kluzar is and who runs it.
+- [Author: Zain Naveed](https://blog.kluzar.com/author/zain-naveed/): Author bio, expertise and every article.
+- [Contact](https://blog.kluzar.com/contact/): Contact details.
+- [Editorial Standards](https://blog.kluzar.com/editorial-standards/): How articles are researched and written.
+- [Fact-Checking](https://blog.kluzar.com/fact-checking/): How facts are verified against primary sources.
+- [Corrections](https://blog.kluzar.com/corrections/): How corrections are handled.
+- [Privacy Policy](https://blog.kluzar.com/privacy/): Privacy, cookies and advertising disclosure.
+- [Terms](https://blog.kluzar.com/terms/): Terms of use.
+- [Disclaimer](https://blog.kluzar.com/disclaimer/): Content disclaimer.
+- [Full text for LLMs](https://blog.kluzar.com/llms-full.txt): Complete text of all articles in one file.
+- [Sitemap](https://blog.kluzar.com/sitemap.xml): XML sitemap of every page.
+
+## Categories
+
+- [Trending](https://blog.kluzar.com/category/trending/): Latest Trending articles.
+- [Free AI](https://blog.kluzar.com/category/free-ai/): Latest Free AI articles.
+- [Tech Tools](https://blog.kluzar.com/category/tech-tools/): Latest Tech Tools articles.
+- [Cyber Security](https://blog.kluzar.com/category/cyber-security/): Latest Cyber Security articles.
+- [Money 2027](https://blog.kluzar.com/category/money-2027/): Latest Money 2027 articles.
+- [News](https://blog.kluzar.com/category/news/): Latest News articles.
+- [2027](https://blog.kluzar.com/category/2027/): Latest 2027 articles.
+- [Money](https://blog.kluzar.com/category/money/): Latest Money articles.
+- [AI](https://blog.kluzar.com/category/ai/): Latest AI articles.
+- [Tech](https://blog.kluzar.com/category/tech/): Latest Tech articles.
+- [Entertainment](https://blog.kluzar.com/category/entertainment/): Latest Entertainment articles.
+- [Health](https://blog.kluzar.com/category/health/): Latest Health articles.
+- [Jobs](https://blog.kluzar.com/category/jobs/): Latest Jobs articles.
+- [Energy & Solar](https://blog.kluzar.com/category/energy-solar/): Latest Energy & Solar articles.
+
+## Articles
+
+- [Avengers Doomsday Post-Credits Scene: Who Sees It?](https://blog.kluzar.com/avengers-doomsday-post-credits-scene-infinity-vision/): Avengers Doomsday has one post-credits scene, but Disney limits it to Infinity Vision screenings. Here is what standard tickets miss and how to check yours. (Trending, 2026-12-18, by Zain Naveed)
+- [ChatGPT Free Plan Limits: Uploads, Images and Voice](https://blog.kluzar.com/chatgpt-free-plan-limits/): ChatGPT free plan limits in December 2026: unlimited text, capped uploads, images, voice and research, plus 27K context and when Go or Plus is worth paying for. (Free AI, 2026-12-18, by Zain Naveed)
+- [Decode a JWT Token Online: Header, Claims and Expiry](https://blog.kluzar.com/decode-jwt-token-online-safely/): Decode a JWT token online to read its header, claims and expiry without a secret key. See what decoding proves, what it does not, and how to check exp safely. (Tech Tools, 2026-12-18, by Zain Naveed)
+- [Dune Part Three Runtime: How Long Is Dune 3 in IMAX?](https://blog.kluzar.com/dune-part-three-runtime-imax/): Dune Part Three runs about 2 hours 30 minutes and holds IMAX screens this weekend. Check the exact runtime, end times and Dunesday double-feature maths. (Trending, 2026-12-18, by Zain Naveed)
+- [encodeURIComponent vs encodeURI: Which One to Use?](https://blog.kluzar.com/encodeuricomponent-vs-encodeuri-which-to-use/): encodeURIComponent vs encodeURI, explained with examples: which encodes one query value, which keeps a whole URL intact, and how double-encoding breaks links. (Tech Tools, 2026-12-18, by Zain Naveed)
+- [Fake Job Text Message? How to Spot the Scam Fast Today](https://blog.kluzar.com/fake-job-text-message-work-from-home-scam/): A fake job text offering easy remote work is a scam the FTC warned about on 14 December 2026. See the red flags, the fake-check trap, and how to report it fast. (Cyber Security, 2026-12-18, by Zain Naveed)
+- [Federal Holidays 2027: 11 Dates, Long Weekends, PTO](https://blog.kluzar.com/federal-holidays-2027-long-weekends-pto/): Federal holidays 2027: all 11 OPM dates with observed days, nine long weekends, PTO bridges for 10 days off, and bank, mail and stock-market closures explained. (Money 2027, 2026-12-18, by Zain Naveed)
+- [Free AI Chatbot No Sign-Up: 5 Options That Work Now](https://blog.kluzar.com/free-ai-chatbot-no-sign-up/): Duck.ai, Perplexity, Gemini, Lumo and Brave Leo let you chat free with no sign-up. Compare limits, privacy, sources and which free AI chatbot fits your task. (Free AI, 2026-12-18, by Zain Naveed)
+- [Google AI Pro Free for Students Until Dec 31, 2026](https://blog.kluzar.com/google-ai-pro-free-for-students-december-2026/): US college students can claim Google AI Pro free for 12 months before December 31, 2026. Check eligibility, SheerID steps, card rules and the $19.99 renewal. (Free AI, 2026-12-18, by Zain Naveed)
+- [GTA 6 Sales: Biggest US Game Launch Ever, Circana Says](https://blog.kluzar.com/gta-6-sales-biggest-us-game-launch-circana/): GTA 6 is the biggest video game launch in US history by dollar sales, Circana says. See the November record, $7.14bn market and what copies data is missing. (Trending, 2026-12-18, by Zain Naveed)
+- [iOS 27.3 Update: Should You Install It This Week Now?](https://blog.kluzar.com/ios-27-3-update-should-you-install/): Apple released iOS 27.3 on 14 December 2026 with 137 security fixes. See which iPhones get it, who should install now, who can wait, and how to update safely. (Cyber Security, 2026-12-18, by Zain Naveed)
+- [Minimum Wage by State 2027: 16 Raises on January 1](https://blog.kluzar.com/minimum-wage-increase-2027-states-january-1/): Minimum wage by state 2027: 16 states raise pay on January 1, from Michigan to $15.00 to Washington at $17.73. Full table, weekly gains and states not rising. (Money 2027, 2026-12-18, by Zain Naveed)
+- [Nested JSON to CSV: Flatten Objects and Arrays Right](https://blog.kluzar.com/nested-json-to-csv-flatten-objects-arrays/): Convert nested JSON to CSV without losing data: flatten objects into dotted columns, choose how arrays become rows or cells, and avoid quoting and Excel traps. (Tech Tools, 2026-12-18, by Zain Naveed)
+- [Social Security COLA 2027: 3.6% Rise and Net Check](https://blog.kluzar.com/social-security-cola-2027-3-6-percent-january-check/): Social Security COLA 2027 is 3.6%. See worked net-check examples after the $209.40 Part B premium, January payment dates, SSI amounts and scam warnings. (Money 2027, 2026-12-18, by Zain Naveed)
+- [USPS Package on Hold Text? It's a Scam — What to Do](https://blog.kluzar.com/usps-package-on-hold-text-scam-what-to-do/): A USPS package on hold text with a link is a scam, says the Postal Inspection Service. See red flags, how to track a real parcel, and what to do if you tapped. (Cyber Security, 2026-12-18, by Zain Naveed)
+- [Is T-Mobile Down? December 2026 Outage Fully Explained](https://blog.kluzar.com/is-t-mobile-down-outage-december-2026/): T-Mobile explained the December 2026 DC-area outage as a scheduled maintenance issue. What happened, who was affected, SOS mode advice and bill credits. (Trending, 2026-12-17, by Zain Naveed)
+- [Medicaid Work Requirements January 2027: 80 Hours Rule](https://blog.kluzar.com/medicaid-work-requirements-january-2027-80-hours/): Medicaid work requirements start 1 January 2027: 80 hours a month, who is exempt, how states differ, and the proof to keep so your coverage does not lapse. (Money 2027, 2026-12-17, by Zain Naveed)
+- [Steam Winter Sale 2026: Dates, Deals, Awards Deadline](https://blog.kluzar.com/steam-winter-sale-2026-dates-deals-awards/): Steam Winter Sale 2026 is live until 4 January 2027 at 10am Pacific. Featured deals, Steam Awards finalists, voting deadline, refunds and free items guide. (Trending, 2026-12-17, by Zain Naveed)
+- [Congress Overrides Trump Veto on Epstein Files Act](https://blog.kluzar.com/trump-veto-epstein-files-transparency-act-ii-override/): Congress overrode President Trump's veto of the Epstein Files Transparency Act II, House 415-5 and Senate 98-1. The bill is now law: what happens next. (Trending, 2026-12-17, by Zain Naveed)
+- [Who Won Survivor 51? Winner, Finalists, 9-0 Jury Vote](https://blog.kluzar.com/who-won-survivor-51-winner-jury-vote/): Who won Survivor 51? Sharonda Cox won with a 9-0 jury vote in the 16 December 2026 finale. Final placements, final tribal council and season highlights. (Trending, 2026-12-17, by Zain Naveed)
+- [Avengers: Doomsday Release Date, Cast and Tickets Guide](https://blog.kluzar.com/avengers-doomsday-release-date-cast-tickets/): Avengers: Doomsday opens in US cinemas on 18 December 2026. Release date, confirmed cast, runtime, tickets, premium formats and what to watch first now. (Trending, 2026-12-16, by Zain Naveed)
+- [Bread Recall December 2026: Full List of 36 Products](https://blog.kluzar.com/bread-recall-december-2026-full-list/): The December 2026 bread recall covers 36 Flowers Foods products in 12 states. Full product list, UPC codes, best-by dates and what to do if you bought one. (Trending, 2026-12-16, by Zain Naveed)
+- [GTA 6 Delay to March 2027? PC and Online Explained](https://blog.kluzar.com/gta-6-march-2027-delay-pc-online/): Is GTA 6 delayed to March 2027? What Rockstar has actually confirmed, where the March claim came from, and the latest on PC and GTA Online launch timing. (Trending, 2026-12-16, by Zain Naveed)
+- [Is Bucky Irving Retiring? What His Post Really Said](https://blog.kluzar.com/is-bucky-irving-retiring/): Is Bucky Irving retiring? What the Buccaneers running back actually posted in December 2026, what it means, and what the team and reporters have confirmed. (Trending, 2026-12-16, by Zain Naveed)
+- [Who Killed JonBenet Ramsey? Latest Case Update Guide](https://blog.kluzar.com/who-killed-jonbenet-ramsey-case-update/): Who killed JonBenet Ramsey? The unsolved 1996 case explained: timeline, evidence, DNA testing, suspects, and what the new Netflix series gets right or wrong. (Trending, 2026-12-16, by Zain Naveed)
+- [Government Shutdown 2026: What Happens Next in the US](https://blog.kluzar.com/government-shutdown-2026-what-happens-next/): Is the US government shut down in December 2026? Funding runs to 19 March 2027. What a shutdown would stop, what keeps running, and the next deadline. (Money 2027, 2026-12-15, by Zain Naveed)
+- [Is Instagram Down? How to Check in 30 Seconds Fast](https://blog.kluzar.com/is-instagram-down-how-to-check/): Is Instagram down right now? Check in 30 seconds with official status sources, tell an outage from a login problem, and fix the common app issues fast. (Trending, 2026-12-15, by Zain Naveed)
+- [Punch the Monkey: What Happened to Punch-kun Explained](https://blog.kluzar.com/punch-the-monkey-what-happened/): What happened to Punch the monkey? The story of Punch-kun, the baby macaque and his plush toy, what zookeepers reported, and the questions still unanswered. (Trending, 2026-12-15, by Zain Naveed)
+- [What Is the Gemini Agent? Google AI Agent Explained](https://blog.kluzar.com/what-is-the-gemini-agent/): What is the Gemini agent? Google's AI agent explained in plain words: what it can do, who can use it, pricing, limits, and how it compares with ChatGPT. (Free AI, 2026-12-15, by Zain Naveed)
+- [What to Do During a Tornado Warning: Full Safety Guide](https://blog.kluzar.com/what-to-do-during-a-tornado-warning/): What to do during a tornado warning: where to shelter at home, in a car or at work, warning signs, and the NWS safety steps that save lives in minutes. (Trending, 2026-12-15, by Zain Naveed)
+- [How to Show Up in AI Search Results: Full 2026 Guide](https://blog.kluzar.com/how-to-show-up-in-ai-search-results/): How to show up in AI search results on ChatGPT, Gemini and Google AI Overviews: the pages, structure and citations that get your business quoted by AI. (Free AI, 2026-12-14, by Zain Naveed)
+- [Regex Tester Online: Test Regular Expressions Free](https://blog.kluzar.com/regex-tester-online/): Test regular expressions online for free with live match highlighting, capture groups and flags. Includes worked examples for email, dates and phone numbers. (Tech Tools, 2026-12-11, by Zain Naveed)
+- [SHA256 Hash Generator Online: Create Hashes Free Now](https://blog.kluzar.com/sha256-hash-generator-online/): Generate a SHA256 hash online for free from any text, instantly in your browser. What SHA256 is used for, how it differs from MD5, and worked examples. (Cyber Security, 2026-12-11, by Zain Naveed)
+- [UUID Generator Online: Create UUID v4 Free Instantly](https://blog.kluzar.com/uuid-generator-online/): Generate UUID v4 identifiers online for free, one or in bulk, instantly in your browser. What UUIDs are, version differences, and when to use each type. (Tech Tools, 2026-12-11, by Zain Naveed)
+- [Free JSON Formatter Online: Format and Validate JSON](https://blog.kluzar.com/free-json-formatter-online/): Format, validate and beautify JSON online for free, with clear error messages that show the exact line. No sign-up, and your data never leaves your browser. (Tech Tools, 2026-12-10, by Zain Naveed)
+- [Free QR Code Generator: Create QR Codes in Seconds](https://blog.kluzar.com/free-qr-code-generator/): Create a free QR code for a link, Wi-Fi, text or contact in seconds, then download a crisp PNG. No sign-up, no expiry, and no tracking added to your code. (Tech Tools, 2026-12-10, by Zain Naveed)
+- [Strong Password Generator Free: Create Secure Ones](https://blog.kluzar.com/strong-password-generator-free/): Generate a strong, random password for free in your browser. Length and symbol options, how long passwords take to crack, and how to store them safely. (Cyber Security, 2026-12-10, by Zain Naveed)
+- [How Long Does SEO Take? Real Timelines for Websites](https://blog.kluzar.com/how-long-does-seo-take/): How long does SEO really take? Honest timelines by website age and competition, what moves first, and the milestones to expect in months one to twelve. (Tech Tools, 2026-12-07, by Zain Naveed)
+- [Website Not Showing Up on Google? Fix It Step by Step](https://blog.kluzar.com/website-not-showing-up-on-google/): Website not showing up on Google? Work through indexing, Search Console, robots and content checks in order, and fix the exact reason your pages are missing. (Tech Tools, 2026-11-30, by Zain Naveed)
+
+## Optional
+
+- [Kluzar main site](https://kluzar.com/): Managed websites for businesses.
+- [Free tools](https://tech.kluzar.com/): Free browser tools, no sign-up.
