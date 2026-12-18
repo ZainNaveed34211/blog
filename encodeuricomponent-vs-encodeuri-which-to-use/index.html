@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>encodeURIComponent vs encodeURI: Which One to Use?</title>
+<meta name="description" content="encodeURIComponent vs encodeURI, explained with examples: which encodes one query value, which keeps a whole URL intact, and how double-encoding breaks links.">
+<link rel="canonical" href="https://blog.kluzar.com/encodeuricomponent-vs-encodeuri-which-to-use/">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="encodeURIComponent vs encodeURI: Which One to Use?">
+<meta property="og:description" content="encodeURIComponent vs encodeURI, explained with examples: which encodes one query value, which keeps a whole URL intact, and how double-encoding breaks links.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.kluzar.com/encodeuricomponent-vs-encodeuri-which-to-use/">
+<meta property="og:image" content="https://kluzar.com/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="encodeURIComponent vs encodeURI: Which One to Use?">
+<meta name="twitter:description" content="encodeURIComponent vs encodeURI, explained with examples: which encodes one query value, which keeps a whole URL intact, and how double-encoding breaks links.">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="https://kluzar.com/favicon.png">
+<link rel="icon" type="image/png" href="https://kluzar.com/favicon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "encodeURIComponent vs encodeURI: Which One to Use?", "description": "encodeURIComponent vs encodeURI, explained with examples: which encodes one query value, which keeps a whole URL intact, and how double-encoding breaks links.", "image": "https://kluzar.com/logo.png", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Person", "name": "Zain Naveed", "url": "https://blog.kluzar.com/about/"}, "publisher": {"@type": "Organization", "name": "Kluzar", "url": "https://kluzar.com/", "logo": {"@type": "ImageObject", "url": "https://kluzar.com/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://blog.kluzar.com/encodeuricomponent-vs-encodeuri-which-to-use/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blog.kluzar.com/"}, {"@type": "ListItem", "position": 2, "name": "Tech Tools", "item": "https://blog.kluzar.com/category/tech-tools/"}, {"@type": "ListItem", "position": 3, "name": "encodeURIComponent vs encodeURI: Which One to Use?", "item": "https://blog.kluzar.com/encodeuricomponent-vs-encodeuri-which-to-use/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between encodeURI and encodeURIComponent?", "acceptedAnswer": {"@type": "Answer", "text": "encodeURI encodes a whole URL and leaves the structural characters ; / ? : @ &amp; = + $ , # untouched. encodeURIComponent encodes one component and escapes those characters too. Both encode spaces as %20 and non-ASCII text as UTF-8 percent-escapes."}}, {"@type": "Question", "name": "Which one should I use for a query parameter?", "acceptedAnswer": {"@type": "Answer", "text": "encodeURIComponent , or better, URLSearchParams via the URL object, which encodes keys and values for you. Using encodeURI on a value leaves any &amp; or = inside it acting as parameter separators, silently splitting the value."}}, {"@type": "Question", "name": "Why does my encoded URL contain %2520?", "acceptedAnswer": {"@type": "Answer", "text": "That is double-encoding: an already-encoded %20 was encoded again, turning the percent sign into %25 . Decode once to recover the intended text, then fix the code so values are encoded exactly once, at assembly time."}}, {"@type": "Question", "name": "Does encodeURIComponent turn spaces into + signs?", "acceptedAnswer": {"@type": "Answer", "text": "No. It always writes %20 . The + form comes from form encoding, which URLSearchParams produces. Both decode to a space in a query string, but in a path segment only %20 means space and + is a literal plus."}}, {"@type": "Question", "name": "Is URL encoding a form of encryption or security?", "acceptedAnswer": {"@type": "Answer", "text": "Neither. Percent-encoding is a reversible character encoding that anyone can undo with a URL decoder . It makes text safe to transport inside a URL; it does not hide it, and it does not replace validation or context-specific escaping elsewhere."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T30S2TK79K"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-T30S2TK79K');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3050978093233454" crossorigin="anonymous"></script>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('/fonts/inter-var.woff2') format('woff2');}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+:root{--ink:#0b1220;--body:#334155;--muted:#64748b;--teal:#0f766e;--teal-dark:#115e59;--mint:#14b8a6;--mint-light:#5eead4;--bg:#f8fafc;--card:#fff;--line:#e2e8f0;--navy:#141272}
+body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--body);background:var(--bg);font-size:18px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--teal)}a:hover{color:var(--teal-dark)}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.site-header-inner{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site-header-inner img{height:38px;width:auto;display:block}
+.site-header nav{display:flex;gap:24px;font-size:15px;font-weight:600}
+.site-header nav a{color:#1e293b;text-decoration:none}.site-header nav a:hover{color:var(--teal)}
+.site-header .cta{font-size:15px;font-weight:700;color:#fff;background:var(--teal);border-radius:999px;padding:11px 22px;text-decoration:none;white-space:nowrap;box-shadow:0 8px 20px rgba(15,118,110,.28)}
+.site-header .cta:hover{background:var(--teal-dark);color:#fff}
+@media(max-width:860px){.site-header nav{display:none}}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.breadcrumb{max-width:820px;margin:0 auto;padding:26px 24px 0;font-size:13px;font-weight:600;color:var(--muted)}
+.breadcrumb a{color:var(--muted);text-decoration:none}.breadcrumb a:hover{color:var(--teal)}
+.article{max-width:820px;margin:0 auto;padding:18px 24px 70px}
+.kicker{display:inline-block;font-size:11px;letter-spacing:.18em;font-weight:800;text-transform:uppercase;color:var(--teal);background:#f0fdfa;border:1px solid #99f6e4;padding:5px 11px;border-radius:999px;margin:0 0 16px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.12;font-weight:800;color:var(--ink);margin:0 0 16px;letter-spacing:-.025em}
+.deck{font-size:20px;line-height:1.6;color:var(--muted);margin:0 0 8px}
+.byline{display:flex;align-items:center;gap:14px;margin:24px 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.byline .avatar{width:46px;height:46px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:none}
+.byline b{color:var(--ink)}.byline a{color:var(--ink);text-decoration:none}.byline a:hover{color:var(--teal)}
+.answer{background:#f0fdfa;border:1px solid #99f6e4;border-left:5px solid var(--teal);border-radius:14px;padding:20px 24px;margin:26px 0}
+.answer .label{display:block;color:var(--teal);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.answer p{margin:0}
+.contents{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:0 0 30px}
+.contents .label{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.contents ol{margin:0;padding-left:20px;font-size:15px;line-height:1.6}
+.contents li{margin-bottom:6px}.contents a{color:var(--ink);text-decoration:none}.contents a:hover{color:var(--teal)}
+.article p{margin:0 0 22px}
+.article h2{font-size:29px;line-height:1.25;font-weight:800;letter-spacing:-.02em;color:var(--ink);margin:46px 0 16px}
+.article h3{font-size:21px;line-height:1.35;font-weight:700;color:var(--ink);margin:32px 0 10px}
+.article ul,.article ol{margin:0 0 22px;padding-left:24px}.article li{margin-bottom:9px}
+.article li::marker{color:var(--teal)}
+blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid var(--mint);color:var(--muted);font-style:italic}
+code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:14px;background:#f0fdfa;border:1px solid #ccfbf1;padding:2px 6px;border-radius:4px;color:var(--ink)}
+pre{background:#0b1220;color:#ccfbf1;padding:18px;border-radius:12px;overflow-x:auto;margin:0 0 22px}
+pre code{background:none;border:0;color:inherit;padding:0}
+figure{margin:32px 0}figure img{display:block;width:100%;height:auto;border-radius:14px}
+figcaption{font-size:14px;color:var(--muted);padding:12px 4px}
+.table-wrap{overflow-x:auto;margin:0 0 24px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55;margin:0 0 24px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+th{background:var(--navy);color:#fff;text-align:left;padding:13px 16px;font-size:13px;letter-spacing:.04em}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+.callout{background:#fff;border:1px solid var(--line);border-left:5px solid var(--mint);border-radius:14px;padding:20px 22px;margin:28px 0}
+.callout p{margin:0}.callout .label{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.abstract{font-size:20px;line-height:1.6}
+.references{font-size:15px}.references li{margin-bottom:10px;word-break:break-word}
+.next-steps{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin-top:52px}
+.next-steps h2{margin-top:0;font-size:24px}
+.next-steps ul{margin:0;padding-left:20px}
+.hero{background:linear-gradient(135deg,#0b0a3d,#141272 55%,#115e59);color:#fff;padding:68px 0 60px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(20,184,166,.32),transparent 70%)}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.22em;font-weight:800;color:var(--mint-light);border:1px solid rgba(94,234,212,.45);padding:7px 14px;border-radius:999px}
+.hero h1{color:#fff;font-size:clamp(36px,6vw,60px);max-width:780px;margin:22px 0 18px;position:relative;z-index:2}
+.hero h1 span{color:var(--mint-light)}
+.hero p{font-size:19px;line-height:1.65;color:#ccfbf1;max-width:660px;position:relative;z-index:2}
+.stats{display:flex;gap:42px;margin-top:36px;flex-wrap:wrap;position:relative;z-index:2}
+.stats b{display:block;font-size:26px;color:#fff}.stats span{font-size:13px;color:#99f6e4}
+section.block{padding:52px 0 8px}
+.sec-head{margin-bottom:24px}.sec-head h2{font-size:34px;letter-spacing:-.02em;color:var(--ink);font-weight:800;margin:0}
+.sec-head p{color:var(--muted);margin:6px 0 0}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:14px;color:#1e293b;text-decoration:none}
+.chip:hover{border-color:var(--mint);color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(15,23,42,.10);border-color:var(--mint-light)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.16em;font-weight:800;color:var(--teal);background:#f0fdfa;border:1px solid #99f6e4;padding:5px 11px;border-radius:999px;text-transform:uppercase}
+.card h3{font-size:20px;line-height:1.35;color:var(--ink);margin:14px 0 10px}
+.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{color:var(--teal)}
+.card p{font-size:15px;line-height:1.6;color:var(--muted);flex:1;margin:0}
+.card .meta{font-size:13px;color:var(--muted);margin-top:16px;font-weight:600}
+.cta-band{background:linear-gradient(135deg,#0b0a3d,#115e59);border-radius:24px;color:#fff;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:28px;margin:52px 0 68px;flex-wrap:wrap}
+.cta-band h2{color:#fff;margin:0 0 8px;font-size:30px}.cta-band p{color:#ccfbf1;margin:0}
+.cta-band a{background:#fff;color:var(--teal);font-weight:800;padding:13px 26px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.site-footer{background:#0b1220;color:#cbd5e1;margin-top:0}
+.site-footer-inner{max-width:1200px;margin:0 auto;padding:52px 24px 28px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;font-size:15px;line-height:1.65}
+@media(max-width:900px){.site-footer-inner{grid-template-columns:1fr}}
+.site-footer img{height:36px;width:auto;display:block;filter:brightness(0) invert(1)}
+.site-footer p{margin:10px 0 0;color:#94a3b8}
+.site-footer .col-title{font-weight:800;color:#fff;margin:0 0 12px}
+.site-footer ul{list-style:none;margin:0;padding:0}.site-footer li{margin:8px 0}
+.site-footer a{color:#cbd5e1;text-decoration:none}.site-footer a:hover{color:var(--mint-light)}
+.site-footer .copyright{text-align:center;font-size:13px;color:#64748b;border-top:1px solid #1e293b;padding:20px 24px;margin:0}
+.ad-slot{text-align:center;max-width:100%;overflow:hidden;margin:20px auto;min-height:50px}
+</style>
+<meta name="monetag" content="a3b8958945ff8b22d2568343cb2e8e85">
+<script>(function(s){s.dataset.zone='12507592',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script><script>(function(s){s.dataset.zone='12507586',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+</head>
+<body>
+<header class="site-header">
+<div class="site-header-inner">
+<a href="https://blog.kluzar.com/" aria-label="Kluzar blog home"><img src="https://kluzar.com/logo.png" alt="Kluzar" width="76" height="38"></a>
+<nav aria-label="Main navigation">
+<a href="https://blog.kluzar.com/category/free-ai/">Free AI</a>
+<a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools</a>
+<a href="https://blog.kluzar.com/category/cyber-security/">Cyber Security</a>
+<a href="https://blog.kluzar.com/category/trending/">Trending</a>
+<a href="https://blog.kluzar.com/category/money-2027/">Money &amp; 2027</a>
+<a href="https://tech.kluzar.com/">Tools</a>
+</nav>
+<a class="cta" href="https://contact.kluzar.com/">Get a Website &rarr;</a>
+</div>
+</header>
+<main>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://blog.kluzar.com/">Home</a> &rsaquo; <a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools</a> &rsaquo; encodeURIComponent vs encodeURI: Which One to Use?</nav>
+<article class="article">
+<p class="kicker">Tech Tools</p>
+<h1>encodeURIComponent vs encodeURI: Which One to Use?</h1>
+<div class="ad-slot"><script>if(window.innerWidth>=760){document.write('<script>atOptions = {\'key\' : \'547dd19abd3ae3621c5064577f471107\',\'format\' : \'iframe\',\'height\' : 90,\'width\' : 728,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/547dd19abd3ae3621c5064577f471107"><\/script>')}</script><script>if(window.innerWidth<760){document.write('<script>atOptions = {\'key\' : \'ffc20cf37ea1c3955c1528db4af77c84\',\'format\' : \'iframe\',\'height\' : 50,\'width\' : 320,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/ffc20cf37ea1c3955c1528db4af77c84"><\/script>')}</script></div>
+<p class="deck">Two JavaScript functions with near-identical names do opposite jobs. Picking the wrong one splits query parameters, truncates values at the first hash, or mangles a working URL — here is the one-sentence rule and the examples that prove it.</p>
+<p class="byline"><span class="avatar" aria-hidden="true">Z</span><span>By <b><a href="https://blog.kluzar.com/about/">Zain Naveed</a></b>, Kluzar<br>18 December 2026 &middot; 8-minute read</span></p>
+<nav class="contents" aria-label="Contents"><div class="label">Contents</div><ol><li><a href="#difference">What is the difference between encodeURI and encodeURIComponent?</a></li><li><a href="#worked-example">Worked example: the search term that splits in two</a></li><li><a href="#which-where">Which function should you use where?</a></li><li><a href="#plus-and-double">Why is a space sometimes + and sometimes %20?</a></li><li><a href="#edge-cases">Edge cases: strict RFC 3986, errors, and what encoding is not</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#references">References</a></li></ol></nav>
+<div class="answer"><span class="label">Quick answer</span><p>Use <code>encodeURIComponent</code> for one value you are putting into a URL — a query parameter, path segment or redirect target — and <code>encodeURI</code> only for a complete, already-structured URL containing stray spaces or non-ASCII characters. <code>encodeURIComponent</code> escapes <code>&amp;</code>, <code>=</code>, <code>?</code> and <code>#</code>, which give a URL its structure; <code>encodeURI</code> deliberately leaves them alone.</p></div>
+
+<p>If you just need a string encoded or decoded, a <a href="https://tech.kluzar.com/url-tool/">URL encoder and decoder</a> does it instantly; this guide is for choosing correctly in code.</p>
+<p>MDN states the rule plainly on its <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURI">encodeURI reference page</a>: <code>encodeURI</code> encodes a URL as a whole, assuming it is already well-formed, and if you are dynamically assembling string values into a URL you probably want <code>encodeURIComponent</code> on each dynamic segment instead. Almost every URL bug in this family comes from ignoring that sentence — encoding a value with the whole-URL function, or encoding a whole URL with the value function. Both failures are silent: no error is thrown, the link just means something different from what you intended.</p>
+<h2 id="difference">What is the difference between encodeURI and encodeURIComponent?</h2>
+<p>Both functions percent-encode: characters that cannot appear literally are written as a percent sign plus two hexadecimal digits per UTF-8 byte, so a space becomes <code>%20</code> and <code>é</code> becomes <code>%C3%A9</code>. Percent-encoding itself is defined in <a href="http://www.rfc-editor.org/rfc/rfc3986.txt">RFC 3986, the URI generic syntax standard</a>. The functions differ only in which characters they leave untouched.</p>
+<table>
+<thead><tr><th>Characters</th><th>encodeURI</th><th>encodeURIComponent</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td><code>A–Z a–z 0–9 - _ . ! ~ * ' ( )</code></td><td>Left alone</td><td>Left alone</td><td>Safe in any part of a URL</td></tr>
+<tr><td><code>; / ? : @ &amp; = + $ , #</code></td><td>Left alone</td><td>Percent-encoded</td><td>These delimit URL structure: path, query, fragment, parameters</td></tr>
+<tr><td>Space</td><td><code>%20</code></td><td><code>%20</code></td><td>Spaces are never legal literally in a URL</td></tr>
+<tr><td><code>%</code></td><td><code>%25</code></td><td><code>%25</code></td><td>The percent sign starts every escape, so it must itself be escaped</td></tr>
+<tr><td>Non-ASCII, e.g. <code>é</code></td><td><code>%C3%A9</code></td><td><code>%C3%A9</code></td><td>Encoded as UTF-8 bytes, one escape per byte</td></tr>
+</tbody>
+</table>
+<p>The middle row is the entire story. Those eleven characters are how a URL separates scheme from host, path segments from each other, the query from the path, parameters from each other, and the fragment from everything. <code>encodeURI</code> preserves them because it assumes they are structure you put there on purpose. <code>encodeURIComponent</code> escapes them because it assumes they are data that must not be mistaken for structure. Neither is "more correct" — they answer different questions about what the string is.</p>
+<h2 id="worked-example">Worked example: the search term that splits in two</h2>
+<p>Suppose a visitor searches for <code>fish &amp; chips</code> and you build the results URL by hand. With the wrong function:</p>
+<pre><code>const q = "fish &amp; chips";
+const bad = "https://example.com/search?q=" + encodeURI(q);
+// "https://example.com/search?q=fish%20&amp;%20chips"</code></pre>
+<p>The space was encoded, which looks like progress, but the ampersand survived — so the server receives two parameters, <code>q</code> set to <code>fish </code> and a second parameter named <code> chips</code>. The search silently loses half its terms. With the right function:</p>
+<pre><code>const good = "https://example.com/search?q=" + encodeURIComponent(q);
+// "https://example.com/search?q=fish%20%26%20chips"</code></pre>
+<p>Now <code>%26</code> is data, not a separator, and the server decodes one parameter back to exactly <code>fish &amp; chips</code>. The hash character is worse: <code>encodeURI</code> leaves <code>#</code> alone, so everything after it becomes the fragment, which browsers never send to the server at all — the value is not split, it is truncated. A value containing <code>=</code> or <code>?</code> corrupts the parameter structure the same way. Any user-supplied value must be treated as if it contains all of these, because eventually one will.</p>
+<p>The opposite mistake is just as destructive. Running <code>encodeURIComponent</code> over a whole URL escapes its slashes, colon and question mark, producing one opaque string that no longer resolves as an address. If you already hold a complete URL whose only sins are spaces or accented characters — <code>https://example.com/café menu</code> — <code>encodeURI</code> cleans it while keeping its anatomy. That is a narrow case: a URL you assembled yourself should have been built from encoded pieces in the first place.</p>
+<h2 id="which-where">Which function should you use where?</h2>
+<table>
+<thead><tr><th>You are encoding</th><th>Use</th><th>Reason</th></tr></thead>
+<tbody>
+<tr><td>A query parameter value or name</td><td><code>encodeURIComponent</code> or <code>URLSearchParams</code></td><td><code>&amp;</code> and <code>=</code> inside the value must not become separators</td></tr>
+<tr><td>One path segment, e.g. a file name</td><td><code>encodeURIComponent</code></td><td>A <code>/</code> in the value must stay data, not become a new segment</td></tr>
+<tr><td>A whole URL passed as a parameter, e.g. <code>?redirect=</code></td><td><code>encodeURIComponent</code></td><td>The inner <code>?</code> and <code>&amp;</code> must not leak into the outer query</td></tr>
+<tr><td>A complete, trusted URL with stray spaces</td><td><code>encodeURI</code></td><td>Keeps <code>/ ? &amp; #</code> working as structure</td></tr>
+<tr><td>Form data (<code>application/x-www-form-urlencoded</code>)</td><td><code>URLSearchParams</code></td><td>Forms write spaces as <code>+</code>, which neither function produces</td></tr>
+<tr><td>Text that is already percent-encoded</td><td>Neither</td><td>Encoding again turns every <code>%</code> into <code>%25</code> — double-encoding</td></tr>
+</tbody>
+</table>
+<p>In modern code, the best answer is often neither function called by hand. Building the URL with the <code>URL</code> object and setting values through <code>searchParams</code> encodes each piece according to where it sits, and MDN's <a href="https://developer.mozilla.org/en-US/docs/Web/API/URL/searchParams">URL searchParams reference</a> notes it serialises spaces as <code>+</code> in the query. Manual string concatenation is where the wrong-function bug breeds; letting the platform assemble the URL removes the choice entirely.</p>
+<pre><code>const url = new URL("https://example.com/search");
+url.searchParams.set("q", "fish &amp; chips");
+url.toString();
+// "https://example.com/search?q=fish+%26+chips"</code></pre>
+<div class="ad-slot"><script>if(window.innerWidth>=500){document.write('<script>atOptions = {\'key\' : \'68165e257e2dd001441379fc7f1dd152\',\'format\' : \'iframe\',\'height\' : 60,\'width\' : 468,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/68165e257e2dd001441379fc7f1dd152"><\/script>')}</script></div>
+<h2 id="plus-and-double">Why is a space sometimes + and sometimes %20?</h2>
+<p>Two encodings share the percent-escape syntax. In a URL path, a space is <code>%20</code> and <code>+</code> is a literal plus sign. In form-encoded data — an HTML form submission, and by convention a query string — a space is written as <code>+</code>, so a literal plus must be encoded as <code>%2B</code> to survive. This is why an email address like <code>user+tag@example.com</code> breaks when dropped unencoded into a query string: the server reads the plus as a space. <code>encodeURIComponent</code> always writes <code>%20</code> for spaces and <code>%2B</code> for plus signs, which decodes correctly in both worlds; <code>URLSearchParams</code> writes <code>+</code> for spaces, matching form convention. When decoding by hand, match the pair: <code>decodeURIComponent</code> does not turn <code>+</code> into a space, so query values need that replacement first — or, better, parsing through <code>URLSearchParams</code>, which already knows the rules. MDN's <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/decodeURIComponent">decodeURIComponent reference</a> shows exactly that preparation step.</p>
+<p>Double-encoding is the other classic. If a value already contains <code>%20</code> and you encode it again, the percent sign becomes <code>%25</code> and the result reads <code>%2520</code>; the server decodes once and receives the literal text <code>%20</code> instead of a space. The tell-tale sign in a broken link is <code>%25</code> followed by two hex digits. The fix is discipline about layers: keep values decoded in your code, encode exactly once at the moment you assemble the URL, and decode exactly once when reading. If a value arrives from <code>location.search</code>, it is already encoded — decode it before reusing it, or pass it through untouched, but never encode it a second time. When you are staring at a mangled link and need to see what it actually says, paste it into the <a href="https://tech.kluzar.com/url-tool/">URL decoder</a> and read the decoded form before guessing.</p>
+<h2 id="edge-cases">Edge cases: strict RFC 3986, errors, and what encoding is not</h2>
+<p><code>encodeURIComponent</code> leaves five characters unescaped that RFC 3986 classes as reserved sub-delimiters: <code>! ' ( ) *</code>. Most servers accept them literally, but strict APIs and some signature schemes require every reserved character encoded. MDN documents the small wrapper for that case:</p>
+<pre><code>function encodeRFC3986URIComponent(str) {
+  return encodeURIComponent(str).replace(
+    /[!'()*]/g,
+    (c) =&gt; "%" + c.charCodeAt(0).toString(16).toUpperCase()
+  );
+}</code></pre>
+<p>Decoding malformed input throws rather than guessing: <code>decodeURIComponent</code> raises a <code>URIError</code> when a <code>%</code> is not followed by two hex digits or the escapes do not form valid UTF-8, as MDN's <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors/Malformed_URI">malformed URI error page</a> describes. Catch it when the input comes from users, and treat a throw as "this was never properly encoded", not as an empty value. Encoding functions also throw on lone surrogates — half of an emoji or other astral character — which usually means the string was sliced by code units somewhere upstream.</p>
+<p>Finally, percent-encoding is not a security boundary. It keeps a URL parseable; it does not make a value safe to insert into HTML, SQL or a shell command, each of which needs its own escaping. A redirect parameter that is perfectly encoded can still point somewhere malicious, so validate redirect targets against an allowlist of hosts regardless of encoding. The same layering instinct applies to tokens in URLs: a JWT is Base64URL-encoded precisely so it survives headers and query strings, and our guide to <a href="https://blog.kluzar.com/decode-jwt-token-online-safely/">decoding a JWT token online</a> explains why readable does not mean trustworthy. For checking what a pattern in a URL actually matches, a <a href="https://tech.kluzar.com/regex-tester/">regex tester</a> beats eyeballing; our <a href="https://blog.kluzar.com/regex-tester-online/">regex tester guide</a> covers the workflow, and the <a href="https://tech.kluzar.com/json-formatter/">JSON formatter</a> helps when the encoded value turns out to be a JSON payload, as covered in our <a href="https://blog.kluzar.com/free-json-formatter-online/">free JSON formatter guide</a>.</p>
+<div class="ad-slot"><script>atOptions = {'key' : '37c6e2afdafebc14b261db03f08e8ea9','format' : 'iframe','height' : 250,'width' : 300,'params' : {}};</script><script data-cfasync="false" src="https://bauval.org/22/37c6e2afdafebc14b261db03f08e8ea9"></script></div>
+<h2 id="faq">Frequently asked questions</h2>
+<h3>What is the difference between encodeURI and encodeURIComponent?</h3>
+<p><code>encodeURI</code> encodes a whole URL and leaves the structural characters <code>; / ? : @ &amp; = + $ , #</code> untouched. <code>encodeURIComponent</code> encodes one component and escapes those characters too. Both encode spaces as <code>%20</code> and non-ASCII text as UTF-8 percent-escapes.</p>
+<h3>Which one should I use for a query parameter?</h3>
+<p><code>encodeURIComponent</code>, or better, <code>URLSearchParams</code> via the <code>URL</code> object, which encodes keys and values for you. Using <code>encodeURI</code> on a value leaves any <code>&amp;</code> or <code>=</code> inside it acting as parameter separators, silently splitting the value.</p>
+<h3>Why does my encoded URL contain %2520?</h3>
+<p>That is double-encoding: an already-encoded <code>%20</code> was encoded again, turning the percent sign into <code>%25</code>. Decode once to recover the intended text, then fix the code so values are encoded exactly once, at assembly time.</p>
+<h3>Does encodeURIComponent turn spaces into + signs?</h3>
+<p>No. It always writes <code>%20</code>. The <code>+</code> form comes from form encoding, which <code>URLSearchParams</code> produces. Both decode to a space in a query string, but in a path segment only <code>%20</code> means space and <code>+</code> is a literal plus.</p>
+<h3>Is URL encoding a form of encryption or security?</h3>
+<p>Neither. Percent-encoding is a reversible character encoding that anyone can undo with a <a href="https://tech.kluzar.com/url-tool/">URL decoder</a>. It makes text safe to transport inside a URL; it does not hide it, and it does not replace validation or context-specific escaping elsewhere.</p>
+<h2 id="references">References</h2>
+<ul>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURI">encodeURI() — JavaScript reference</a>, MDN Web Docs.</li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/decodeURIComponent">decodeURIComponent() — JavaScript reference</a>, MDN Web Docs.</li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/API/URL/searchParams">URL: searchParams property</a>, MDN Web Docs.</li>
+<li><a href="http://www.rfc-editor.org/rfc/rfc3986.txt">RFC 3986 — Uniform Resource Identifier (URI): Generic Syntax</a>, IETF, January 2005.</li>
+</ul>
+<p>Next step: audit one URL your code builds by string concatenation, switch its values to <code>encodeURIComponent</code> or <code>URLSearchParams</code>, and test it with a value containing <code>&amp;</code>, <code>#</code> and a space. More utilities live on the <a href="https://tech.kluzar.com/">Kluzar free tools</a> index.</p>
+<div class="next-steps">
+<h2>More from the Kluzar blog</h2>
+<ul><li><a href="https://blog.kluzar.com/nested-json-to-csv-flatten-objects-arrays/">Nested JSON to CSV: Flatten Objects and Arrays Right</a></li><li><a href="https://blog.kluzar.com/website-not-showing-up-on-google/">Website Not Showing Up on Google? Fix It Step by Step</a></li><li><a href="https://blog.kluzar.com/how-long-does-seo-take/">How Long Does SEO Take? Real Timelines for Websites</a></li><li><a href="https://blog.kluzar.com/free-json-formatter-online/">Free JSON Formatter Online: Format and Validate JSON</a></li><li><a href="https://blog.kluzar.com/free-qr-code-generator/">Free QR Code Generator: Create QR Codes in Seconds</a></li><li><a href="https://blog.kluzar.com/regex-tester-online/">Regex Tester Online: Test Regular Expressions Free</a></li></ul>
+<p>Browse more <a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools articles</a> or use the <a href="https://tech.kluzar.com/">free tools at tech.kluzar.com</a>.</p>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<div>
+<img src="https://kluzar.com/logo.png" alt="Kluzar" width="72" height="36">
+<p>Kluzar builds and manages websites for businesses, and publishes plain-English guides on free AI, tech tools, cyber security and the searches America is making today. Serving worldwide.</p>
+</div>
+<div>
+<p class="col-title">Categories</p>
+<ul>
+<li><a href="https://blog.kluzar.com/category/free-ai/">Free AI</a></li>
+<li><a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools</a></li>
+<li><a href="https://blog.kluzar.com/category/cyber-security/">Cyber Security</a></li>
+<li><a href="https://blog.kluzar.com/category/trending/">Trending</a></li>
+<li><a href="https://blog.kluzar.com/category/money-2027/">Money &amp; 2027</a></li>
+</ul>
+</div>
+<div>
+<p class="col-title">Kluzar</p>
+<ul>
+<li><a href="https://blog.kluzar.com/about/">About</a></li>
+<li><a href="https://blog.kluzar.com/contact/">Contact</a></li>
+<li><a href="https://kluzar.com/">kluzar.com</a></li>
+<li><a href="https://services.kluzar.com/">Services</a></li>
+<li><a href="https://payments.kluzar.com/">Pricing</a></li>
+<li><a href="https://tech.kluzar.com/">Free tools</a></li>
+<li><a href="https://www.youtube.com/@kluzar.official">YouTube</a></li>
+</ul>
+</div>
+<div>
+<p class="col-title">Legal</p>
+<ul>
+<li><a href="https://blog.kluzar.com/privacy/">Privacy Policy</a></li>
+<li><a href="https://blog.kluzar.com/terms/">Terms</a></li>
+<li><a href="https://blog.kluzar.com/disclaimer/">Disclaimer</a></li>
+<li><a href="tel:+923285049744">+92 328 5049744</a></li>
+<li><a href="mailto:info@kluzar.com">info@kluzar.com</a></li>
+</ul>
+</div>
+</div>
+<p class="copyright">&copy; 2026 Kluzar. All rights reserved.</p>
+</footer>
+<script>if(window.innerWidth>=1180){document.write('<div style="position:fixed;left:12px;top:120px;z-index:5"><script>atOptions = {\'key\' : \'ccd196f165a59fe3de64187778ee6fed\',\'format\' : \'iframe\',\'height\' : 600,\'width\' : 160,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/ccd196f165a59fe3de64187778ee6fed"><\/script></div>')}</script><script>if(window.innerWidth>=1180){document.write('<div style="position:fixed;right:12px;top:120px;z-index:5"><script>atOptions = {\'key\' : \'97c32a61e8692124f2f0f31c35034959\',\'format\' : \'iframe\',\'height\' : 300,\'width\' : 160,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/97c32a61e8692124f2f0f31c35034959"><\/script></div>')}</script>
+</body>
+</html>

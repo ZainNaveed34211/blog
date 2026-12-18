@@ -1,5 +1,4 @@
-/* Kluzar PWA service worker - cache-first for the front page, network-first for subdomains */
-const CACHE = "kluzar-v6";
+const CACHE = "kluzar-v7";
 const CORE = ["/", "/index.html", "/manifest.webmanifest", "/sitemap.xml", "/robots.txt"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));

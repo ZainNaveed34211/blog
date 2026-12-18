@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nested JSON to CSV: Flatten Objects and Arrays Right</title>
+<meta name="description" content="Convert nested JSON to CSV without losing data: flatten objects into dotted columns, choose how arrays become rows or cells, and avoid quoting and Excel traps.">
+<link rel="canonical" href="https://blog.kluzar.com/nested-json-to-csv-flatten-objects-arrays/">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Nested JSON to CSV: Flatten Objects and Arrays Right">
+<meta property="og:description" content="Convert nested JSON to CSV without losing data: flatten objects into dotted columns, choose how arrays become rows or cells, and avoid quoting and Excel traps.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.kluzar.com/nested-json-to-csv-flatten-objects-arrays/">
+<meta property="og:image" content="https://kluzar.com/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nested JSON to CSV: Flatten Objects and Arrays Right">
+<meta name="twitter:description" content="Convert nested JSON to CSV without losing data: flatten objects into dotted columns, choose how arrays become rows or cells, and avoid quoting and Excel traps.">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="https://kluzar.com/favicon.png">
+<link rel="icon" type="image/png" href="https://kluzar.com/favicon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Nested JSON to CSV: Flatten Objects and Arrays Right", "description": "Convert nested JSON to CSV without losing data: flatten objects into dotted columns, choose how arrays become rows or cells, and avoid quoting and Excel traps.", "image": "https://kluzar.com/logo.png", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Person", "name": "Zain Naveed", "url": "https://blog.kluzar.com/about/"}, "publisher": {"@type": "Organization", "name": "Kluzar", "url": "https://kluzar.com/", "logo": {"@type": "ImageObject", "url": "https://kluzar.com/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://blog.kluzar.com/nested-json-to-csv-flatten-objects-arrays/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blog.kluzar.com/"}, {"@type": "ListItem", "position": 2, "name": "Tech Tools", "item": "https://blog.kluzar.com/category/tech-tools/"}, {"@type": "ListItem", "position": 3, "name": "Nested JSON to CSV: Flatten Objects and Arrays Right", "item": "https://blog.kluzar.com/nested-json-to-csv-flatten-objects-arrays/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert nested JSON to CSV online for free?", "acceptedAnswer": {"@type": "Answer", "text": "Paste the JSON array into a JSON to CSV converter , confirm the preview shows one row per record with dotted columns for nested objects, choose how arrays are handled, then copy or download the CSV. Check a record with a missing key and a value containing a comma before using the file."}}, {"@type": "Question", "name": "What happens to arrays inside JSON records?", "acceptedAnswer": {"@type": "Answer", "text": "That is a choice, not a given. Arrays of plain values can be joined into one cell or spread across numbered columns; arrays of objects, like order items, usually expand into one row per item with parent fields repeated. Joining is for reading, expanding is for filtering and summing."}}, {"@type": "Question", "name": "Why are some cells empty after conversion?", "acceptedAnswer": {"@type": "Answer", "text": "Because the column set is the union of keys across all records. If one record has customer.city and another does not, the column exists and the second record's cell is empty. Empty cells are correct; shifted columns are not, and usually mean a comma inside a value was not quoted."}}, {"@type": "Question", "name": "How do I keep commas inside values from breaking columns?", "acceptedAnswer": {"@type": "Answer", "text": "Wrap any field containing a comma, double quote or line break in double quotes, and write a quote inside the field as two quotes — the rule RFC 4180 sets out. \"Austin, TX\" is one field; without the quotes it reads as two. A correct converter does this automatically."}}, {"@type": "Question", "name": "Should I use a converter or write code?", "acceptedAnswer": {"@type": "Answer", "text": "Use a converter for one-off files and quick checks. Write code — pandas json_normalize in Python, or a flattening walk in JavaScript — when the conversion repeats, the file is large, or the data is sensitive enough that it should never be pasted into a website at all."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T30S2TK79K"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-T30S2TK79K');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3050978093233454" crossorigin="anonymous"></script>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('/fonts/inter-var.woff2') format('woff2');}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+:root{--ink:#0b1220;--body:#334155;--muted:#64748b;--teal:#0f766e;--teal-dark:#115e59;--mint:#14b8a6;--mint-light:#5eead4;--bg:#f8fafc;--card:#fff;--line:#e2e8f0;--navy:#141272}
+body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--body);background:var(--bg);font-size:18px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--teal)}a:hover{color:var(--teal-dark)}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.site-header-inner{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site-header-inner img{height:38px;width:auto;display:block}
+.site-header nav{display:flex;gap:24px;font-size:15px;font-weight:600}
+.site-header nav a{color:#1e293b;text-decoration:none}.site-header nav a:hover{color:var(--teal)}
+.site-header .cta{font-size:15px;font-weight:700;color:#fff;background:var(--teal);border-radius:999px;padding:11px 22px;text-decoration:none;white-space:nowrap;box-shadow:0 8px 20px rgba(15,118,110,.28)}
+.site-header .cta:hover{background:var(--teal-dark);color:#fff}
+@media(max-width:860px){.site-header nav{display:none}}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.breadcrumb{max-width:820px;margin:0 auto;padding:26px 24px 0;font-size:13px;font-weight:600;color:var(--muted)}
+.breadcrumb a{color:var(--muted);text-decoration:none}.breadcrumb a:hover{color:var(--teal)}
+.article{max-width:820px;margin:0 auto;padding:18px 24px 70px}
+.kicker{display:inline-block;font-size:11px;letter-spacing:.18em;font-weight:800;text-transform:uppercase;color:var(--teal);background:#f0fdfa;border:1px solid #99f6e4;padding:5px 11px;border-radius:999px;margin:0 0 16px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.12;font-weight:800;color:var(--ink);margin:0 0 16px;letter-spacing:-.025em}
+.deck{font-size:20px;line-height:1.6;color:var(--muted);margin:0 0 8px}
+.byline{display:flex;align-items:center;gap:14px;margin:24px 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.byline .avatar{width:46px;height:46px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:none}
+.byline b{color:var(--ink)}.byline a{color:var(--ink);text-decoration:none}.byline a:hover{color:var(--teal)}
+.answer{background:#f0fdfa;border:1px solid #99f6e4;border-left:5px solid var(--teal);border-radius:14px;padding:20px 24px;margin:26px 0}
+.answer .label{display:block;color:var(--teal);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.answer p{margin:0}
+.contents{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:0 0 30px}
+.contents .label{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.contents ol{margin:0;padding-left:20px;font-size:15px;line-height:1.6}
+.contents li{margin-bottom:6px}.contents a{color:var(--ink);text-decoration:none}.contents a:hover{color:var(--teal)}
+.article p{margin:0 0 22px}
+.article h2{font-size:29px;line-height:1.25;font-weight:800;letter-spacing:-.02em;color:var(--ink);margin:46px 0 16px}
+.article h3{font-size:21px;line-height:1.35;font-weight:700;color:var(--ink);margin:32px 0 10px}
+.article ul,.article ol{margin:0 0 22px;padding-left:24px}.article li{margin-bottom:9px}
+.article li::marker{color:var(--teal)}
+blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid var(--mint);color:var(--muted);font-style:italic}
+code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:14px;background:#f0fdfa;border:1px solid #ccfbf1;padding:2px 6px;border-radius:4px;color:var(--ink)}
+pre{background:#0b1220;color:#ccfbf1;padding:18px;border-radius:12px;overflow-x:auto;margin:0 0 22px}
+pre code{background:none;border:0;color:inherit;padding:0}
+figure{margin:32px 0}figure img{display:block;width:100%;height:auto;border-radius:14px}
+figcaption{font-size:14px;color:var(--muted);padding:12px 4px}
+.table-wrap{overflow-x:auto;margin:0 0 24px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55;margin:0 0 24px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+th{background:var(--navy);color:#fff;text-align:left;padding:13px 16px;font-size:13px;letter-spacing:.04em}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+.callout{background:#fff;border:1px solid var(--line);border-left:5px solid var(--mint);border-radius:14px;padding:20px 22px;margin:28px 0}
+.callout p{margin:0}.callout .label{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.abstract{font-size:20px;line-height:1.6}
+.references{font-size:15px}.references li{margin-bottom:10px;word-break:break-word}
+.next-steps{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin-top:52px}
+.next-steps h2{margin-top:0;font-size:24px}
+.next-steps ul{margin:0;padding-left:20px}
+.hero{background:linear-gradient(135deg,#0b0a3d,#141272 55%,#115e59);color:#fff;padding:68px 0 60px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(20,184,166,.32),transparent 70%)}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.22em;font-weight:800;color:var(--mint-light);border:1px solid rgba(94,234,212,.45);padding:7px 14px;border-radius:999px}
+.hero h1{color:#fff;font-size:clamp(36px,6vw,60px);max-width:780px;margin:22px 0 18px;position:relative;z-index:2}
+.hero h1 span{color:var(--mint-light)}
+.hero p{font-size:19px;line-height:1.65;color:#ccfbf1;max-width:660px;position:relative;z-index:2}
+.stats{display:flex;gap:42px;margin-top:36px;flex-wrap:wrap;position:relative;z-index:2}
+.stats b{display:block;font-size:26px;color:#fff}.stats span{font-size:13px;color:#99f6e4}
+section.block{padding:52px 0 8px}
+.sec-head{margin-bottom:24px}.sec-head h2{font-size:34px;letter-spacing:-.02em;color:var(--ink);font-weight:800;margin:0}
+.sec-head p{color:var(--muted);margin:6px 0 0}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:14px;color:#1e293b;text-decoration:none}
+.chip:hover{border-color:var(--mint);color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(15,23,42,.10);border-color:var(--mint-light)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.16em;font-weight:800;color:var(--teal);background:#f0fdfa;border:1px solid #99f6e4;padding:5px 11px;border-radius:999px;text-transform:uppercase}
+.card h3{font-size:20px;line-height:1.35;color:var(--ink);margin:14px 0 10px}
+.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{color:var(--teal)}
+.card p{font-size:15px;line-height:1.6;color:var(--muted);flex:1;margin:0}
+.card .meta{font-size:13px;color:var(--muted);margin-top:16px;font-weight:600}
+.cta-band{background:linear-gradient(135deg,#0b0a3d,#115e59);border-radius:24px;color:#fff;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:28px;margin:52px 0 68px;flex-wrap:wrap}
+.cta-band h2{color:#fff;margin:0 0 8px;font-size:30px}.cta-band p{color:#ccfbf1;margin:0}
+.cta-band a{background:#fff;color:var(--teal);font-weight:800;padding:13px 26px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.site-footer{background:#0b1220;color:#cbd5e1;margin-top:0}
+.site-footer-inner{max-width:1200px;margin:0 auto;padding:52px 24px 28px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;font-size:15px;line-height:1.65}
+@media(max-width:900px){.site-footer-inner{grid-template-columns:1fr}}
+.site-footer img{height:36px;width:auto;display:block;filter:brightness(0) invert(1)}
+.site-footer p{margin:10px 0 0;color:#94a3b8}
+.site-footer .col-title{font-weight:800;color:#fff;margin:0 0 12px}
+.site-footer ul{list-style:none;margin:0;padding:0}.site-footer li{margin:8px 0}
+.site-footer a{color:#cbd5e1;text-decoration:none}.site-footer a:hover{color:var(--mint-light)}
+.site-footer .copyright{text-align:center;font-size:13px;color:#64748b;border-top:1px solid #1e293b;padding:20px 24px;margin:0}
+.ad-slot{text-align:center;max-width:100%;overflow:hidden;margin:20px auto;min-height:50px}
+</style>
+<meta name="monetag" content="a3b8958945ff8b22d2568343cb2e8e85">
+<script>(function(s){s.dataset.zone='12507592',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script><script>(function(s){s.dataset.zone='12507586',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+</head>
+<body>
+<header class="site-header">
+<div class="site-header-inner">
+<a href="https://blog.kluzar.com/" aria-label="Kluzar blog home"><img src="https://kluzar.com/logo.png" alt="Kluzar" width="76" height="38"></a>
+<nav aria-label="Main navigation">
+<a href="https://blog.kluzar.com/category/free-ai/">Free AI</a>
+<a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools</a>
+<a href="https://blog.kluzar.com/category/cyber-security/">Cyber Security</a>
+<a href="https://blog.kluzar.com/category/trending/">Trending</a>
+<a href="https://blog.kluzar.com/category/money-2027/">Money &amp; 2027</a>
+<a href="https://tech.kluzar.com/">Tools</a>
+</nav>
+<a class="cta" href="https://contact.kluzar.com/">Get a Website &rarr;</a>
+</div>
+</header>
+<main>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://blog.kluzar.com/">Home</a> &rsaquo; <a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools</a> &rsaquo; Nested JSON to CSV: Flatten Objects and Arrays Right</nav>
+<article class="article">
+<p class="kicker">Tech Tools</p>
+<h1>Nested JSON to CSV: Flatten Objects and Arrays Right</h1>
+<div class="ad-slot"><script>if(window.innerWidth>=760){document.write('<script>atOptions = {\'key\' : \'547dd19abd3ae3621c5064577f471107\',\'format\' : \'iframe\',\'height\' : 90,\'width\' : 728,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/547dd19abd3ae3621c5064577f471107"><\/script>')}</script><script>if(window.innerWidth<760){document.write('<script>atOptions = {\'key\' : \'ffc20cf37ea1c3955c1528db4af77c84\',\'format\' : \'iframe\',\'height\' : 50,\'width\' : 320,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/ffc20cf37ea1c3955c1528db4af77c84"><\/script>')}</script></div>
+<p class="deck">CSV is a flat grid and JSON is a tree. The conversion is easy until an object sits inside a record or a list sits inside an order — here is how to flatten both without silently losing data.</p>
+<p class="byline"><span class="avatar" aria-hidden="true">Z</span><span>By <b><a href="https://blog.kluzar.com/about/">Zain Naveed</a></b>, Kluzar<br>18 December 2026 &middot; 9-minute read</span></p>
+<nav class="contents" aria-label="Contents"><div class="label">Contents</div><ol><li><a href="#worked-example">A worked example: orders with nested customers and items</a></li><li><a href="#flatten-objects">How do nested objects become CSV columns?</a></li><li><a href="#arrays">What should arrays become: one cell, many columns, or many rows?</a></li><li><a href="#wrapped">What if the records are wrapped inside an object?</a></li><li><a href="#code">Converting nested JSON to CSV in code</a></li><li><a href="#excel-traps">Why does the CSV look wrong in Excel or Google Sheets?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#references">References</a></li></ol></nav>
+<div class="answer"><span class="label">Quick answer</span><p>To convert nested JSON to CSV, flatten each nested object into dotted columns — <code>customer.city</code> becomes a column named <code>customer.city</code> — and decide what arrays become: joined text in one cell, one column per position, or one row per item. Paste the JSON into a <a href="https://tech.kluzar.com/json-csv/">JSON to CSV converter</a> for a quick file, but make those decisions first.</p></div>
+
+<p>The mismatch is structural. JSON nests: an order contains a customer object, which contains an address, and a list of items, each with its own fields. CSV, as documented in <a href="https://www.rfc-editor.org/rfc/rfc4180.txt">RFC 4180</a>, is records separated by line breaks and fields separated by commas — a rectangle with no nesting at all. Every JSON-to-CSV conversion is therefore a flattening decision, and the failures people hit — columns that shift, lists crammed into one unreadable cell, totals that no longer add up — come from letting a tool decide by default instead of choosing.</p>
+<h2 id="worked-example">A worked example: orders with nested customers and items</h2>
+<p>Here is a small but realistic API response. Two orders, each with a nested customer object and a list of items; the second order's customer has no city, which is exactly the kind of irregularity real data contains.</p>
+<pre><code>[
+  {
+    "id": 1001,
+    "customer": { "name": "Ava Lopez", "city": "Austin, TX" },
+    "items": [
+      { "sku": "A-1", "qty": 2 },
+      { "sku": "B-7", "qty": 1 }
+    ],
+    "total": 59.5
+  },
+  {
+    "id": 1002,
+    "customer": { "name": "Ben Carter" },
+    "items": [
+      { "sku": "A-1", "qty": 1 }
+    ],
+    "total": 20
+  }
+]</code></pre>
+<p>Before converting anything, make sure the JSON itself is valid — one trailing comma stops every converter. A <a href="https://tech.kluzar.com/json-formatter/">JSON formatter</a> both validates and indents it; our guide to a <a href="https://blog.kluzar.com/free-json-formatter-online/">free JSON formatter online</a> shows how to spot the offending line. Then work through the two flattening decisions.</p>
+<h2 id="flatten-objects">How do nested objects become CSV columns?</h2>
+<p>Nested objects flatten by path. Each leaf value gets a column named by joining the keys from the record root with a dot, so <code>customer.name</code> and <code>customer.city</code> become two columns. The column set is the union across all records: because one customer has a city and the other does not, the <code>customer.city</code> column exists and Ben Carter's cell is simply empty. Missing keys produce empty cells, never shifted columns — if your output shifts, the converter is broken, not the data.</p>
+<table>
+<thead><tr><th>JSON shape</th><th>Flattening rule</th><th>Result in CSV</th></tr></thead>
+<tbody>
+<tr><td>Nested object</td><td>Join the key path with a dot</td><td><code>customer.city</code> column</td></tr>
+<tr><td>Key missing in some records</td><td>Column exists anyway (union of all keys)</td><td>Empty cell for those rows</td></tr>
+<tr><td>Array of plain values, e.g. tags</td><td>Join, index, or expand — your choice</td><td>One cell, several columns, or several rows</td></tr>
+<tr><td>Array of objects, e.g. items</td><td>Usually expand to one row per item</td><td>Parent fields repeat on each row</td></tr>
+<tr><td>Value containing a comma or quote</td><td>Wrap the field in double quotes, double inner quotes</td><td><code>"Austin, TX"</code> stays one field</td></tr>
+</tbody>
+</table>
+<p>Flattening only the objects in the example gives:</p>
+<pre><code>id,customer.name,customer.city,total
+1001,Ava Lopez,"Austin, TX",59.5
+1002,Ben Carter,,20</code></pre>
+<p>Note the quoting: <code>Austin, TX</code> contains a comma, so the field is wrapped in double quotes. RFC 4180 requires fields containing commas, double quotes or line breaks to be enclosed in double quotes, with a quote inside the field written twice. Any converter that skips this produces a file where that row appears to have an extra column — the single most common cause of "my CSV is broken in Excel".</p>
+<h2 id="arrays">What should arrays become: one cell, many columns, or many rows?</h2>
+<p>Arrays are where conversions go wrong, because there are three reasonable answers and they produce different spreadsheets. Choose by what the list means, not by what the tool defaults to.</p>
+<h3>Join values into one cell</h3>
+<p>Best for labels and tags you only need to read, not calculate on. The items list cannot be joined meaningfully — it holds objects, not plain values — but a <code>tags: ["new", "vip"]</code> field joins cleanly into <code>new; vip</code>. Use a separator that cannot appear in the values, and remember the joined cell is text: a spreadsheet cannot sum or filter its parts separately.</p>
+<h3>One column per position</h3>
+<p>Best for short, fixed-length lists such as coordinates or a top-three ranking. The example's items would become <code>items.0.sku</code>, <code>items.0.qty</code>, <code>items.1.sku</code>, <code>items.1.qty</code>. This keeps values in separate cells but bakes position into the schema: an order with five items needs ten columns, most of them empty for everyone else, and "all rows where sku is A-1" becomes a search across many columns.</p>
+<h3>Expand into one row per item</h3>
+<p>Best for line items, events and anything you intend to filter, group or sum — which is most real analysis. Each item becomes a row and the parent order's fields repeat:</p>
+<pre><code>id,customer.name,customer.city,sku,qty,total
+1001,Ava Lopez,"Austin, TX",A-1,2,59.5
+1001,Ava Lopez,"Austin, TX",B-7,1,59.5
+1002,Ben Carter,,A-1,1,20</code></pre>
+<p>This is the shape spreadsheets and databases want: one row per fact, every column one meaning. It carries one trap worth stating plainly — parent values repeat, so summing the <code>total</code> column now double-counts order 1001. Either drop parent totals from the expanded file, keep them in a separate orders file, or sum with that repetition in mind. The conversion is correct; the naive total is not.</p>
+<h2 id="wrapped">What if the records are wrapped inside an object?</h2>
+<p>API responses rarely return a bare array. More often the records sit under a key, as in <code>{ "data": [ ... ], "page": 1 }</code> or <code>{ "results": { "items": [ ... ] } }</code>. Converting the whole response as if it were one record produces a single useless row. Point the converter at the array that holds the records — the <code>data</code> key, or the <code>results.items</code> path — and ignore the envelope, or keep envelope fields such as a page number only if you genuinely need them on every row. If the output has one row and dozens of columns with names like <code>data.0.customer.name</code>, you converted the envelope instead of the records.</p>
+<div class="ad-slot"><script>if(window.innerWidth>=500){document.write('<script>atOptions = {\'key\' : \'68165e257e2dd001441379fc7f1dd152\',\'format\' : \'iframe\',\'height\' : 60,\'width\' : 468,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/68165e257e2dd001441379fc7f1dd152"><\/script>')}</script></div>
+<h2 id="code">Converting nested JSON to CSV in code</h2>
+<p>For repeatable jobs, code beats pasting. In Python, pandas' <code>json_normalize</code> exists for exactly this: it normalizes semi-structured JSON into a flat table, flattening nested objects into dotted columns, and its <code>record_path</code> and <code>meta</code> arguments expand a nested list into rows while carrying parent fields down.</p>
+<pre><code>import json
+import pandas as pd
+
+with open("orders.json", encoding="utf-8") as f:
+    orders = json.load(f)
+
+# One row per order, nested objects flattened
+flat = pd.json_normalize(orders)
+flat.to_csv("orders.csv", index=False)
+
+# One row per item, parent fields repeated
+items = pd.json_normalize(
+    orders,
+    record_path="items",
+    meta=["id", "total", ["customer", "name"], ["customer", "city"]],
+    errors="ignore",
+)
+items.to_csv("order_items.csv", index=False)</code></pre>
+<p>Two details matter. <code>errors="ignore"</code> stops a missing nested key — Ben Carter's absent city — from raising an error, leaving an empty cell instead. And a record whose items list is empty produces no rows at all under <code>record_path</code>, so an order with no items vanishes from the expanded file; check row counts against the source if that matters. In JavaScript, the same flattening is a short recursive walk that builds dotted keys, followed by careful CSV escaping — quote any field containing a comma, quote or newline, and double the quotes inside. Whichever language you use, validate the input first; if the source is XML rather than JSON, an <a href="https://tech.kluzar.com/xml-formatter/">XML formatter</a> will at least confirm it is well-formed before you convert it by another route.</p>
+<h2 id="excel-traps">Why does the CSV look wrong in Excel or Google Sheets?</h2>
+<p>Four traps account for nearly every complaint. First, encoding: names with accents turn into mojibake when Excel guesses the encoding, so save as UTF-8 and, for Excel specifically, a UTF-8 byte order mark at the start of the file makes the guess correct. Second, delimiters: some locales expect semicolons because commas are decimal separators, so a comma file opens as one wide column — import through the text-import dialog and choose the delimiter explicitly. Third, leading zeros and long IDs: Excel helpfully converts <code>00123</code> to <code>123</code> and long numeric IDs to scientific notation, destroying data on open; keep IDs as text, and never let a spreadsheet be the only copy. Fourth, formula injection: a cell beginning with <code>=</code>, <code>+</code>, <code>-</code> or <code>@</code> can be interpreted as a formula when the file came from user input, so prefix such cells with an apostrophe when the data is untrusted. The same care about what a string means in context applies to identifiers generally — our guide to a <a href="https://blog.kluzar.com/uuid-generator-online/">UUID generator</a> covers why IDs should stay opaque text, and you can mint test IDs with the <a href="https://tech.kluzar.com/uuid-generator/">UUID generator</a> when building sample data like the example above.</p>
+<p>Finally, check the result before sharing it: row count against the source, a spot-check of a record with missing keys, a search for <code>[object</code> or stray brackets that betray an unflattened list, and one value containing a comma to confirm quoting survived. A <a href="https://tech.kluzar.com/text-analyzer/">text analyzer</a> gives a fast character and line count for a sanity check on large outputs. If you need the reverse direction later, dotted column names are what let a CSV be re-nested into objects, so keep them rather than renaming columns to spaces.</p>
+<div class="ad-slot"><script>atOptions = {'key' : '37c6e2afdafebc14b261db03f08e8ea9','format' : 'iframe','height' : 250,'width' : 300,'params' : {}};</script><script data-cfasync="false" src="https://bauval.org/22/37c6e2afdafebc14b261db03f08e8ea9"></script></div>
+<h2 id="faq">Frequently asked questions</h2>
+<h3>How do I convert nested JSON to CSV online for free?</h3>
+<p>Paste the JSON array into a <a href="https://tech.kluzar.com/json-csv/">JSON to CSV converter</a>, confirm the preview shows one row per record with dotted columns for nested objects, choose how arrays are handled, then copy or download the CSV. Check a record with a missing key and a value containing a comma before using the file.</p>
+<h3>What happens to arrays inside JSON records?</h3>
+<p>That is a choice, not a given. Arrays of plain values can be joined into one cell or spread across numbered columns; arrays of objects, like order items, usually expand into one row per item with parent fields repeated. Joining is for reading, expanding is for filtering and summing.</p>
+<h3>Why are some cells empty after conversion?</h3>
+<p>Because the column set is the union of keys across all records. If one record has <code>customer.city</code> and another does not, the column exists and the second record's cell is empty. Empty cells are correct; shifted columns are not, and usually mean a comma inside a value was not quoted.</p>
+<h3>How do I keep commas inside values from breaking columns?</h3>
+<p>Wrap any field containing a comma, double quote or line break in double quotes, and write a quote inside the field as two quotes — the rule RFC 4180 sets out. <code>"Austin, TX"</code> is one field; without the quotes it reads as two. A correct converter does this automatically.</p>
+<h3>Should I use a converter or write code?</h3>
+<p>Use a converter for one-off files and quick checks. Write code — pandas <code>json_normalize</code> in Python, or a flattening walk in JavaScript — when the conversion repeats, the file is large, or the data is sensitive enough that it should never be pasted into a website at all.</p>
+<h2 id="references">References</h2>
+<ul>
+<li><a href="https://www.rfc-editor.org/rfc/rfc4180.txt">RFC 4180 — Common Format and MIME Type for Comma-Separated Values (CSV) Files</a>, IETF, October 2005.</li>
+<li><a href="https://pandas.pydata.org/pandas-docs/version/2.0/reference/io.html">pandas input/output reference — json_normalize</a>, pandas documentation.</li>
+</ul>
+<p>Next step: run your own export through the <a href="https://tech.kluzar.com/json-csv/">JSON to CSV converter</a>, expand the item list into rows, and verify the row count before opening it in a spreadsheet. More utilities live on the <a href="https://tech.kluzar.com/">Kluzar free tools</a> index.</p>
+<div class="next-steps">
+<h2>More from the Kluzar blog</h2>
+<ul><li><a href="https://blog.kluzar.com/website-not-showing-up-on-google/">Website Not Showing Up on Google? Fix It Step by Step</a></li><li><a href="https://blog.kluzar.com/how-long-does-seo-take/">How Long Does SEO Take? Real Timelines for Websites</a></li><li><a href="https://blog.kluzar.com/free-json-formatter-online/">Free JSON Formatter Online: Format and Validate JSON</a></li><li><a href="https://blog.kluzar.com/free-qr-code-generator/">Free QR Code Generator: Create QR Codes in Seconds</a></li><li><a href="https://blog.kluzar.com/regex-tester-online/">Regex Tester Online: Test Regular Expressions Free</a></li><li><a href="https://blog.kluzar.com/uuid-generator-online/">UUID Generator Online: Create UUID v4 Free Instantly</a></li></ul>
+<p>Browse more <a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools articles</a> or use the <a href="https://tech.kluzar.com/">free tools at tech.kluzar.com</a>.</p>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<div>
+<img src="https://kluzar.com/logo.png" alt="Kluzar" width="72" height="36">
+<p>Kluzar builds and manages websites for businesses, and publishes plain-English guides on free AI, tech tools, cyber security and the searches America is making today. Serving worldwide.</p>
+</div>
+<div>
+<p class="col-title">Categories</p>
+<ul>
+<li><a href="https://blog.kluzar.com/category/free-ai/">Free AI</a></li>
+<li><a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools</a></li>
+<li><a href="https://blog.kluzar.com/category/cyber-security/">Cyber Security</a></li>
+<li><a href="https://blog.kluzar.com/category/trending/">Trending</a></li>
+<li><a href="https://blog.kluzar.com/category/money-2027/">Money &amp; 2027</a></li>
+</ul>
+</div>
+<div>
+<p class="col-title">Kluzar</p>
+<ul>
+<li><a href="https://blog.kluzar.com/about/">About</a></li>
+<li><a href="https://blog.kluzar.com/contact/">Contact</a></li>
+<li><a href="https://kluzar.com/">kluzar.com</a></li>
+<li><a href="https://services.kluzar.com/">Services</a></li>
+<li><a href="https://payments.kluzar.com/">Pricing</a></li>
+<li><a href="https://tech.kluzar.com/">Free tools</a></li>
+<li><a href="https://www.youtube.com/@kluzar.official">YouTube</a></li>
+</ul>
+</div>
+<div>
+<p class="col-title">Legal</p>
+<ul>
+<li><a href="https://blog.kluzar.com/privacy/">Privacy Policy</a></li>
+<li><a href="https://blog.kluzar.com/terms/">Terms</a></li>
+<li><a href="https://blog.kluzar.com/disclaimer/">Disclaimer</a></li>
+<li><a href="tel:+923285049744">+92 328 5049744</a></li>
+<li><a href="mailto:info@kluzar.com">info@kluzar.com</a></li>
+</ul>
+</div>
+</div>
+<p class="copyright">&copy; 2026 Kluzar. All rights reserved.</p>
+</footer>
+<script>if(window.innerWidth>=1180){document.write('<div style="position:fixed;left:12px;top:120px;z-index:5"><script>atOptions = {\'key\' : \'ccd196f165a59fe3de64187778ee6fed\',\'format\' : \'iframe\',\'height\' : 600,\'width\' : 160,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/ccd196f165a59fe3de64187778ee6fed"><\/script></div>')}</script><script>if(window.innerWidth>=1180){document.write('<div style="position:fixed;right:12px;top:120px;z-index:5"><script>atOptions = {\'key\' : \'97c32a61e8692124f2f0f31c35034959\',\'format\' : \'iframe\',\'height\' : 300,\'width\' : 160,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/97c32a61e8692124f2f0f31c35034959"><\/script></div>')}</script>
+</body>
+</html>

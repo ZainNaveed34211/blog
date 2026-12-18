@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Decode a JWT Token Online: Header, Claims and Expiry</title>
+<meta name="description" content="Decode a JWT token online to read its header, claims and expiry without a secret key. See what decoding proves, what it does not, and how to check exp safely.">
+<link rel="canonical" href="https://blog.kluzar.com/decode-jwt-token-online-safely/">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Decode a JWT Token Online: Header, Claims and Expiry">
+<meta property="og:description" content="Decode a JWT token online to read its header, claims and expiry without a secret key. See what decoding proves, what it does not, and how to check exp safely.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.kluzar.com/decode-jwt-token-online-safely/">
+<meta property="og:image" content="https://kluzar.com/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Decode a JWT Token Online: Header, Claims and Expiry">
+<meta name="twitter:description" content="Decode a JWT token online to read its header, claims and expiry without a secret key. See what decoding proves, what it does not, and how to check exp safely.">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="https://kluzar.com/favicon.png">
+<link rel="icon" type="image/png" href="https://kluzar.com/favicon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Decode a JWT Token Online: Header, Claims and Expiry", "description": "Decode a JWT token online to read its header, claims and expiry without a secret key. See what decoding proves, what it does not, and how to check exp safely.", "image": "https://kluzar.com/logo.png", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Person", "name": "Zain Naveed", "url": "https://blog.kluzar.com/about/"}, "publisher": {"@type": "Organization", "name": "Kluzar", "url": "https://kluzar.com/", "logo": {"@type": "ImageObject", "url": "https://kluzar.com/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://blog.kluzar.com/decode-jwt-token-online-safely/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blog.kluzar.com/"}, {"@type": "ListItem", "position": 2, "name": "Tech Tools", "item": "https://blog.kluzar.com/category/tech-tools/"}, {"@type": "ListItem", "position": 3, "name": "Decode a JWT Token Online: Header, Claims and Expiry", "item": "https://blog.kluzar.com/decode-jwt-token-online-safely/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I decode a JWT without the secret key?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The header and payload are Base64URL-encoded JSON, so anyone holding the token can read them with no key at all. The secret or private key is needed to verify the signature — to prove the claims were issued by the right party and not altered. Reading and trusting are different operations."}}, {"@type": "Question", "name": "Is a JWT encrypted?", "acceptedAnswer": {"@type": "Answer", "text": "A signed JWT is not encrypted; its payload is readable by design. Encryption is a separate format, JWE, which has five segments instead of three. If your token has three parts, assume everyone who sees it can read the claims, and keep sensitive data out of the payload."}}, {"@type": "Question", "name": "How do I check if a JWT has expired?", "acceptedAnswer": {"@type": "Answer", "text": "Decode the payload and compare the exp claim — seconds since 1970-01-01 UTC — with the current time in the same units. If now is on or after exp , the token must not be accepted. Also check nbf : a token used before its not-before time is equally invalid, which often points to clock skew between issuer and server."}}, {"@type": "Question", "name": "What does alg HS256 versus RS256 mean?", "acceptedAnswer": {"@type": "Answer", "text": "HS256 signs with HMAC and a shared secret: the same secret signs and verifies, so every verifier can also forge tokens. RS256 signs with an RSA private key and verifies with the public key, so verifiers never hold signing power. Either can be correct; the critical rule is that your server pins the algorithm it expects instead of trusting the token's header."}}, {"@type": "Question", "name": "Why should I never paste my signing secret into a decoder?", "acceptedAnswer": {"@type": "Answer", "text": "Because the secret is the one thing that makes tokens trustworthy. A web page that receives it — or logs it, or is compromised later — can mint valid tokens for any user. Verify signatures in your own code with a maintained library, and if a production secret has ever been pasted into a website, rotate it."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T30S2TK79K"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-T30S2TK79K');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3050978093233454" crossorigin="anonymous"></script>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('/fonts/inter-var.woff2') format('woff2');}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+:root{--ink:#0b1220;--body:#334155;--muted:#64748b;--teal:#0f766e;--teal-dark:#115e59;--mint:#14b8a6;--mint-light:#5eead4;--bg:#f8fafc;--card:#fff;--line:#e2e8f0;--navy:#141272}
+body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--body);background:var(--bg);font-size:18px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--teal)}a:hover{color:var(--teal-dark)}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.site-header-inner{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site-header-inner img{height:38px;width:auto;display:block}
+.site-header nav{display:flex;gap:24px;font-size:15px;font-weight:600}
+.site-header nav a{color:#1e293b;text-decoration:none}.site-header nav a:hover{color:var(--teal)}
+.site-header .cta{font-size:15px;font-weight:700;color:#fff;background:var(--teal);border-radius:999px;padding:11px 22px;text-decoration:none;white-space:nowrap;box-shadow:0 8px 20px rgba(15,118,110,.28)}
+.site-header .cta:hover{background:var(--teal-dark);color:#fff}
+@media(max-width:860px){.site-header nav{display:none}}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.breadcrumb{max-width:820px;margin:0 auto;padding:26px 24px 0;font-size:13px;font-weight:600;color:var(--muted)}
+.breadcrumb a{color:var(--muted);text-decoration:none}.breadcrumb a:hover{color:var(--teal)}
+.article{max-width:820px;margin:0 auto;padding:18px 24px 70px}
+.kicker{display:inline-block;font-size:11px;letter-spacing:.18em;font-weight:800;text-transform:uppercase;color:var(--teal);background:#f0fdfa;border:1px solid #99f6e4;padding:5px 11px;border-radius:999px;margin:0 0 16px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.12;font-weight:800;color:var(--ink);margin:0 0 16px;letter-spacing:-.025em}
+.deck{font-size:20px;line-height:1.6;color:var(--muted);margin:0 0 8px}
+.byline{display:flex;align-items:center;gap:14px;margin:24px 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.byline .avatar{width:46px;height:46px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex:none}
+.byline b{color:var(--ink)}.byline a{color:var(--ink);text-decoration:none}.byline a:hover{color:var(--teal)}
+.answer{background:#f0fdfa;border:1px solid #99f6e4;border-left:5px solid var(--teal);border-radius:14px;padding:20px 24px;margin:26px 0}
+.answer .label{display:block;color:var(--teal);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.answer p{margin:0}
+.contents{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:0 0 30px}
+.contents .label{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.contents ol{margin:0;padding-left:20px;font-size:15px;line-height:1.6}
+.contents li{margin-bottom:6px}.contents a{color:var(--ink);text-decoration:none}.contents a:hover{color:var(--teal)}
+.article p{margin:0 0 22px}
+.article h2{font-size:29px;line-height:1.25;font-weight:800;letter-spacing:-.02em;color:var(--ink);margin:46px 0 16px}
+.article h3{font-size:21px;line-height:1.35;font-weight:700;color:var(--ink);margin:32px 0 10px}
+.article ul,.article ol{margin:0 0 22px;padding-left:24px}.article li{margin-bottom:9px}
+.article li::marker{color:var(--teal)}
+blockquote{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid var(--mint);color:var(--muted);font-style:italic}
+code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:14px;background:#f0fdfa;border:1px solid #ccfbf1;padding:2px 6px;border-radius:4px;color:var(--ink)}
+pre{background:#0b1220;color:#ccfbf1;padding:18px;border-radius:12px;overflow-x:auto;margin:0 0 22px}
+pre code{background:none;border:0;color:inherit;padding:0}
+figure{margin:32px 0}figure img{display:block;width:100%;height:auto;border-radius:14px}
+figcaption{font-size:14px;color:var(--muted);padding:12px 4px}
+.table-wrap{overflow-x:auto;margin:0 0 24px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55;margin:0 0 24px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+th{background:var(--navy);color:#fff;text-align:left;padding:13px 16px;font-size:13px;letter-spacing:.04em}
+td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+.callout{background:#fff;border:1px solid var(--line);border-left:5px solid var(--mint);border-radius:14px;padding:20px 22px;margin:28px 0}
+.callout p{margin:0}.callout .label{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.abstract{font-size:20px;line-height:1.6}
+.references{font-size:15px}.references li{margin-bottom:10px;word-break:break-word}
+.next-steps{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin-top:52px}
+.next-steps h2{margin-top:0;font-size:24px}
+.next-steps ul{margin:0;padding-left:20px}
+.hero{background:linear-gradient(135deg,#0b0a3d,#141272 55%,#115e59);color:#fff;padding:68px 0 60px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(20,184,166,.32),transparent 70%)}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.22em;font-weight:800;color:var(--mint-light);border:1px solid rgba(94,234,212,.45);padding:7px 14px;border-radius:999px}
+.hero h1{color:#fff;font-size:clamp(36px,6vw,60px);max-width:780px;margin:22px 0 18px;position:relative;z-index:2}
+.hero h1 span{color:var(--mint-light)}
+.hero p{font-size:19px;line-height:1.65;color:#ccfbf1;max-width:660px;position:relative;z-index:2}
+.stats{display:flex;gap:42px;margin-top:36px;flex-wrap:wrap;position:relative;z-index:2}
+.stats b{display:block;font-size:26px;color:#fff}.stats span{font-size:13px;color:#99f6e4}
+section.block{padding:52px 0 8px}
+.sec-head{margin-bottom:24px}.sec-head h2{font-size:34px;letter-spacing:-.02em;color:var(--ink);font-weight:800;margin:0}
+.sec-head p{color:var(--muted);margin:6px 0 0}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:14px;color:#1e293b;text-decoration:none}
+.chip:hover{border-color:var(--mint);color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(15,23,42,.10);border-color:var(--mint-light)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.16em;font-weight:800;color:var(--teal);background:#f0fdfa;border:1px solid #99f6e4;padding:5px 11px;border-radius:999px;text-transform:uppercase}
+.card h3{font-size:20px;line-height:1.35;color:var(--ink);margin:14px 0 10px}
+.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{color:var(--teal)}
+.card p{font-size:15px;line-height:1.6;color:var(--muted);flex:1;margin:0}
+.card .meta{font-size:13px;color:var(--muted);margin-top:16px;font-weight:600}
+.cta-band{background:linear-gradient(135deg,#0b0a3d,#115e59);border-radius:24px;color:#fff;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:28px;margin:52px 0 68px;flex-wrap:wrap}
+.cta-band h2{color:#fff;margin:0 0 8px;font-size:30px}.cta-band p{color:#ccfbf1;margin:0}
+.cta-band a{background:#fff;color:var(--teal);font-weight:800;padding:13px 26px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.site-footer{background:#0b1220;color:#cbd5e1;margin-top:0}
+.site-footer-inner{max-width:1200px;margin:0 auto;padding:52px 24px 28px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;font-size:15px;line-height:1.65}
+@media(max-width:900px){.site-footer-inner{grid-template-columns:1fr}}
+.site-footer img{height:36px;width:auto;display:block;filter:brightness(0) invert(1)}
+.site-footer p{margin:10px 0 0;color:#94a3b8}
+.site-footer .col-title{font-weight:800;color:#fff;margin:0 0 12px}
+.site-footer ul{list-style:none;margin:0;padding:0}.site-footer li{margin:8px 0}
+.site-footer a{color:#cbd5e1;text-decoration:none}.site-footer a:hover{color:var(--mint-light)}
+.site-footer .copyright{text-align:center;font-size:13px;color:#64748b;border-top:1px solid #1e293b;padding:20px 24px;margin:0}
+.ad-slot{text-align:center;max-width:100%;overflow:hidden;margin:20px auto;min-height:50px}
+</style>
+<meta name="monetag" content="a3b8958945ff8b22d2568343cb2e8e85">
+<script>(function(s){s.dataset.zone='12507592',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script><script>(function(s){s.dataset.zone='12507586',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+</head>
+<body>
+<header class="site-header">
+<div class="site-header-inner">
+<a href="https://blog.kluzar.com/" aria-label="Kluzar blog home"><img src="https://kluzar.com/logo.png" alt="Kluzar" width="76" height="38"></a>
+<nav aria-label="Main navigation">
+<a href="https://blog.kluzar.com/category/free-ai/">Free AI</a>
+<a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools</a>
+<a href="https://blog.kluzar.com/category/cyber-security/">Cyber Security</a>
+<a href="https://blog.kluzar.com/category/trending/">Trending</a>
+<a href="https://blog.kluzar.com/category/money-2027/">Money &amp; 2027</a>
+<a href="https://tech.kluzar.com/">Tools</a>
+</nav>
+<a class="cta" href="https://contact.kluzar.com/">Get a Website &rarr;</a>
+</div>
+</header>
+<main>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://blog.kluzar.com/">Home</a> &rsaquo; <a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools</a> &rsaquo; Decode a JWT Token Online: Header, Claims and Expiry</nav>
+<article class="article">
+<p class="kicker">Tech Tools</p>
+<h1>Decode a JWT Token Online: Header, Claims and Expiry</h1>
+<div class="ad-slot"><script>if(window.innerWidth>=760){document.write('<script>atOptions = {\'key\' : \'547dd19abd3ae3621c5064577f471107\',\'format\' : \'iframe\',\'height\' : 90,\'width\' : 728,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/547dd19abd3ae3621c5064577f471107"><\/script>')}</script><script>if(window.innerWidth<760){document.write('<script>atOptions = {\'key\' : \'ffc20cf37ea1c3955c1528db4af77c84\',\'format\' : \'iframe\',\'height\' : 50,\'width\' : 320,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/ffc20cf37ea1c3955c1528db4af77c84"><\/script>')}</script></div>
+<p class="deck">Anyone holding a JWT can read it — no secret key needed. Here is how to decode one, read every claim correctly, and avoid the one mistake that turns a debugging step into a security hole.</p>
+<p class="byline"><span class="avatar" aria-hidden="true">Z</span><span>By <b><a href="https://blog.kluzar.com/about/">Zain Naveed</a></b>, Kluzar<br>18 December 2026 &middot; 9-minute read</span></p>
+<nav class="contents" aria-label="Contents"><div class="label">Contents</div><ol><li><a href="#three-parts">What are the three parts of a JWT?</a></li><li><a href="#worked-example">A worked example: decoding a token by hand</a></li><li><a href="#claims">How do you read the claims: iss, sub, aud, exp, nbf, iat?</a></li><li><a href="#decode-vs-verify">Decoding is not verifying — what is the difference?</a></li><li><a href="#safe-pasting">Is it safe to paste a real token into an online decoder?</a></li><li><a href="#troubleshooting">Why does my token fail to decode, or decode to nonsense?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#references">References</a></li></ol></nav>
+<div class="answer"><span class="label">Quick answer</span><p>To decode a JWT token online, paste the full token — all three dot-separated parts — into a <a href="https://tech.kluzar.com/jwt-decoder/">JWT decoder</a> and read the header and payload it shows. No secret key is needed: the first two parts are only Base64URL-encoded JSON, so decoding reveals the claims and expiry but proves nothing about who issued the token.</p></div>
+
+<p>That last sentence is the whole subject of this guide. Developers decode tokens every day to answer ordinary questions: why did the API return 401, which user is this token for, when does it expire, is it even meant for this service? Decoding answers those questions in seconds. The danger starts when a decoded payload is treated as a verified one — when "I can read the role claim" quietly becomes "the role claim must be true". A signed JWT, as the <a href="https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_Cheat_Sheet.html">OWASP JSON Web Token Cheat Sheet</a> puts it, is protected by a signature precisely so claims cannot be forged or altered; reading the claims without checking that signature skips the protection entirely.</p>
+<h2 id="three-parts">What are the three parts of a JWT?</h2>
+<p>A compact JWT is three Base64URL segments joined by dots: header, payload and signature. <a href="https://www.rfc-editor.org/rfc/inline-errata/rfc7519.html">RFC 7519</a>, the JSON Web Token standard, defines a JWT as a compact, URL-safe way of representing claims transferred between two parties, with the claims encoded as a JSON object. The header names the signing algorithm, the payload carries the claims, and the signature is computed over the first two segments so any later edit is detectable.</p>
+<table>
+<thead><tr><th>Part</th><th>What it contains</th><th>Readable without a key?</th></tr></thead>
+<tbody>
+<tr><td>Header</td><td><code>alg</code> (signing algorithm), <code>typ</code> (usually <code>JWT</code>), sometimes <code>kid</code> (key ID)</td><td>Yes — Base64URL-encoded JSON</td></tr>
+<tr><td>Payload</td><td>Claims: who the token is about, who issued it, who it is for, when it expires</td><td>Yes — Base64URL-encoded JSON</td></tr>
+<tr><td>Signature</td><td>HMAC or digital signature over <code>header.payload</code></td><td>Visible as text, but checking it needs the key</td></tr>
+</tbody>
+</table>
+<p>Base64URL is an encoding, not encryption. It uses a URL-safe alphabet and drops padding so the token survives headers and URLs — the same family of percent- and character-encoding rules that our <a href="https://tech.kluzar.com/url-tool/">URL encoder and decoder</a> handles for ordinary links. Anyone who can copy the token can reverse the encoding. That is why a JWT payload should never contain a password, a private note, or anything else you would not print on a postcard: signed means tamper-evident, not secret.</p>
+<h2 id="worked-example">A worked example: decoding a token by hand</h2>
+<p>Take the demonstration token used in OWASP's cheat sheet. It is a public example, not a real credential, which makes it safe to paste anywhere:</p>
+<pre><code>eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c</code></pre>
+<p>Split it at the dots and Base64URL-decode the first segment and you get the header:</p>
+<pre><code>{
+  "alg": "HS256",
+  "typ": "JWT"
+}</code></pre>
+<p>Decode the second segment and you get the payload:</p>
+<pre><code>{
+  "sub": "1234567890",
+  "name": "John Doe",
+  "iat": 1516239022
+}</code></pre>
+<p>Three facts fall out immediately. The token was signed with HS256, meaning HMAC with SHA-256 and a shared secret. It is about subject <code>1234567890</code>. And it has an issued-at time but no <code>exp</code> claim at all — nothing in the token itself says when it stops being valid. If you are checking why a real token was rejected and the payload looks like this, missing or malformed expiry is a prime suspect. If the decoded JSON comes out as one long line, running it through a <a href="https://tech.kluzar.com/json-formatter/">JSON formatter</a> makes nested claims readable; our guide to a <a href="https://blog.kluzar.com/free-json-formatter-online/">free JSON formatter online</a> covers that step.</p>
+<h2 id="claims">How do you read the claims: iss, sub, aud, exp, nbf, iat?</h2>
+<p>RFC 7519 registers seven short claim names, each optional in the standard itself, so your application decides which ones it requires. The table below is the reading guide to keep beside the decoder.</p>
+<table>
+<thead><tr><th>Claim</th><th>Means</th><th>What to check when debugging</th></tr></thead>
+<tbody>
+<tr><td><code>iss</code></td><td>Issuer — who created and signed the token</td><td>Matches the issuer your app trusts, character for character</td></tr>
+<tr><td><code>sub</code></td><td>Subject — who or what the token is about</td><td>The user or service ID you expected, scoped to that issuer</td></tr>
+<tr><td><code>aud</code></td><td>Audience — who the token is intended for</td><td>Your API's identifier is present; a token minted for another service must be rejected</td></tr>
+<tr><td><code>exp</code></td><td>Expiration time</td><td>Still in the future; on or after this moment the token must not be accepted</td></tr>
+<tr><td><code>nbf</code></td><td>Not before</td><td>Already reached; before this moment the token must not be accepted</td></tr>
+<tr><td><code>iat</code></td><td>Issued at</td><td>Recent enough for your maximum token age; a future <code>iat</code> hints at clock skew</td></tr>
+<tr><td><code>jti</code></td><td>JWT ID — unique ID for this one token</td><td>Useful for revocation lists and replay checks</td></tr>
+</tbody>
+</table>
+<p>The three time claims — <code>exp</code>, <code>nbf</code> and <code>iat</code> — are NumericDate values: seconds since 1970-01-01 UTC, not milliseconds. A value with thirteen digits where ten belong is a classic bug: the issuer wrote JavaScript's <code>Date.now()</code> milliseconds into a claim every library reads as seconds, producing an expiry tens of thousands of years away. If a token "never expires" or "expired in 1970", count the digits first.</p>
+<h2 id="decode-vs-verify">Decoding is not verifying — what is the difference?</h2>
+<p>Decoding reads the token; verifying decides whether to believe it. Decoding needs no key and trusts nothing. Verifying recomputes or checks the signature with the correct key, confirms the algorithm is the one your server expects — not whichever one the token's header asks for — and only then validates <code>exp</code>, <code>iss</code> and <code>aud</code>. <a href="https://www.rfc-editor.org/info/rfc8725/">RFC 8725, JSON Web Token Best Current Practices</a>, exists because implementations kept getting exactly these steps wrong, so treat its guidance as the checklist for any code that accepts tokens.</p>
+<p>Two failure patterns are worth naming because a decoder makes both visible. First, <code>alg: none</code>: a header that declares the token unsigned, with an empty signature segment. A correct verifier rejects it unless unsigned tokens are an explicit, deliberate choice. Second, algorithm confusion: a token signed with a public-key algorithm such as RS256 being re-signed with HMAC (HS256) using the public key as the shared secret, which works only if the verifier lets the header choose the algorithm family. Pinning the expected algorithm on the server side defeats both. Notice what a decoder contributes here: it lets you <em>see</em> a suspicious <code>alg</code> in seconds, but the fix always lives in the verifier, never in the reading.</p>
+<div class="ad-slot"><script>if(window.innerWidth>=500){document.write('<script>atOptions = {\'key\' : \'68165e257e2dd001441379fc7f1dd152\',\'format\' : \'iframe\',\'height\' : 60,\'width\' : 468,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/68165e257e2dd001441379fc7f1dd152"><\/script>')}</script></div>
+<h2 id="safe-pasting">Is it safe to paste a real token into an online decoder?</h2>
+<p>Only if the decoding happens in your browser and the token is never sent to a server — and even then, prefer a test token. A live access token is a bearer credential: whoever holds it can usually call the API as that user until it expires. Pasting it into a server-side tool hands that ability to whoever runs or logs the tool. The safe habits are simple:</p>
+<ul>
+<li>Decode test or expired tokens freely; treat a production token like a password while it is valid.</li>
+<li>Never paste a signing secret into any web page to "verify" a token. Verification belongs in your own code or a local tool; a secret typed into a website should be considered exposed and rotated, the same discipline we apply to a <a href="https://blog.kluzar.com/strong-password-generator-free/">strong password</a>.</li>
+<li>Strip the token from screenshots, tickets and chat logs. The payload alone often identifies a user, and the full string is the credential.</li>
+<li>If a token may have leaked, revoke or rotate it rather than debating whether the leak mattered; short expiry limits the damage, which is why <code>exp</code> matters.</li>
+</ul>
+<p>For a quick local check without any website, most languages decode the payload in a few lines. In JavaScript, for example, split on dots, convert Base64URL back to Base64, and parse:</p>
+<pre><code>function decodePayload(token) {
+  const part = token.split('.')[1];
+  const base64 = part.replace(/-/g, '+').replace(/_/g, '/');
+  const json = atob(base64.padEnd(base64.length + (4 - base64.length % 4) % 4, '='));
+  return JSON.parse(json);
+}</code></pre>
+<p>Use that for reading only. The moment code decides access, it must verify the signature with a maintained library — hand-rolled verification is where the bugs in RFC 8725 came from. Hashing is part of the machinery underneath: HS256 is HMAC built on SHA-256, and our explainer on a <a href="https://blog.kluzar.com/sha256-hash-generator-online/">SHA-256 hash generator</a> shows what that hash does and does not protect. You can also try the <a href="https://tech.kluzar.com/hash-generator/">hash generator</a> itself to see how a one-character change produces a completely different digest — the property that makes a tampered payload fail verification.</p>
+<h2 id="troubleshooting">Why does my token fail to decode, or decode to nonsense?</h2>
+<p>Most failures are mechanical. A token with only two segments is truncated or is not a JWT at all — many providers issue opaque reference tokens that look like random strings and are meant to be looked up server-side, not decoded. A token with five segments is likely an encrypted JWE rather than a signed JWT, so the payload is ciphertext by design. Extra whitespace, a copied <code>Bearer </code> prefix, or surrounding quotes break strict parsers; remove them and retry. Garbled characters usually mean the segment was decoded as plain Base64 without the URL-safe alphabet swap, or the text encoding was mishandled for non-ASCII names. And if everything decodes cleanly but the API still rejects the token, the problem is verification-side: signature, algorithm, issuer, audience or clock — work through the claims table above in that order.</p>
+<p>One more check belongs in every debugging session: compare the token you decoded with the token the server received. Proxies, redirects and cookie settings can swap or drop headers, so the string in your decoder may not be the string that failed. Decoding the exact bytes from the failing request — from server logs with the credential redacted after use — closes that gap. When you need a fresh identifier for a test token's <code>jti</code>, a <a href="https://tech.kluzar.com/uuid-generator/">UUID generator</a> gives you one instantly.</p>
+<div class="ad-slot"><script>atOptions = {'key' : '37c6e2afdafebc14b261db03f08e8ea9','format' : 'iframe','height' : 250,'width' : 300,'params' : {}};</script><script data-cfasync="false" src="https://bauval.org/22/37c6e2afdafebc14b261db03f08e8ea9"></script></div>
+<h2 id="faq">Frequently asked questions</h2>
+<h3>Can I decode a JWT without the secret key?</h3>
+<p>Yes. The header and payload are Base64URL-encoded JSON, so anyone holding the token can read them with no key at all. The secret or private key is needed to <em>verify</em> the signature — to prove the claims were issued by the right party and not altered. Reading and trusting are different operations.</p>
+<h3>Is a JWT encrypted?</h3>
+<p>A signed JWT is not encrypted; its payload is readable by design. Encryption is a separate format, JWE, which has five segments instead of three. If your token has three parts, assume everyone who sees it can read the claims, and keep sensitive data out of the payload.</p>
+<h3>How do I check if a JWT has expired?</h3>
+<p>Decode the payload and compare the <code>exp</code> claim — seconds since 1970-01-01 UTC — with the current time in the same units. If now is on or after <code>exp</code>, the token must not be accepted. Also check <code>nbf</code>: a token used before its not-before time is equally invalid, which often points to clock skew between issuer and server.</p>
+<h3>What does alg HS256 versus RS256 mean?</h3>
+<p>HS256 signs with HMAC and a shared secret: the same secret signs and verifies, so every verifier can also forge tokens. RS256 signs with an RSA private key and verifies with the public key, so verifiers never hold signing power. Either can be correct; the critical rule is that your server pins the algorithm it expects instead of trusting the token's header.</p>
+<h3>Why should I never paste my signing secret into a decoder?</h3>
+<p>Because the secret is the one thing that makes tokens trustworthy. A web page that receives it — or logs it, or is compromised later — can mint valid tokens for any user. Verify signatures in your own code with a maintained library, and if a production secret has ever been pasted into a website, rotate it.</p>
+<h2 id="references">References</h2>
+<ul>
+<li><a href="https://www.rfc-editor.org/rfc/inline-errata/rfc7519.html">RFC 7519 — JSON Web Token (JWT)</a>, IETF, May 2015.</li>
+<li><a href="https://www.rfc-editor.org/info/rfc8725/">RFC 8725 — JSON Web Token Best Current Practices</a>, IETF, February 2020.</li>
+<li><a href="https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_Cheat_Sheet.html">JSON Web Token Cheat Sheet</a>, OWASP Cheat Sheet Series.</li>
+</ul>
+<p>Next step: decode a test token in the <a href="https://tech.kluzar.com/jwt-decoder/">JWT decoder</a>, read its claims against the table above, then check your verifier pins the algorithm and validates <code>exp</code>, <code>iss</code> and <code>aud</code>. More utilities live on the <a href="https://tech.kluzar.com/">Kluzar free tools</a> index.</p>
+<div class="next-steps">
+<h2>More from the Kluzar blog</h2>
+<ul><li><a href="https://blog.kluzar.com/encodeuricomponent-vs-encodeuri-which-to-use/">encodeURIComponent vs encodeURI: Which One to Use?</a></li><li><a href="https://blog.kluzar.com/nested-json-to-csv-flatten-objects-arrays/">Nested JSON to CSV: Flatten Objects and Arrays Right</a></li><li><a href="https://blog.kluzar.com/website-not-showing-up-on-google/">Website Not Showing Up on Google? Fix It Step by Step</a></li><li><a href="https://blog.kluzar.com/how-long-does-seo-take/">How Long Does SEO Take? Real Timelines for Websites</a></li><li><a href="https://blog.kluzar.com/free-json-formatter-online/">Free JSON Formatter Online: Format and Validate JSON</a></li><li><a href="https://blog.kluzar.com/free-qr-code-generator/">Free QR Code Generator: Create QR Codes in Seconds</a></li></ul>
+<p>Browse more <a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools articles</a> or use the <a href="https://tech.kluzar.com/">free tools at tech.kluzar.com</a>.</p>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<div>
+<img src="https://kluzar.com/logo.png" alt="Kluzar" width="72" height="36">
+<p>Kluzar builds and manages websites for businesses, and publishes plain-English guides on free AI, tech tools, cyber security and the searches America is making today. Serving worldwide.</p>
+</div>
+<div>
+<p class="col-title">Categories</p>
+<ul>
+<li><a href="https://blog.kluzar.com/category/free-ai/">Free AI</a></li>
+<li><a href="https://blog.kluzar.com/category/tech-tools/">Tech Tools</a></li>
+<li><a href="https://blog.kluzar.com/category/cyber-security/">Cyber Security</a></li>
+<li><a href="https://blog.kluzar.com/category/trending/">Trending</a></li>
+<li><a href="https://blog.kluzar.com/category/money-2027/">Money &amp; 2027</a></li>
+</ul>
+</div>
+<div>
+<p class="col-title">Kluzar</p>
+<ul>
+<li><a href="https://blog.kluzar.com/about/">About</a></li>
+<li><a href="https://blog.kluzar.com/contact/">Contact</a></li>
+<li><a href="https://kluzar.com/">kluzar.com</a></li>
+<li><a href="https://services.kluzar.com/">Services</a></li>
+<li><a href="https://payments.kluzar.com/">Pricing</a></li>
+<li><a href="https://tech.kluzar.com/">Free tools</a></li>
+<li><a href="https://www.youtube.com/@kluzar.official">YouTube</a></li>
+</ul>
+</div>
+<div>
+<p class="col-title">Legal</p>
+<ul>
+<li><a href="https://blog.kluzar.com/privacy/">Privacy Policy</a></li>
+<li><a href="https://blog.kluzar.com/terms/">Terms</a></li>
+<li><a href="https://blog.kluzar.com/disclaimer/">Disclaimer</a></li>
+<li><a href="tel:+923285049744">+92 328 5049744</a></li>
+<li><a href="mailto:info@kluzar.com">info@kluzar.com</a></li>
+</ul>
+</div>
+</div>
+<p class="copyright">&copy; 2026 Kluzar. All rights reserved.</p>
+</footer>
+<script>if(window.innerWidth>=1180){document.write('<div style="position:fixed;left:12px;top:120px;z-index:5"><script>atOptions = {\'key\' : \'ccd196f165a59fe3de64187778ee6fed\',\'format\' : \'iframe\',\'height\' : 600,\'width\' : 160,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/ccd196f165a59fe3de64187778ee6fed"><\/script></div>')}</script><script>if(window.innerWidth>=1180){document.write('<div style="position:fixed;right:12px;top:120px;z-index:5"><script>atOptions = {\'key\' : \'97c32a61e8692124f2f0f31c35034959\',\'format\' : \'iframe\',\'height\' : 300,\'width\' : 160,\'params\' : {}};<\/script><script data-cfasync="false" src="https://bauval.org/22/97c32a61e8692124f2f0f31c35034959"><\/script></div>')}</script>
+</body>
+</html>
