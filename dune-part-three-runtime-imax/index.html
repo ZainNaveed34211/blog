@@ -160,6 +160,25 @@ body{background:#f4f7f8;color:#0f172a}
 .card:first-child img{width:190px!important;height:130px!important}
 .side img{width:105px!important;height:82px!important}
 @media(max-width:900px){body{overflow-x:hidden}.search input{width:90px}.card:first-child{flex-direction:column}.card:first-child img{width:100%!important;height:180px!important}.wrap{padding:16px 14px 40px}}
+
+.hero-grid,.hero{display:grid!important;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)!important;gap:18px!important;align-items:stretch}
+.tn-wrap{display:flex;flex-direction:column;min-width:0}.tn-wrap .tn{margin:0 0 12px}.tn-wrap .sides{flex:1}
+.search{border-radius:999px!important;padding:3px}.search input{padding:6px 12px!important}.search button{border-radius:999px!important;padding:6px 14px!important;font-size:13px}
+.theme-toggle{border:1px solid #d5e2ea;background:#fff;color:#12263a;border-radius:999px;padding:7px 13px;font-weight:700;cursor:pointer;white-space:nowrap}
+[data-theme="dark"] body{background:#0b1120;color:#e5edf5}
+[data-theme="dark"] .top,[data-theme="dark"] .feat,[data-theme="dark"] .side,[data-theme="dark"] .card,[data-theme="dark"] .box,[data-theme="dark"] aside .widget,[data-theme="dark"] .widget,[data-theme="dark"] article.card{background:#111827!important;color:#e5edf5!important;border-color:#1e293b!important}
+[data-theme="dark"] .strip{background:#0f172a;color:#94a3b8;border-color:#1e293b}
+[data-theme="dark"] .search,[data-theme="dark"] .theme-toggle{background:#0f172a;border-color:#1e293b;color:#e5edf5}
+[data-theme="dark"] .search input{color:#e5edf5}
+[data-theme="dark"] .feat p,[data-theme="dark"] .card p,[data-theme="dark"] small{color:#94a3b8!important}
+[data-theme="dark"] .chips .chip,[data-theme="dark"] .chips button{background:#111827;color:#e5edf5;border-color:#1e293b}
+[data-theme="dark"] .chips .chip.on{background:#0f766e;color:#fff}
+@media(max-width:900px){.hero-grid,.hero{grid-template-columns:1fr!important}}
+
+html[data-theme="dark"] body{background:#0b1120!important}
+html[data-theme="dark"] .top img{content:url(/images/logo-light.png)}
+html[data-theme="dark"] .chips .chip:not(.on){background:#111827!important;color:#e5edf5!important}
+@media(max-width:640px){.pulse{display:none}.topin{gap:10px;padding:11px 14px}.search input{width:74px}.theme-toggle{padding:6px 10px}}
 </style>
 <style>
 :root{--navy:#101a33;--ink:#172033;--muted:#5b6779;--line:#e3e8ef;--soft:#f5f7fa;--accent:#0f766e}
@@ -429,5 +448,5 @@ html,body{overflow-x:hidden}
 document.querySelectorAll('[data-rotate]').forEach(function(el){var items=[].slice.call(el.children);
 items.sort(function(a,b){return ((seed+a.textContent.length*7)%13)-((seed+b.textContent.length*7)%13)});
 items.forEach(function(i){el.appendChild(i)})});})();
-</script><div class="progress" id="progress"></div><script>addEventListener("scroll",()=>{var h=document.documentElement;document.getElementById("progress").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true})</script></body>
+</script><div class="progress" id="progress"></div><script>addEventListener("scroll",()=>{var h=document.documentElement;document.getElementById("progress").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true})</script><script>(function(){var b=document.querySelector('.theme-toggle');function set(t){document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('kluzar-theme',t)}catch(e){}if(b)b.textContent=t==='dark'?'Light':'Dark'}var saved=null;try{saved=localStorage.getItem('kluzar-theme')}catch(e){}set(saved==='dark'?'dark':'light');if(b)b.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')})})();</script></body>
 </html>
