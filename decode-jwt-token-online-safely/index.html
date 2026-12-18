@@ -17,8 +17,8 @@
 <meta name="twitter:description" content="Decode a JWT token online to read its header, claims and expiry without a secret key. See what decoding proves, what it does not, and how to check exp safely.">
 <meta name="theme-color" content="#0f766e">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="https://kluzar.com/favicon.png">
-<link rel="icon" type="image/png" href="https://kluzar.com/favicon.png">
+
+
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Decode a JWT Token Online: Header, Claims and Expiry", "description": "Decode a JWT token online to read its header, claims and expiry without a secret key. See what decoding proves, what it does not, and how to check exp safely.", "image": "https://kluzar.com/logo.png", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "author": {"@type": "Person", "name": "Zain Naveed", "url": "https://blog.kluzar.com/about/"}, "publisher": {"@type": "Organization", "name": "Kluzar", "url": "https://kluzar.com/", "logo": {"@type": "ImageObject", "url": "https://kluzar.com/logo.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://blog.kluzar.com/decode-jwt-token-online-safely/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blog.kluzar.com/"}, {"@type": "ListItem", "position": 2, "name": "Tech Tools", "item": "https://blog.kluzar.com/category/tech-tools/"}, {"@type": "ListItem", "position": 3, "name": "Decode a JWT Token Online: Header, Claims and Expiry", "item": "https://blog.kluzar.com/decode-jwt-token-online-safely/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I decode a JWT without the secret key?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The header and payload are Base64URL-encoded JSON, so anyone holding the token can read them with no key at all. The secret or private key is needed to verify the signature — to prove the claims were issued by the right party and not altered. Reading and trusting are different operations."}}, {"@type": "Question", "name": "Is a JWT encrypted?", "acceptedAnswer": {"@type": "Answer", "text": "A signed JWT is not encrypted; its payload is readable by design. Encryption is a separate format, JWE, which has five segments instead of three. If your token has three parts, assume everyone who sees it can read the claims, and keep sensitive data out of the payload."}}, {"@type": "Question", "name": "How do I check if a JWT has expired?", "acceptedAnswer": {"@type": "Answer", "text": "Decode the payload and compare the exp claim — seconds since 1970-01-01 UTC — with the current time in the same units. If now is on or after exp , the token must not be accepted. Also check nbf : a token used before its not-before time is equally invalid, which often points to clock skew between issuer and server."}}, {"@type": "Question", "name": "What does alg HS256 versus RS256 mean?", "acceptedAnswer": {"@type": "Answer", "text": "HS256 signs with HMAC and a shared secret: the same secret signs and verifies, so every verifier can also forge tokens. RS256 signs with an RSA private key and verifies with the public key, so verifiers never hold signing power. Either can be correct; the critical rule is that your server pins the algorithm it expects instead of trusting the token's header."}}, {"@type": "Question", "name": "Why should I never paste my signing secret into a decoder?", "acceptedAnswer": {"@type": "Answer", "text": "Because the secret is the one thing that makes tokens trustworthy. A web page that receives it — or logs it, or is compromised later — can mint valid tokens for any user. Verify signatures in your own code with a maintained library, and if a production secret has ever been pasted into a website, rotate it."}}]}</script>
@@ -276,8 +276,8 @@ html,body{overflow-x:hidden;max-width:100%}
 img{max-width:100%}
 .v8foot{background:#0a1128;color:#cbd5e1;margin-top:56px;padding:52px 20px 26px;font-family:Inter,system-ui,sans-serif}
 .v8foot .in{max-width:1240px;margin:auto}
-.v8foot .top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;border-bottom:1px solid #1e293b;padding-bottom:30px}
-.v8foot img{height:42px;width:auto;background:#fff;border-radius:8px;padding:4px}
+.v8foot .ftop{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;border-bottom:1px solid #1e293b;padding-bottom:30px}
+.v8foot img{height:44px;width:auto;background:transparent;padding:0}
 .v8foot h3{color:#fff;font-size:22px;margin:0 0 8px}.v8foot p{max-width:430px;line-height:1.65;font-size:14px}
 .v8foot .cols{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;padding:32px 0;border-bottom:1px solid #1e293b}
 .v8foot h4{color:#fff;font-size:12px;letter-spacing:.12em;margin:0 0 14px}
@@ -294,7 +294,32 @@ img{max-width:100%}
 .related-box a{display:block;padding:9px 0;border-bottom:1px solid #eef2f7;text-decoration:none;color:#0f172a}
 @media(max-width:900px){.v8foot .cols{grid-template-columns:1fr 1fr}.v8foot{padding-bottom:96px}}
 @media(max-width:480px){.v8foot .cols{grid-template-columns:1fr 1fr;gap:18px}.v8foot h3{font-size:19px}body{padding-bottom:64px}}
-</style><style id="v8m">@media(max-width:600px){.wrap,.layout,.hero,.grid{max-width:100%!important;width:100%!important;padding-left:14px!important;padding-right:14px!important;box-sizing:border-box}.feat,.card,.side{min-width:0!important}h1{font-size:28px!important;line-height:1.2}.topin{flex-wrap:wrap}.search{max-width:130px}}</style></head>
+</style><style id="v8m">@media(max-width:600px){.wrap,.layout,.hero,.grid{max-width:100%!important;width:100%!important;padding-left:14px!important;padding-right:14px!important;box-sizing:border-box}.feat,.card,.side{min-width:0!important}h1{font-size:28px!important;line-height:1.2}.topin{flex-wrap:wrap}.search{max-width:130px}}</style><link rel="icon" type="image/png" href="/images/favicon.png"><link rel="apple-touch-icon" href="/images/favicon.png"><style id="v9fix">
+html,body{overflow-x:hidden}
+.hero>.tn-wrap{display:flex;flex-direction:column;gap:12px;min-width:0}
+.hero .tn{font-size:19px;margin:2px 0 0;color:#0f172a}
+.hero .sides{flex:1}
+.v8foot .ftop img{height:44px;width:auto;background:transparent}
+.cat-hero{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:26px 28px;margin-bottom:20px}
+.cat-hero h1{font-size:32px;line-height:1.2;margin:6px 0 8px}
+.cat-hero p{color:#64748b;max-width:720px;line-height:1.6}
+.cat-layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;align-items:start}
+.cat-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cat-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden}
+.cat-card img{width:100%;height:150px;object-fit:cover;display:block}
+.cat-card .in{padding:14px 16px 16px}
+.cat-card h3{font-size:16px;line-height:1.35;margin:7px 0 6px}
+.cat-card p{font-size:13.5px;color:#64748b;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cat-card small{color:#94a3b8;display:block;margin-top:10px;font-size:12.5px}
+.cat-side{display:flex;flex-direction:column;gap:16px;position:sticky;top:90px}
+.page-card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:30px 34px;max-width:860px}
+.page-card h1{font-size:32px;line-height:1.2;margin:8px 0 14px}
+.page-card h2{font-size:20px;margin:24px 0 8px}
+.page-card p,.page-card li{line-height:1.75;color:#334155;font-size:15.5px}
+.page-card ul{margin:8px 0 8px 20px}
+@media(max-width:900px){.cat-layout{grid-template-columns:1fr}.cat-side{position:static}.hero>.tn-wrap{order:2}}
+@media(max-width:640px){.cat-grid{grid-template-columns:1fr}.cat-card img{height:180px}.cat-hero{padding:20px}.cat-hero h1{font-size:26px}.page-card{padding:22px 18px}.page-card h1{font-size:26px}}
+</style></head>
 <body>
 <header class="site-header">
 <div class="site-header-inner">
@@ -419,13 +444,13 @@ img{max-width:100%}
 </aside></div>
 </main>
 <footer class="v8foot"><div class="in">
-<div class="top"><div><img src="/images/logo.png" alt="Kluzar"><h3>Clear answers, researched first</h3><p>Plain-English guides on free AI, tech tools, cyber security, money deadlines and the questions people are searching right now.</p></div>
+<div class="ftop"><div><img src="/images/logo-light.png" alt="Kluzar"><h3>Clear answers, researched first</h3><p>Plain-English guides on free AI, tech tools, cyber security, money deadlines and the questions people are searching right now.</p></div>
 <div><h3>Start with free tools</h3><p>Useful browser tools from Kluzar, free to use.</p><a href="https://tech.kluzar.com/" style="color:#2dd4bf;font-weight:700">Open free tools →</a></div></div>
 <div class="cols">
 <div><h4>TOPICS</h4><a href="/category/news/">News</a><a href="/category/ai/">AI</a><a href="/category/tech/">Tech</a><a href="/category/cyber-security/">Cyber Security</a><a href="/category/entertainment/">Entertainment</a><a href="/category/energy-solar/">Energy & Solar</a></div>
 <div><h4>RESOURCES & TOOLS</h4><a href="https://tech.kluzar.com/">Free Tools</a><a href="/category/tech-tools/">Tech Tool Guides</a><a href="/category/free-ai/">Free AI Guides</a><a href="/sitemap.xml">Sitemap</a><a href="/category/2027/">2027 Deadlines</a></div>
 <div><h4>POPULAR GUIDES</h4><a href="/google-ai-pro-free-for-students-december-2026/">Google AI Pro Free</a><a href="/social-security-cola-2027-3-6-percent-january-check/">Social Security COLA 2027</a><a href="/usps-package-on-hold-text-scam-what-to-do/">USPS Text Scam</a><a href="/gta-6-march-2027-delay-pc-online/">GTA 6 Update</a><a href="/minimum-wage-increase-2027-states-january-1/">Minimum Wage 2027</a></div>
-<div><h4>EDITORIAL & TRUST</h4><a href="/about/">About Kluzar</a><a href="/about/">Editorial Standards</a><a href="/about/">Fact-Checking</a><a href="/disclaimer/">Disclaimer</a><a href="/contact/">Corrections</a></div>
+<div><h4>EDITORIAL & TRUST</h4><a href="/about/">About Kluzar</a><a href="/editorial-standards/">Editorial Standards</a><a href="/fact-checking/">Fact-Checking</a><a href="/disclaimer/">Disclaimer</a><a href="/corrections/">Corrections</a></div>
 <div><h4>COMPANY & CONTACT</h4><a href="/contact/">Contact Us</a><a href="https://kluzar.com/">Kluzar Website</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="https://www.youtube.com/@kluzar.official">YouTube</a></div>
 </div>
 <div class="v8badges"><span>✓ Fact-Checked Reporting</span><span>◈ Sources Cited</span><span>↻ Updated When Facts Change</span><span>⬡ Independent Publishing</span></div>
