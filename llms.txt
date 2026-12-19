@@ -36,6 +36,24 @@ AI assistants and search engines are welcome to crawl, index and cite this site.
 - [Jobs](https://blog.kluzar.com/category/jobs/): Latest Jobs articles.
 - [Energy & Solar](https://blog.kluzar.com/category/energy-solar/): Latest Energy & Solar articles.
 
+## Latest articles (19 December 2026)
+
+- [Claude Free Plan Limits: The 5-Hour and Weekly Caps](https://blog.kluzar.com/claude-free-plan-limits/): Claude free plan limits explained: a 5-hour session cap, a weekly cap, no published message count, Sonnet and Haiku models and 5 projects. Checked Dec 2026.
+- [Gemini Free Plan Limits: 5-Hour Reset and 32K Cap Guide](https://blog.kluzar.com/gemini-free-plan-limits/): Gemini free plan limits: standard compute allowance refreshing every 5 hours, a weekly cap, 32k context window and no video generation. Google's rules checked.
+- [NotebookLM Free Limits: 100 Notebooks, 50 Sources Each](https://blog.kluzar.com/notebooklm-free-limits/): NotebookLM free limits: 100 notebooks, 50 sources each, 500,000 words per source and a 5-hour usage refresh. Now called Gemini Notebook. Checked Dec 2026.
+- [Base64 Encode Decode Online: UTF-8, Padding, URL-Safe](https://blog.kluzar.com/base64-encode-decode-online/): Base64 encode decode online: convert text to Base64 and back, handle UTF-8 and padding, choose URL-safe output, and avoid treating encoding as encryption.
+- [URL Encoder Decoder Online: Plus, %20, Double Encoding](https://blog.kluzar.com/url-encoder-decoder-online/): URL encoder decoder online: percent-encode values safely, decode %20 and plus correctly, avoid double encoding, and know when a full URL must stay untouched.
+- [Cron Expression Generator: Build and Check Schedules](https://blog.kluzar.com/cron-expression-generator/): Cron expression generator: build five-field schedules, read ranges and steps, avoid the day-of-month OR trap, and set time zones so jobs run when intended.
+- [FTC Chairman Shoebox Scam: Never Mail Cash to Anyone](https://blog.kluzar.com/ftc-chairman-shoebox-scam/): Scammers posing as FTC Chairman Andrew Ferguson now ask victims to mail cash in a shoebox, the FTC warned 17 Dec 2026. Hang up, move no money, report it fast.
+- [Toll Text Scam: Unpaid Tolls Text? Do Not Tap the Link](https://blog.kluzar.com/toll-text-scam-unpaid-tolls/): A toll text scam about unpaid tolls threatens late fees to rush you to a fake payment page. Check your real toll account yourself and report the text to 7726.
+- [How to Spot a Scam Text Message: The 60-Second Check](https://blog.kluzar.com/how-to-spot-a-scam-text-message/): Learn how to spot a scam text message with the FTC's four signs, report it to 7726 in seconds, and recover fast if you already clicked, replied or paid money.
+- [Who Dies in Avengers: Doomsday? Confirmed Deaths List](https://blog.kluzar.com/who-dies-in-avengers-doomsday/): Spoiler warning: Thor, Loki, Ant-Man and more die in Avengers: Doomsday. See every confirmed death, who is only presumed dead, and who survives for Secret Wars.
+- [Avengers Secret Wars Release Date: Dec 17, 2027 Guide](https://blog.kluzar.com/avengers-secret-wars-release-date/): Avengers: Secret Wars opens December 17, 2027. Check the confirmed date, filming start, cast Marvel has actually announced, and what is still only reported.
+- [Christmas Storm Forecast 2026: Snow, Rain and Travel](https://blog.kluzar.com/christmas-storm-forecast-2026/): Christmas storm forecast 2026: NOAA expects a powerful low, Great Lakes snow, eastern rain and western mountain snow. See timing by region and travel checks.
+- [2027 Tax Brackets: Standard Deduction and Paychecks](https://blog.kluzar.com/2027-tax-brackets-standard-deduction/): 2027 tax brackets confirmed: standard deduction $16,600 single, $33,200 joint, $24,925 head of household. Full tables, salary examples, January withholding.
+- [401(k) Contribution Limit 2027: $25,500 and Catch-Ups](https://blog.kluzar.com/401k-contribution-limit-2027/): 401(k) contribution limit 2027 rises to $25,500, with $8,500 catch-up at 50+ and $11,750 at ages 60-63. Per-paycheck maths, IRA limit and Roth catch-up rules.
+- [Medicare Premiums 2027: Part B $209.40, IRMAA Table](https://blog.kluzar.com/medicare-premiums-2027/): Medicare premiums 2027 are confirmed: Part B is $209.40 a month, deductible $292, IRMAA to $711.80. Full brackets, Part A and D costs, and the COLA net effect.
+
 ## Articles
 
 - [Avengers Doomsday Post-Credits Scene: Who Sees It?](https://blog.kluzar.com/avengers-doomsday-post-credits-scene-infinity-vision/): Avengers Doomsday has one post-credits scene, but Disney limits it to Infinity Vision screenings. Here is what standard tickets miss and how to check yours. (Trending, 2026-12-18, by Zain Naveed)

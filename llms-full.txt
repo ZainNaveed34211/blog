@@ -7,6 +7,1846 @@ Author: Zain Naveed, founder of Kluzar. Author page: https://blog.kluzar.com/aut
 
 ---
 
+# Claude Free Plan Limits: The 5-Hour and Weekly Caps
+
+URL: https://blog.kluzar.com/claude-free-plan-limits/
+Category: Free AI
+Published: 2026-12-19
+Author: Zain Naveed
+
+Claude's free plan costs $0, needs no card, and runs on two timers: a session usage limit that resets every five hours, plus a weekly limit. Anthropic does not publish a message count, because how far your allowance stretches depends on message length, attached files, chat length, model and demand.
+
+ That missing number is the whole story of Claude free. Anthropic's pricing page describes Free as “limited usage every 5 hours and every week”, and its help centre adds that “the number of messages you can send will vary based on demand” ( Anthropic, Plans & pricing ;  Claude Help Center, Get started with Claude ). So anyone quoting you an exact “messages per day” figure for Claude free is guessing. What you can plan around is the structure: when the timers start, what drains them fastest, and which features are locked behind Pro. If you would rather skip accounts entirely, our guide to a  free AI chatbot with no sign-up  covers the guest options; this page is for people deciding whether a free Claude account is enough.
+
+  
+   Claude free plan detail  What Anthropic states  What it means for you 
+ 
+ 
+  Price  $0, “free for everyone”  No card needed to start; sign up with an email address 
+
+  Session limit  Resets every five hours  The window starts with your first message, not at midnight 
+
+  Weekly limit  “Limited usage every 5 hours and every week”  Heavy daily use can still run out before the week ends 
+
+  Message count  Not published; varies with demand  Long chats and big files use up the budget faster 
+
+  Models  Sonnet and Haiku  No Opus and no Fable on Free 
+
+  Projects  Up to 5  Enough for a few ongoing topics with saved files 
+
+  Context window  Up to 1M tokens, varies by model  Long documents fit, but they cost more usage 
+
+  Not included  Claude Code, Research, usage credits  When you hit the cap on Free, you wait for the reset 
+
+ 
+  
+ How many messages do you get on Claude free?
+
+ Nobody outside Anthropic knows, and Anthropic says so itself. Its pricing FAQ states there is “no fixed message count”, because usage depends on “the length and complexity of your conversations, the model you choose, and the features you use” ( Anthropic, Plans & pricing ). The one hard ratio Anthropic does publish is comparative: Pro gives “at least 5x more usage per 5-hour session than Free”. Read that backwards and it tells you the free session budget is, at most, a fifth of a Pro session — useful for judging whether Pro would fix your problem, useless for counting messages.
+
+ Why refuse to publish a number? Because a “message” is not a unit. A one-line question and a request to analyse a 200-page report with web search both count as one message, but they cost Anthropic wildly different amounts of compute. A budget that prices effort is fairer than a message counter, but it leaves you unable to budget your own day. December 2026 guides that tested real free accounts reached the same conclusion: the allowance is real, the count is not published, and two free users can hit the wall after very different amounts of work. Treat any blog's exact figure as a snapshot of one account on one day, not a rule.
+
+ How does the five-hour limit actually work?
+
+ The five-hour window starts when you send your first message, and your limit “resets in full five hours later” — it is a rolling session, not a clock that resets at set times of day ( Claude Help Center, How do usage and length limits work? ). Start at 9:00 and the budget refills at 14:00 whether you hit the ceiling at 9:20 or 13:50. You can watch your position any time under Settings > Usage, which shows the current session and the time remaining.
+
+ Two consequences follow. First, spreading work beats bingeing: three focused sessions across a day give you three budgets, while one marathon gives you one. Second, everything draws from the same pool. Anthropic says activity across web, desktop and mobile all counts toward the same usage limit, so switching devices does not buy you more Claude. The weekly limit sits on top of this: Anthropic's pricing page lists Free as limited “every 5 hours and every week”, and weekly limits reset at a fixed day and time assigned to your account. If a reset time looks oddly far away, you have probably hit the weekly cap, not the session cap.
+
+ What drains your free allowance fastest?
+
+ Length, files and features — in roughly that order. Anthropic lists the factors as message length and complexity, the size of attached files, the length of the current conversation, the model, the effort level and the features you use ( Claude Help Center ). A long chat is the silent killer: every new message makes Claude re-read the conversation so far, so message fifty in one thread costs far more than message one in a fresh thread. Anthropic even warns that conversations long enough to trigger automatic summarisation “consume more of your usage limit” and suggests starting a new conversation instead.
+
+ 
+  Start a new chat for a new topic.  It is the single cheapest habit on the free plan.
+
+  Put reference files in a Project.  Free allows up to 5 projects, so you stop re-uploading the same notes.
+
+  Use Haiku for light work.  Quick questions, rewrites and summaries rarely need the strongest model.
+
+  Trim before you paste.  Check a long draft with our  free text analyzer  and send Claude the part that matters.
+
+  Batch small questions.  One message asking three related things usually costs less than three rounds of follow-ups in a growing thread.
+
+ 
+ Demand matters too. Anthropic says the free message count varies based on demand and that it may impose other limits “to ensure fair access to all users”. In plain terms, free users are the shock absorber: when capacity is tight, the free allowance is the one that shrinks. That is worth knowing before you build a deadline around a free account.
+
+ What does Claude free include, and what is locked?
+
+ Free includes more than most people expect: chat on web, desktop and mobile, the Sonnet and Haiku models, web search, creating files and running code, memory across conversations, connectors to your apps, Artifacts, voice mode, incognito chats and up to 5 projects ( Anthropic, Plans & pricing ). Claude Design, Slides, Docs, Sheets and Whiteboards are also listed on Free. For writing, study help, brainstorming and light document work, that is a complete assistant, not a demo.
+
+ The locks are specific. Opus and Fable models are not on Free. Claude Code, Anthropic's coding agent, is paid-only. Research, the deep multi-source investigation feature, is paid-only. Project sharing and collaboration are paid-only, and so are Claude in Chrome and the Microsoft 365 add-ins. Most importantly for heavy users, usage credits — the pay-as-you-go top-up that lets paid users keep working past a limit — are not offered on Free. When a free account hits the cap, the only options are wait or upgrade. Compare that with the  ChatGPT free plan limits , where everyday text chat is far less tightly metered but the strongest models and tools are capped instead.
+
+ Is Claude free enough, or is Pro worth $20?
+
+ Free is enough if you use Claude in bursts: a few writing sessions, questions and document checks spread across the day, with natural breaks between them. The five-hour rhythm suits that pattern, and Sonnet is a strong everyday model. Free fails when your work is continuous — a full day of drafting, coding help or analysis — because you will hit the session wall mid-flow and, on Free, there is no way to buy your way past it.
+
+ Pro costs $20 a month billed monthly, or $17 a month with an annual subscription billed up front at $200 ( Anthropic, Plans & pricing ). It buys at least five times the per-session usage, Opus, Claude Code, Research, unlimited projects with sharing, and access to usage credits. Anthropic lists no Pro free trial on its pricing page as of December 2026, so the honest test is your own usage screen: if Settings > Usage shows you hitting the session cap most days, Pro is buying back real hours. If you hit it twice a month, keep the $20. Students should also check the rival offer first —  Google AI Pro is free for eligible US students  who redeem by December 31, 2026, and our breakdown of the  Gemini free plan limits  shows what Google gives away without any student check. For research grounded in your own documents, the  NotebookLM free limits  are surprisingly generous too.
+
+ How do you protect a free Claude account?
+
+ Use a strong, unique password and turn on every account protection Anthropic offers, because a free account still holds your chats, projects and connected apps. Our guide to a  strong password generator  explains what makes a password hard to crack, and you can create one with the  free password generator  before you sign up. Also remember that Anthropic's pricing table lists model training as “opt-out” on every plan including Free — check that setting in your account rather than assuming your chats are private by default, and never paste passwords, payment details or client secrets into any chatbot.
+
+ Frequently asked questions
+
+ Is Claude free without a credit card?
+
+ Yes. Anthropic's Free plan costs $0 and you sign up with an email address. A card is only needed if you choose a paid plan such as Pro at $20 a month.
+
+ How many messages can I send on Claude free?
+
+ Anthropic does not publish a number. The free plan has a session usage budget that resets every five hours plus a weekly limit, and how many messages fit depends on length, files, model, features and demand.
+
+ When does the Claude free limit reset?
+
+ Five hours after your session starts, which is when you send your first message. The weekly limit resets at a fixed day and time assigned to your account. Both are shown under Settings > Usage.
+
+ Which models are free on Claude?
+
+ Sonnet and Haiku. Opus and Fable are paid-plan models, and Claude Code and Research also need a paid plan.
+
+ Can I buy extra Claude usage on the free plan?
+
+ No. Usage credits, the pay-as-you-go top-up, are for paid plans. On Free, hitting the limit means waiting for the reset or upgrading.
+
+ References
+
+ 
+  Anthropic — Plans & pricing 
+
+  Claude Help Center — Get started with Claude 
+
+  Claude Help Center — How do usage and length limits work?
+
+
+---
+
+# Gemini Free Plan Limits: 5-Hour Reset and 32K Cap Guide
+
+URL: https://blog.kluzar.com/gemini-free-plan-limits/
+Category: Free AI
+Published: 2026-12-19
+Author: Zain Naveed
+
+Gemini's free plan costs $0 with a Google Account and gives you “standard limits”: a compute-based allowance that refreshes every 5 hours until you reach a weekly limit, plus a 32k-token context window. Google publishes no daily prompt number, and video generation is paid-only.
+
+ That one paragraph contains three separate limits, and mixing them up is why Gemini free feels unpredictable. There is a usage budget (how much work you can ask for), a context window (how much Gemini can read at once), and a feature list (what free accounts may open at all). Google's help page states the budget rule in one line: “Your limit refreshes every 5 hours until you reach your weekly limit”, and the cost of each request depends on prompt complexity, the model and features used, and the length of your chat ( Gemini Apps Help, Gemini Apps limits & feature availability ). Everything below is checked against Google's own pages as of December 19, 2026. If you want chat with no account at all, start with our  free AI chatbot with no sign-up  guide; this page assumes you have, or will make, a free Google Account.
+
+  
+   Gemini free plan detail  What Google states  Why it matters 
+ 
+ 
+  Price  $0 a month with a Google Account  No card needed for the free plan 
+
+  Usage limit  “Standard limits”, no number published  Heavy tasks cost more than short questions 
+
+  Refresh  Every 5 hours, until the weekly limit  Two clocks: a short refill and a weekly ceiling 
+
+  Context window  32k tokens  Long documents and long chats hit this first 
+
+  Models  Auto selection, mostly Flash-Lite  No manual Pro model choice on free 
+
+  Included  Deep Research, Canvas, image generation, Audio Overviews  A genuinely useful free feature set 
+
+  Not included  Video generation, Daily brief, Scheduled actions  These need Google AI Plus or higher 
+
+  Storage  15 GB across Gmail, Drive and Photos  The standard free Google Account storage 
+
+ 
+  
+ How many prompts a day do you get on Gemini free?
+
+ Google does not publish a number, for any plan. Since May 2026, Gemini Apps limits are compute-based rather than counted in prompts: a short question costs almost nothing, while Deep Research, media generation and long conversations cost far more of the same allowance ( Gemini Apps Help, Changes to Gemini model access and limits ). Paid plans are described only as multiples of the free baseline — Google AI Plus is 2x standard limits, AI Pro is 4x, and AI Ultra is 5x or 20x the Pro limit depending on the subscription ( Gemini Apps Help ). So the honest answer to “how many prompts” is: it depends what the prompts ask for, and any site giving you an exact daily count is inventing it.
+
+ Google does publish a relative-cost guide, and it is the most useful planning tool on the page. Simple conversation is “very low” cost. Ongoing conversations and large file analysis are “medium”, because Gemini re-reads your chat history and documents. Deep Research and media generation are “high”, with video generally costing the most. In practice that means a free account can handle a day of ordinary questions, writing help and edits, but a morning of Deep Research reports and image generation can burn the five-hour allowance before lunch. Google's own tip is worth copying: start a new chat when you move to a new topic, so Gemini does not re-read a long history on every message.
+
+ How do the 5-hour refresh and weekly limit work?
+
+ Your allowance refreshes every five hours, but only until you reach your weekly limit — then the refreshes stop until the weekly limit itself refreshes ( Gemini Apps Help ). Think of it as a small tank that refills through the day, fed by a bigger weekly tank. Light users only ever notice the small tank. Heavy users empty the weekly tank by Thursday and discover that waiting five hours no longer helps.
+
+ Google tells you where you stand. Gemini notifies you when you are close to your limit and again when you reach it, with the time it will refresh. You can check any time on the web at gemini.google.com under Settings, then Usage Limits, or in the mobile app under Menu, Settings, Usage Limits. When a free account hits the cap, the options are to wait or upgrade; the softer landing — continuing the conversation on Flash-Lite — is described by Google for subscribers, and AI credits for buying past the limit are a Pro and Ultra feature. Two warnings from Google deserve attention: limits “may change without notice, including due to capacity constraints”, and when capacity tightens, “limits for users without a Google AI plan may be limited before users with a plan”. Free Deep Research may also be unavailable during periods of high demand. The free plan is the first to shrink when Google's servers are busy.
+
+ What is the 32k context window limit?
+
+ The context window is Gemini's reading capacity — how much of your prompt, files and chat history it can hold in mind at once — and on free it is 32k tokens, against 128k on AI Plus and 1 million on AI Pro and Ultra ( Gemini Apps Help ). Google illustrates the top end by saying a 1M window can understand up to 1,500 pages of text; the free 32k window is roughly a thirtieth of that. For everyday questions you will never feel it. For a 100-page report, a long contract or a big codebase, you feel it immediately: Gemini may answer from part of the document and quietly ignore the rest.
+
+ This is the limit students and researchers hit first, and it is the strongest reason to look at Google's own escape routes. Eligible US college students can claim  Google AI Pro free for 12 months  if they redeem by December 31, 2026, which raises the window to 1 million tokens. If your documents are a fixed set of sources rather than one huge file,  NotebookLM's free limits  — 100 notebooks with 50 sources each — often fit study work better than chat. And before pasting a long draft anywhere, count it with our  free text analyzer  so you know whether it fits the window at all.
+
+ Which Gemini features are free, and which are locked?
+
+ Free includes more than the price suggests. Google's feature table marks Canvas, Skills, Storybook, connected apps, quizzes and flashcards, Audio Overviews, slide generation, Deep Research, Tasks in Gemini, image generation with Nano Banana 3 and music generation as available without a plan ( Gemini Apps Help ). Model choice is the quieter restriction: since October 9, 2026, free accounts use Auto model selection, which sends most prompts to Flash-Lite, Google's fastest model, with deeper-reasoning prompts possibly routed to Flash or Pro; turning smart selection off means Flash-Lite for everything ( Gemini Apps Help, model access changes ). You cannot simply pick the Pro model on free and accept a smaller allowance.
+
+ The locked list is short and clear: video generation, the Daily brief and Scheduled actions require a paid plan, starting with Google AI Plus at $4.99 a month in the US; AI Pro is $19.99 ( Google One, Google AI plans ). Effort levels are another hidden meter: Google notes that raising a model's effort from low to high improves thoroughness but “will also use more of your limit”. On free, leave effort low for routine work and save high effort for the questions that matter. For where Google is taking this beyond chat, read  what the Gemini agent is , and for the rival free tiers compare the  Claude free plan limits  and  ChatGPT free plan limits  before paying anyone.
+
+ Should you stay free, or pay for Plus or Pro?
+
+ Stay free if Gemini is your everyday assistant for questions, writing, images and the occasional Deep Research report, and you can tolerate waiting out a five-hour refresh now and then. The feature set is broad, the price is zero, and the main costs are patience and the 32k window. Pay for Plus at $4.99 if you hit the limit weekly and want double the allowance, a 128k window and video generation. Pay for Pro at $19.99 if long documents are your daily work, because the 1 million-token window and 4x limits change what tasks are even possible — or claim it free for a year if you are an eligible student and the December 31, 2026 deadline has not passed.
+
+ One last check before you upgrade anything: work and school accounts follow different rules. Google's limits page covers personal Google Accounts; if you sign in with a Workspace or school account, your features and limits come from that organisation's licence, not from the free plan described here. And whatever plan you choose, protect the account — it holds your mail, files and payment method. Use a strong, unique password, and never reuse the one from another site.
+
+ Frequently asked questions
+
+ Is Gemini free without a credit card?
+
+ Yes. The free plan costs $0 a month with a Google Account and needs no card. Paid Google AI plans start with AI Plus at $4.99 a month in the US.
+
+ How many prompts a day does Gemini free allow?
+
+ Google does not publish a prompt count. Limits are compute-based: short questions cost very little, Deep Research and media generation cost a lot, and the allowance refreshes every 5 hours up to a weekly limit.
+
+ When does my Gemini limit reset?
+
+ Every 5 hours, until you reach your weekly limit. Gemini notifies you when you are close and tells you the refresh time when you hit the cap; check Settings, then Usage Limits, any time.
+
+ Can Gemini free generate videos?
+
+ No. Video generation needs Google AI Plus or higher. Image generation, Deep Research, Canvas and Audio Overviews are included free, within the standard limits.
+
+ What model does Gemini free use?
+
+ Auto selection, which routes most prompts to Flash-Lite; prompts needing deeper reasoning may go to Flash or Pro. Free accounts cannot manually choose the Pro model.
+
+ References
+
+ 
+  Gemini Apps Help — Gemini Apps limits & feature availability 
+
+  Gemini Apps Help — Changes to Gemini model access and limits 
+
+  Google One — Google AI plans with cloud storage
+
+
+---
+
+# NotebookLM Free Limits: 100 Notebooks, 50 Sources Each
+
+URL: https://blog.kluzar.com/notebooklm-free-limits/
+Category: Free AI
+Published: 2026-12-19
+Author: Zain Naveed
+
+NotebookLM — renamed Gemini Notebook in July 2026 — is free with a personal Google Account: up to 100 notebooks, 50 sources per notebook, 500 notes per notebook, and sources up to 500,000 words or 200MB each. Chat and Studio outputs draw on a standard usage allowance that refreshes every 5 hours, up to a weekly limit.
+
+ Two changes in 2026 explain most of the confusion around this product. First, the name: Google's plans page confirms “NotebookLM is now Gemini Notebook as of July 2026”, the same standalone product with your notebooks intact ( Gemini Notebook plans ). Second, the meter: personal accounts moved from fixed daily counts to a compute-based allowance in September 2026, so the widely copied “50 chats and 3 Audio Overviews per day” figures are out of date for personal accounts, however many blogs still print them. Everything below comes from Google's own help pages, checked December 19, 2026. If you want general chat rather than source-grounded research, compare the  Gemini free plan limits  first; NotebookLM's strength is answering from documents you choose.
+
+  
+   NotebookLM free limit  Free (no AI plan)  Google AI Plus / Pro for comparison 
+ 
+ 
+  Price  $0 with a Google Account  Plus $4.99/mo, Pro $19.99/mo (US) 
+
+  Notebooks per user  100  200 / 500 
+
+  Sources per notebook  50 (excluding notes)  100 / 300 
+
+  Notes per notebook  500  500 / 500 
+
+  Size of one source  500,000 words or 200MB upload  Same on every plan 
+
+  Chat and Studio usage  Standard limits, refresh every 5 hours  2x standard / 4x standard 
+
+  Weekly cap  Yes, refreshes stop at the weekly limit  Yes, at the higher allowance 
+
+  Watermark removal  No  No on Plus; yes on Pro 
+
+ 
+  
+ How many notebooks and sources does the free plan allow?
+
+ Free allows 100 notebooks per user and 50 sources per notebook, with notes counted separately at up to 500 per notebook ( Gemini Notebook Help, Learn about Gemini Notebook's plans ). Google labels the table “Usage Limits (Subject to Change)”, so treat the numbers as current rules, not a lifetime promise. For scale: 100 notebooks at 50 sources each is 5,000 sources in total, which covers a degree's worth of courses, a shelf of reports, or a year of client research without paying anything. Most free users hit the 50-source cap inside one big notebook long before they hit 100 notebooks.
+
+ These are standing caps, not daily ones. A source slot stays used until you delete the source, and a notebook counts until you delete the notebook. Sharing does not help you cheat the cap either: Google states that “sharing a notebook does not change the source limit for any collaborator”. The practical fix for a full notebook is structure, not payment — split one giant topic into two notebooks by theme or date, and keep only the sources you actually question. Paid plans raise the ceilings (Plus: 200 notebooks, 100 sources; Pro: 500 notebooks, 300 sources; Ultra: 500 notebooks, 500 or 600 sources), but notice what they do not raise: the size of a single source, covered next.
+
+ How big can one source be?
+
+ Each source can contain up to 500,000 words, or up to 200MB for an uploaded file ( Gemini Notebook Help, Add or discover new sources ). Half a million words is several full-length books in one slot, and Google states no page limit beyond the word and file-size caps. That cap is the same on free and paid plans: paying buys more sources and more usage, not bigger sources. Sources can be PDFs, Google Docs, Slides and Sheets, Word and PowerPoint files, text and Markdown, web URLs, pasted text, audio files, images and public YouTube videos, where only the transcript is imported.
+
+ The failures are predictable. A copy-protected PDF will not import. A source over 500,000 words or a file over 200MB will be rejected or partially imported. A YouTube video without captions has no transcript to read. Before uploading a huge document, check its length with our  free text analyzer  and split it at a chapter boundary if it is anywhere near the cap — two clean halves beat one truncated import you only discover mid-essay. For the password side of uploading private documents to any cloud tool, use a  strong, unique password  on the Google Account itself.
+
+ How does the 5-hour usage limit work now?
+
+ Chat questions and Studio outputs — Audio and Video Overviews, reports, flashcards, quizzes, mind maps, slide decks — now draw on one compute-based allowance instead of separate daily counters. Google's usage page says the limits factor in prompt complexity, the models and features used, chat length and specific features, and that “the quota refreshes every 5 hours until you reach your weekly limit” ( Gemini Notebook Help, Manage your Gemini Notebook usage limits ). Free accounts get “standard limits”; AI Plus gets two times standard, AI Pro four times, and AI Ultra 5x or 20x the Pro allowance. Google does not publish the size of the standard allowance as a number of chats or overviews, so any exact daily count you see for a personal account is outdated or invented.
+
+ You are not left guessing, though. The bottom of the chat shows your remaining usage and refresh time — messages like “You're almost at your AI usage limit. Limit resets at 3:00 PM” — and Settings, then Usage, shows the full picture including the weekly limit. The Studio panel even shows the expected usage cost before you generate, so you can see an Audio Overview is expensive before you commit to it. Best of all, running out no longer means losing the idea: on the web, “Generate later” queues a Studio output to be made when your allowance returns, which Google says may take a couple of hours. One exception to know: work and school accounts still use fixed daily and monthly quotas set by their Workspace licence, and Google notes that daily quotas reset after 24 hours and monthly quotas after 30 days. If your school account shows daily counts, that is why.
+
+ Is NotebookLM still free after the Gemini Notebook rename?
+
+ Yes — the rename changed the branding, not the price. Google's plans page describes standard limits for chat and generation, up to 50 sources per notebook, and access to Gemini models on the free tier, with higher limits bundled into Google AI Plus, Pro and Ultra ( Gemini Notebook plans ). There is no standalone NotebookLM subscription to buy; upgrading means buying a Google AI plan, which also raises your limits in the Gemini app. Custom chat and notebook analytics are available to everyone, while advanced sharing is a paid feature, and removing the visible watermark from generated images and videos needs Pro or Ultra.
+
+ Privacy is part of the free deal and worth stating precisely. Google's plans help page says your data “is not used to train Gemini Notebook unless you provide feedback”, and that if you share feedback, Google may review the full context of that interaction, including uploads. So the rule is simple: use the thumbs-up and feedback buttons only on notebooks you would be comfortable showing a human reviewer. For sensitive research you would rather keep out of cloud tools entirely, our  free AI chatbot with no sign-up  guide covers the privacy-first chat options, and the  Claude free plan limits  show how the main rival meters long documents.
+
+ When is the free plan not enough?
+
+ Free stops being enough in three situations. First, source volume: a literature review, legal matter or course archive that genuinely needs more than 50 sources in one notebook. Second, generation volume: daily Audio or Video Overviews for a class, channel or team will drain the standard allowance and then the weekly cap. Third, collaboration: advanced sharing and watermark removal are paid features. In each case the cheapest fix is Google AI Plus at $4.99 a month, which doubles notebooks to 200, sources to 100 and usage to 2x standard; Pro at $19.99 raises sources to 300 and usage to 4x ( Gemini Notebook Help, plans ;  Google One, Google AI plans ).
+
+ Students get the best deal of all, but the clock is loud: eligible US college students can claim  Google AI Pro free for 12 months  if they redeem by December 31, 2026, which lifts NotebookLM to 500 notebooks and 300 sources per notebook for the year. Everyone else should do the free maths first. One hundred notebooks, fifty book-sized sources each, cited answers and Audio Overviews at $0 is, for most readers, not a trial of the product — it is the product. Pay only when a specific cap, named above, is the thing stopping your work. And if you publish research or study content yourself, understanding  how to show up in AI search results  and  what the Gemini agent is  will matter more each term.
+
+ Frequently asked questions
+
+ Is NotebookLM free?
+
+ Yes. NotebookLM, now Gemini Notebook, is free with a personal Google Account: 100 notebooks, 50 sources per notebook and standard usage limits. Higher limits come with Google AI Plus, Pro or Ultra.
+
+ How many sources can NotebookLM free hold?
+
+ Up to 50 sources per notebook, not counting notes, which allow up to 500 per notebook. Each source can be up to 500,000 words or a 200MB uploaded file.
+
+ How many Audio Overviews a day do I get free?
+
+ Google no longer publishes a daily count for personal accounts. Audio Overviews draw on a compute-based allowance that refreshes every 5 hours up to a weekly limit; the Studio panel shows the expected cost before you generate.
+
+ Did NotebookLM become Gemini Notebook?
+
+ Yes, in July 2026. Google calls it the same standalone product with a new name; your existing notebooks carry over.
+
+ What happens when I hit the NotebookLM usage limit?
+
+ Wait for the 5-hour refresh, use “Generate later” on the web to queue Studio outputs, or upgrade your Google AI plan. Check Settings, then Usage, to see your remaining allowance and reset time.
+
+ References
+
+ 
+  Gemini Notebook Help — Learn about Gemini Notebook's plans 
+
+  Gemini Notebook Help — Manage your Gemini Notebook usage limits 
+
+  Gemini Notebook Help — Add or discover new sources for your notebook 
+
+  Gemini Notebook — Plans 
+
+  Google One — Google AI plans with cloud storage
+
+
+---
+
+# Base64 Encode Decode Online: UTF-8, Padding, URL-Safe
+
+URL: https://blog.kluzar.com/base64-encode-decode-online/
+Category: Tech Tools
+Published: 2026-12-19
+Author: Zain Naveed
+
+To base64 encode or decode online, paste your text to get Base64, or paste Base64 to get the original text back. Choose standard output for email, JSON and config values, and URL-safe output for links, file names and tokens. Remember: Base64 is an encoding anyone can reverse, never encryption.
+
+ That last warning is not decoration. Base64 looks like gibberish, so it is tempting to treat a Base64 password, API key or private note as hidden. It is not. There is no key, no secret and no lock — decoding is a mechanical reversal that any browser, terminal or online tool performs instantly. What Base64 actually does is narrower and genuinely useful: it rewrites arbitrary bytes using only 64 printable ASCII characters, so binary data can travel through systems built for text.  RFC 4648 , the standard that defines the encoding, describes exactly that job: storing or transferring data in environments restricted to US-ASCII. Start from the  Kluzar free tools  index for converters that run in your browser, and use this guide to pick the right variant before you paste anything sensitive anywhere.
+
+ How does Base64 encoding actually work?
+
+ Base64 works on bytes, not characters. It takes three bytes at a time — 24 bits — splits them into four groups of six bits, and maps each six-bit value, from 0 to 63, to one character in its alphabet. Three bytes in, four characters out. That is why encoded data is about one third larger than the original: a 3 MB image becomes roughly 4 MB of Base64 text before any line breaks are added. If size matters, Base64 is a transport format, not a compression trick.
+
+  
+   Input bytes  Base64 output  Why it ends that way 
+ 
+ 
+   f  (1 byte)   Zg==   One leftover byte makes two characters, then two  =  pads 
+
+   fo  (2 bytes)   Zm8=   Two leftover bytes make three characters, then one  =  pad 
+
+   foo  (3 bytes)   Zm9v   A full group: four characters, no padding 
+
+   foobar  (6 bytes)   Zm9vYmFy   Two full groups, still no padding 
+
+   Hello, World!    SGVsbG8sIFdvcmxkIQ==   13 bytes: four full groups plus one leftover byte 
+
+ 
+  
+ Those first four rows are the test vectors from RFC 4648 itself, so any correct encoder must reproduce them exactly. They also explain the equals signs people worry about. Padding is not part of the data; it marks how the final short group was filled so the output length is a multiple of four. One  =  means the last group held two bytes,  ==  means it held one, and no padding means the input divided evenly by three. If your decoded text gains or loses a character at the end, padding handling is the first place to look.
+
+ Standard or URL-safe: which alphabet do you need?
+
+ RFC 4648 defines two alphabets that differ in exactly two characters. Section 4, the standard alphabet, uses  A–Z ,  a–z ,  0–9 , plus  +  and  / . Section 5, the URL- and filename-safe alphabet, swaps those last two for  -  and  _ , because  +  means a space in a query string,  /  starts a new path segment, and  =  separates keys from values. URL-safe output also usually drops the padding, since a decoder can infer the length. The same three bytes show the difference clearly:
+
+  Bytes FB FF FE
+Standard Base64 : +//+
+URL-safe Base64 : -__-  
+ Pick by destination, not by habit. Email attachments, data URIs, JSON fields and HTTP Basic authentication headers expect standard Base64 with padding. Anything that will sit inside a URL, a cookie, a file name or a token wants the URL-safe form. JWTs are the famous case: each segment is Base64URL without padding, which is why learning to  decode a JWT token online safely  starts with recognising this alphabet. Mixing the two up produces the classic failure where a value works in testing, then breaks the first time the encoded output happens to contain a  +  or  /  — which, for longer inputs, is almost guaranteed. If a Base64 value must travel inside a link and you cannot switch alphabets, percent-encode it instead; our guide to a  URL encoder and decoder online  shows how, and why double encoding then becomes the next trap.
+
+ Why does my text break with accents or emoji?
+
+ Because Base64 encodes bytes, text must first become bytes, and the byte encoding has to match on both sides. The safe modern choice is UTF-8. The string  café ✓  is six characters but nine UTF-8 bytes, and its correct Base64 is:
+
+  café ✓  ->  Y2Fmw6kg4pyT  
+ JavaScript makes this easy to get wrong. The built-in  btoa()  treats each character as a single byte, so it throws an error on characters outside the Latin-1 range — most emoji, check marks, and non-Latin scripts — and silently produces Latin-1 bytes for characters like  é  that a UTF-8 decoder elsewhere will read as mojibake.  MDN's reference for  atob()   states the rule plainly: the decoded result is a binary string where each character represents one byte. The fix is to convert text to UTF-8 bytes first with  TextEncoder , and convert back with  TextDecoder :
+
+  function textToBase64(text) {
+  const bytes = new TextEncoder().encode(text);
+  let binary = '';
+  for (const byte of bytes) binary += String.fromCharCode(byte);
+  return btoa(binary);
+}
+
+function base64ToText(base64) {
+  const binary = atob(base64);
+  const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
+}
+
+textToBase64('café ✓');        // 'Y2Fmw6kg4pyT'
+base64ToText('Y2Fmw6kg4pyT');  // 'café ✓'  
+ The same UTF-8-first rule applies in every language: Python's  base64.b64encode(text.encode('utf-8')) , Node's  Buffer.from(text, 'utf8').toString('base64') . When a round trip garbles accents but leaves plain ASCII untouched, mismatched text encoding — not Base64 itself — is almost always the cause. A quick sanity check with a  free JSON formatter online  helps too: if the decoded payload is JSON, formatting it shows immediately whether the structure survived or the text layer corrupted it.
+
+ Is Base64 encryption? No — and that matters
+
+ Encoding answers "how do I write these bytes as safe text?" Encryption answers "how do I keep these bytes secret from everyone without the key?" Base64 only does the first. Anyone holding  dXNlcjpwYXNzd29yZA==  can decode it to  user:password  in seconds — that example is literally how HTTP Basic authentication sends credentials, which is why Basic auth is only acceptable over HTTPS. Three practical rules follow. Never store a password or token "protected" by Base64. Never paste a live credential into a converter that sends data to a server; prefer tools that run locally in the browser, and even then use test values. And if you need an actual secret, generate one properly — a  strong password generator  or the  Kluzar password generator  — then protect it with real encryption and access control, not an encoding. Hashing is different again: a  SHA-256 hash  is one-way by design, while Base64 is reversible by design. Confusing the three is how "encoded" secrets end up in public repositories.
+
+ Why won't this Base64 decode?
+
+  
+   Symptom  Likely cause  Fix 
+ 
+ 
+  Error about invalid characters  URL-safe input ( - ,  _ ) fed to a standard decoder, or a copied  data:  prefix  Swap alphabets or use a decoder that accepts both; paste only what follows the comma in a data URI 
+
+  Length error  Padding stripped and the decoder requires it, or the string was truncated  Add  =  until the length is a multiple of four; check nothing was cut off when copying 
+
+  Decodes, but text is garbled  Bytes are not UTF-8 text — a file, or text encoded as Latin-1  Decode to bytes and save as a file, or re-encode the source as UTF-8 
+
+  Spaces where  +  should be  Standard Base64 passed through a URL query string unencoded  Use URL-safe output, or percent-encode the value 
+
+  Output still looks encoded  The value was encoded twice  Decode once more, then fix the source so it encodes once 
+
+ 
+  
+ Line breaks deserve a mention because they confuse people copying from email or certificate files. MIME Base64 wraps lines at 76 characters, and PEM files wrap at 64; most decoders ignore the whitespace, but strict ones reject it. If a long block fails, remove the line breaks and the  -----BEGIN-----  headers and try again. The reverse also holds: if a mail system or config format expects wrapped output, a single very long line can be rejected or mangled in transit. When you are checking what a decoded identifier should look like, generating a fresh one with a  UUID generator online  gives you a clean reference value to compare formats against.
+
+ Where will you actually meet Base64?
+
+ Everywhere text channels carry binary data: email attachments, images embedded as data URIs in HTML and CSS, file uploads inside JSON APIs, configuration values, and the segments of signed tokens. In each case the questions are the same three: which alphabet, is padding expected, and what byte encoding sits underneath the text. Answer those and Base64 stops being mysterious. It also pairs naturally with scheduling and automation work — a job payload encoded for transport still needs a correct schedule, which our  cron expression generator guide  covers — and with pattern work, where a  regex tester online  can validate that a value really is Base64-shaped before you decode it. Keep the mental model simple: bytes in, safe text out, roughly a third bigger, reversible by anyone. Everything else is choosing the right variant for the road it has to travel.
+
+ Frequently asked questions
+
+ Is Base64 the same as encryption?
+
+ No. Base64 is a reversible encoding with no key, so anyone can decode it instantly. Encryption uses a key to keep data secret. Never use Base64 to hide passwords, tokens or personal data; at most it keeps binary data intact through text-only systems.
+
+ Why does Base64 output end with = or ==?
+
+ The equals signs are padding. Base64 turns three bytes into four characters; when the final group has only one or two bytes, padding fills the output to a multiple of four. One  =  means two bytes in the last group,  ==  means one byte, and no padding means the input divided evenly by three.
+
+ What is the difference between Base64 and Base64URL?
+
+ Only two characters differ. Standard Base64 uses  +  and  / ; Base64URL uses  -  and  _  so the value survives inside URLs, file names and tokens, and it usually omits padding. JWT segments, for example, are Base64URL. Decoding with the wrong alphabet fails or corrupts data when those characters appear.
+
+ Why does btoa() fail on emoji and some accents?
+
+ Because  btoa()  treats each character as one byte and only accepts the Latin-1 range. Characters beyond that throw an error, and characters like  é  encode as a single Latin-1 byte instead of their two UTF-8 bytes. Convert the text to UTF-8 bytes with  TextEncoder  first, then Base64-encode the bytes.
+
+ How much bigger does Base64 make a file?
+
+ About one third bigger. Every three bytes become four characters, so a 3 MB file becomes roughly 4 MB of Base64 text, plus any line breaks. That overhead is the price of carrying binary data through text channels; for large files, a direct binary upload is usually better.
+
+ References
+
+ 
+  RFC 4648 — The Base16, Base32, and Base64 Data Encodings , IETF, October 2006. Sections 4 and 5 define the standard and URL-safe alphabets; section 10 gives the test vectors used above.
+
+  Window: atob() method , MDN Web Docs. Documents the binary-string behaviour behind the UTF-8 trap.
+
+ 
+ Next step: encode a test string, decode it back, and check the padding and alphabet match where the value will live. For the related link-safe encoding, the URL encoding guide in this series covers percent-escapes in depth.
+
+
+---
+
+# URL Encoder Decoder Online: Plus, %20, Double Encoding
+
+URL: https://blog.kluzar.com/url-encoder-decoder-online/
+Category: Tech Tools
+Published: 2026-12-19
+Author: Zain Naveed
+
+A URL encoder turns characters that cannot appear literally in a link — spaces, ampersands, accents — into percent-escapes like  %20  and  %26 ; a decoder reverses them. Encode single values, not whole URLs, use  %20  for spaces outside form data, and decode suspicious links before you ever click them.
+
+ Try it right now in the  Kluzar URL encoder and decoder , which encodes, decodes and parses links entirely in your browser. Then come back for the part tools cannot decide for you:  what  to encode. Most broken links are not caused by encoding too little in some vague sense; they are caused by encoding the wrong scope — a whole address when one value needed it, or one value with a function that leaves its most dangerous characters untouched. Get the scope right and percent-encoding becomes boring, which is exactly what infrastructure should be.
+
+ What is percent-encoding, exactly?
+
+ Percent-encoding writes a byte as a percent sign followed by two hexadecimal digits.  RFC 3986 , the URI generic syntax standard, defines the mechanism in section 2.1 and sorts characters into groups. Unreserved characters — letters, digits, and  - . _ ~  — never need encoding. Reserved characters such as  : / ? # & = +  have structural jobs: they separate scheme from host, path segments from each other, query from path, and parameters from each other. Everything else — spaces, control characters, and all non-ASCII text — must be encoded, byte by byte, after converting the character to UTF-8. That is why  é  becomes two escapes,  %C3%A9 : two UTF-8 bytes, one escape each.
+
+  
+   Character  Encoded  Why it matters 
+ 
+ 
+  Space   %20   Never legal literally in a URL;  +  only means space in form data 
+
+   &    %26   Unencoded inside a value, it starts a new query parameter 
+
+   =    %3D   Separates a parameter name from its value 
+
+   /    %2F   Unencoded inside a value, it creates a new path segment 
+
+   ?    %3F   Starts the query string 
+
+   #    %23   Starts the fragment; everything after it stays in the browser 
+
+   +    %2B   Read as a space in form-encoded queries, so a real plus must be escaped there 
+
+   %    %25   Starts every escape, so it must itself be escaped — the root of double encoding 
+
+ 
+  
+ The rule that follows is simple to state and easy to violate: a reserved character must be encoded when it is  data , and left alone when it is  structure . A slash you typed to separate folders is structure. A slash inside a file name or search term is data. The encoder cannot tell the difference — only you, choosing the scope, can.
+
+ One value, three encodings: a worked example
+
+ Take the search term  fish & chips  and a full address containing it. Each encoding mode answers a different question, and the outputs are not interchangeable:
+
+  Value alone (component encoding):
+fish & chips  ->  fish%20%26%20chips
+
+Same value as form data:
+fish & chips  ->  fish+%26+chips
+
+Whole URL, structure preserved:
+https://example.com/?q=fish & chips
+-> https://example.com/?q=fish%20&%20chips   (still broken!)
+
+Whole URL encoded as one value:
+https://example.com/?q=fish & chips
+-> https%3A%2F%2Fexample.com%2F%3Fq%3Dfish%20%26%20chips  
+ Look at the third line, because it is the mistake that ships. Encoding a whole URL preserves its structure — slashes, question mark, ampersand — which is correct only if the address was already well-formed. Here the ampersand was data, part of the search term, so preserving it splits the query into  q=fish   and a stray parameter named   chips . The server never sees the full term, no error is raised, and the bug report says "search sometimes returns nothing". The fix is to encode the value  before  assembling the URL:  ?q=fish%20%26%20chips . The fourth line is the opposite scope: an entire URL encoded as a single value, which is exactly right when that URL is itself a parameter, such as a  redirect=  target, and useless as a clickable address. In JavaScript these scopes are  encodeURIComponent  for values and  encodeURI  for whole addresses;  MDN's encodeURI reference  states the same rule, and our companion guide on  encodeURIComponent versus encodeURI  works through the function choice in depth.
+
+ Space as %20 or +: which one is correct?
+
+ Both, in different places — and confusing them corrupts data quietly. In a URL path, a space is  %20  and a plus sign is a literal plus:  /files/a+b  and  /files/a%20b  are different resources. In  application/x-www-form-urlencoded  data — HTML form submissions, and by long convention query strings parsed the same way — a space is written as  +  and a real plus as  %2B . The  WHATWG URL Standard  defines that form format and the percent-encode sets for each URL part, which is why browsers and servers mostly agree even though RFC 3986 alone does not mention the plus convention.
+
+ Practical consequences:  encodeURIComponent('a+b c')  gives  a%2Bb%20c , which decodes correctly everywhere. A form encoder gives  a%2Bb+c , which is correct in a form body or query but wrong if pasted into a path. And decoding is where people get bitten: a decoder that treats  +  as space will turn the path  /c++  into  /c   . When you decode, first ask where the string came from. Query string from a form: plus means space. Path segment: plus means plus. If you are building query strings in code, let  URLSearchParams  handle it rather than hand-joining with ampersands — it encodes keys and values consistently, the same discipline that keeps nested data intact when you  flatten nested JSON to CSV  without losing columns.
+
+ Double encoding: when %20 becomes %2520
+
+ Encode an already-encoded string and every percent sign becomes  %25 :  fish%20chips  turns into  fish%2520chips , which decodes once to the literal text  fish%20chips  that users then see on screen. Double encoding happens when two layers both think encoding is their job — a framework encodes a value, then your code encodes it again, or a redirect target is encoded for the outer URL and again by the page that receives it. The diagnostic is simple: decode the suspicious value once. If the result still contains  %20 -style escapes that look like they were meant to be read, it was encoded twice, and the fix belongs at the source, not in a second decode at the destination. The same "encoded twice" smell appears with other formats; a value that decodes to something still encoded is a layering bug, whether the layers are percent-encoding or the Base64 layers covered in our  Base64 encode and decode guide .
+
+ Decoding links safely: inspection without clicking
+
+ Decoding is also a security habit. Phishing and redirect abuse hide real destinations inside encoded parameters: a link that looks like it goes to a trusted domain can carry  ?next=https%3A%2F%2Fevil.example%2Flogin , and lookalike hosts hide behind subdomains that only become obvious when the URL is parsed into protocol, host, path and parameters separately. Paste the link into a decoder that runs locally — never visit it to find out — and check three things: the actual host, any redirect or  url=  parameter after decoding, and whether the path matches what the sender claimed. Percent-encoding is not a security boundary; it makes URLs parseable, not trustworthy, and an attacker can encode a malicious value as easily as you can. The same caution applies to tokens in links: a decoded parameter that turns out to be a signed token should be handled like the credential it is, as our guide to  decoding JWT tokens safely  explains, and secrets should be generated and stored properly rather than passed around in URLs at all — start with a  strong password  and a manager, not a query string.
+
+ Why does my encoded URL still break?
+
+ 
+  Parameters merge or vanish:  an unencoded  &  or  =  inside a value. Encode values individually before assembling the query.
+
+  Users see literal %20 text:  double encoding. Decode once to confirm, then remove one encoding layer at the source.
+
+  Plus signs turn into spaces, or spaces into pluses:  form encoding applied to a path, or a path decoder applied to form data. Match the decoder to where the string came from.
+
+  Accents arrive as gibberish:  the bytes were not UTF-8, or were decoded as Latin-1. Modern encoders use UTF-8; check the server agrees.
+
+  The fragment eats your parameters:  an unencoded  #  in a value starts the fragment, and everything after it never reaches the server. Encode it as  %23 .
+
+  It works in the browser but not in the API client:  browsers quietly fix some malformed URLs; strict parsers do not. Encode properly instead of relying on browser leniency.
+
+ 
+ Two neighbouring tools round out the workflow. When a decoded payload turns out to be JSON, a  free JSON formatter online  makes it readable; when you need to check whether a value matches an expected encoded pattern, a  regex tester online  validates the shape before you trust it. And if the link triggers scheduled work, the schedule itself deserves the same care as the URL — see our  cron expression generator guide  for the time-zone traps on that side.
+
+ Frequently asked questions
+
+ Should I encode the whole URL or just one part?
+
+ Encode individual values — a query parameter, a path segment, a redirect target — and leave the URL's structural characters ( : / ? & = # ) alone. Encoding a whole URL is only for cleaning up an already well-formed address with stray spaces, and encoding an entire URL as one value is only right when that URL is itself a parameter inside another URL.
+
+ Is %20 or + correct for a space?
+
+  %20  is correct everywhere in a URL.  +  means space only in form-encoded data, the format HTML forms submit and query strings conventionally use. In a path,  +  is a literal plus sign, so decoding a path with a form decoder corrupts values like  c++ .
+
+ What is double encoding and how do I spot it?
+
+ Double encoding is encoding an already-encoded string, turning  %20  into  %2520 . Spot it by decoding once: if the result still shows percent-escapes meant to be read as text, the value was encoded twice. Fix it by removing one encoding layer at the source, not by decoding twice at the destination.
+
+ Why do accents become things like %C3%A9?
+
+ Because percent-encoding works on bytes, and non-ASCII characters are first converted to UTF-8. The character  é  is two UTF-8 bytes, so it becomes two escapes,  %C3%A9 . Decoding reverses the process: escapes to bytes, bytes to text as UTF-8. Garbled accents usually mean one side used a different text encoding.
+
+ Is it safe to paste a suspicious link into a URL decoder?
+
+ Yes, if the decoder runs in your browser and does not visit the link. Decoding and parsing locally is exactly how an untrusted URL should be inspected: check the real host, decode any redirect parameters, and confirm the destination before clicking anything.
+
+ References
+
+ 
+  RFC 3986 — Uniform Resource Identifier (URI): Generic Syntax , IETF, January 2005. Sections 2.1–2.3 define percent-encoding, reserved and unreserved characters.
+
+  WHATWG URL Standard . Defines the percent-encode sets per URL part and the form-urlencoded format behind the plus-sign convention.
+
+  encodeURI() — JavaScript reference , MDN Web Docs. States the whole-URL versus single-value rule.
+
+ 
+ Next step: encode one real value, decode it back, and confirm the scope matches where it will live. Try it in the  URL encoder and decoder , then compare how Base64 encoding differs when the data is binary rather than text.
+
+
+---
+
+# Cron Expression Generator: Build and Check Schedules
+
+URL: https://blog.kluzar.com/cron-expression-generator/
+Category: Tech Tools
+Published: 2026-12-19
+Author: Zain Naveed
+
+A cron expression generator builds a five-field schedule — minute, hour, day of month, month, day of week — such as  0 9 * * 1-5  for 09:00 on weekdays. Always check the next run times and the time zone before deploying: the expression alone does not say which clock it follows.
+
+ That last point is where scheduled jobs go wrong in production. The expression is the easy part; any generator can assemble five fields. The failures come from everything around it — a server clock in UTC while the team thinks in New York time, a daylight-saving jump that deletes or repeats 02:30, a day-of-month and day-of-week combination that runs far more often than intended. This guide builds expressions field by field from the primary sources, then walks those traps with numbers, so the schedule you paste into crontab, Kubernetes or GitHub Actions runs when you meant it to. More utilities live on the  Kluzar free tools  index.
+
+ What are the five fields of a cron expression?
+
+ The  crontab(5) manual page  defines the format every other scheduler copied: five time fields followed, in a crontab file, by the command. Read left to right, they are minute, hour, day of month, month, and day of week.
+
+  
+   Field  Allowed values  Example  Meaning 
+ 
+ 
+  Minute  0–59   */15   Every 15 minutes: 0, 15, 30, 45 
+
+  Hour  0–23   9-17   Every hour from 09:00 through 17:00 
+
+  Day of month  1–31   1,15   The 1st and 15th of the month 
+
+  Month  1–12 or JAN–DEC   */3   Every third month: Jan, Apr, Jul, Oct 
+
+  Day of week  0–7 or SUN–SAT (0 and 7 are Sunday)   1-5   Monday through Friday 
+
+ 
+  
+ Four operators do almost all the work. An asterisk means every value. A comma lists values, as in  1,15 . A hyphen sets an inclusive range, as in  9-17 . A slash adds a step, so  */15  in the minute field means every fifteenth value starting from the field minimum, and  9-17/2  in the hour field means 9, 11, 13, 15, 17. They combine freely:  */15 9-17 * * 1-5  runs every 15 minutes during working hours on weekdays — a polling schedule many teams recognise. Names work in the month and day-of-week fields in most implementations, so  0 9 * * MON-FRI  is the same weekday schedule written for humans. Shortcuts exist too:  @daily  means  0 0 * * * ,  @hourly  means  0 * * * * ,  @weekly  means  0 0 * * 0 , and  @reboot  runs once at startup — though not every platform accepts them, as the dialect section below shows.
+
+ Cron examples you can copy, with what they really do
+
+  */5 * * * *        every 5 minutes
+0 * * * *          every hour, on the hour
+30 2 * * *         every day at 02:30
+0 9 * * 1-5        09:00, Monday to Friday
+0 0 1 * *          midnight on the 1st of each month
+0 0 * * 0          midnight every Sunday
+15 3 * * 6         03:15 every Saturday
+0 */6 * * *        every 6 hours: 00:00, 06:00, 12:00, 18:00
+30 4 1,15 * *      04:30 on the 1st and 15th
+0 0 29 2 *         midnight on 29 February (leap years only)  
+ Read each one field by field before copying; that habit catches most errors. Note the February example: cron happily accepts a date that exists only every four years, and a schedule like  0 0 31 * *  simply does not run in months with 30 days. There is no "last day of month" in standard cron — that is a Quartz extension,  L , which plain crontab and Kubernetes reject. If a monthly job must run on the last day, schedule it for the 28th, or run it daily and test the date inside the script.
+
+ The trap: day of month OR day of week
+
+ Here is the rule that surprises almost everyone once. When  both  day fields are restricted — neither is  *  — the job runs when  either  field matches, not when both do. The crontab manual's own example is  30 4 1,15 * 5 : it runs at 04:30 on the 1st and 15th of each month  plus  every Friday. Every other pair of fields combines with AND; the two day fields combine with OR.
+
+ The famous casualty is Friday the 13th. Writing  0 0 13 * 5  intending "midnight when the 13th is a Friday" actually runs on every 13th  and  every Friday. Counted over 2027, that expression fires on 64 days — every Friday plus the twelve 13ths, minus overlaps — instead of the one or two Fridays that fall on the 13th. The same trap turns "the 1st, if it is a Monday" ( 0 0 1 * 1 ) into "the 1st, and also every Monday". There is no cron syntax for the AND reading. The standard workaround is to schedule the broader condition and test the narrower one in the command itself:
+
+  # Run at midnight on Fridays, but only proceed on the 13th
+0 0 * * 5  [ "$(date +%d)" = "13" ] && /path/to/job.sh  
+ When you use a generator, this is the first thing to verify in its plain-English readout: if both day fields are set, the description should say "or", and the next-run list should show the extra days. A generator that describes  0 0 13 * 5  as "on Friday the 13th" is wrong, however pretty its interface. Validating patterns before trusting them is a general habit worth keeping — the same one behind checking a value's shape with a  regex tester online  before a script acts on it.
+
+ Which clock? Time zones and daylight saving
+
+ A cron expression has no time zone inside it. The scheduler supplies the clock, and each platform supplies a different default. Plain crontab follows the system time zone of the machine, unless a  CRON_TZ  line at the top of the crontab overrides it for the entries below — the manual notes this changes when the job runs, not the zone the job itself perceives, so set  TZ  separately if the script prints dates. Kubernetes CronJobs follow the kube-controller-manager's local zone unless you set  spec.timeZone  to an IANA name such as  America/New_York ; the  Kubernetes CronJob API reference  documents that default and the  UnknownTimeZone  event raised if the name becomes invalid. GitHub Actions scheduled workflows run in UTC by default, accept an optional IANA  timezone:  beside the cron entry, run no more often than every five minutes, and can be delayed under load, per  GitHub's workflow syntax documentation .
+
+ Daylight saving then attacks whatever zone you chose. On the spring-forward night, local times inside the skipped hour do not exist; on the fall-back night, they happen twice. A daily  30 2 * * *  in a US zone sits exactly in that window: depending on the scheduler, that run is skipped, shifted to the next valid time, or — in the repeated autumn hour for a  30 1 * * *  job — executed twice. GitHub documents that spring-forward schedules advance to the next valid time; cronie catches up certain fixed-time jobs after small clock changes and does not re-run jobs in the repeated interval; Kubernetes warns that schedules around transitions can create two Jobs or none. The safe habits are boring and effective: schedule critical jobs outside 01:00–03:00 local time, prefer UTC for machine-facing work, use an IANA zone name rather than a fixed offset or abbreviation like EST (which silently drifts an hour from wall-clock intent for half the year), and make the job idempotent so a duplicate run is harmless. Giving each run a unique identifier helps deduplication there, the same job a  UUID generator online  does for test data.
+
+ Dialects: why your expression works here but not there
+
+  
+   Platform  Fields  Watch out for 
+ 
+ 
+  Linux crontab (cronie/Vixie)  5, plus command   CRON_TZ  line for zone;  %  in the command becomes a newline unless escaped; minimal environment and PATH 
+
+  Kubernetes CronJob  5 in  spec.schedule   Zone in  spec.timeZone , never inside the string; no seconds field; set concurrency policy to avoid overlaps 
+
+  GitHub Actions  5, quoted in YAML  UTC by default, optional  timezone: ; five-minute minimum; no  @daily -style shortcuts; delays under load 
+
+  Quartz / Spring  6–7, seconds first   ?  for "no specific value", plus  L ,  W ,  #  extensions plain cron rejects 
+
+  AWS EventBridge  6, wrapped in  cron(...)   Year field instead of seconds; one day field must be  ?  
+
+ 
+  
+ The practical rule: generate for the platform you will deploy to, not for cron in the abstract. A six-field Quartz expression pasted into a crontab shifts every field by one and runs at nonsense times; a  ?  pasted into Kubernetes fails validation. Quote the expression in YAML — an unquoted value starting with  *  is an alias indicator and breaks the file — and remember that a crontab command runs with a sparse environment: full paths, no shell aliases, and output mailed or discarded unless you redirect it. If the job sends a payload, encode it deliberately rather than hoping the shell preserves it; our guides to  Base64 encoding  and a  URL encoder and decoder  cover the two encodings scheduled jobs most often need, and a  free JSON formatter online  checks the payload shape before the first run.
+
+ Before you deploy: a two-minute checklist
+
+ 
+ Read the expression back in plain English, field by field, and compare it with the intent — especially if both day fields are restricted.
+
+ List the next five run times  in the scheduler's time zone , not your laptop's, and check one lands where you expect.
+
+ Confirm the zone explicitly:  CRON_TZ ,  spec.timeZone , or  timezone:  — never rely on a default you have not verified.
+
+ Keep fixed-time jobs out of the 01:00–03:00 daylight-saving window, or make them idempotent and deduplicated.
+
+ Check the dialect: field count,  ? / L / #  support, shortcut support, and the platform's minimum interval.
+
+ Run the command once by hand with cron's sparse environment, confirm paths and permissions, and decide where output and errors go.
+
+ 
+ Do those six things and cron goes back to being what it should be: invisible. The expression is five fields; the reliability is in the checking. The same care applies to the credentials a scheduled job uses — generate them properly with a  strong password generator , store them as secrets rather than inside the crontab line, and never let a schedule be the only place a secret is written down.
+
+ Frequently asked questions
+
+ What does 0 9 * * 1-5 mean in cron?
+
+ Minute 0, hour 9, every day of the month, every month, day of week 1–5: 09:00 Monday through Friday, in whatever time zone the scheduler uses. The asterisks mean "every value", so only the minute, hour and weekday restrict the run.
+
+ Why does my cron job run on days I did not choose?
+
+ Almost certainly the OR rule: when both day of month and day of week are restricted, the job runs when either matches.  0 0 13 * 5  runs every 13th and every Friday, not only Friday the 13th. Schedule one field and test the other condition inside the command.
+
+ Which time zone does cron use?
+
+ It depends on the platform. Crontab uses the machine's system zone unless  CRON_TZ  overrides it; Kubernetes uses the controller's zone unless  spec.timeZone  is set; GitHub Actions uses UTC unless a  timezone:  is given. Always set the zone explicitly with an IANA name such as  America/New_York .
+
+ What happens to a 02:30 job when clocks change?
+
+ On the spring-forward night 02:30 may not exist, so the run is skipped or shifted to the next valid time depending on the scheduler; a job in the repeated autumn hour can run twice. Keep critical fixed-time jobs outside 01:00–03:00 local time, or make them idempotent so a duplicate is harmless.
+
+ Can cron run every 30 seconds?
+
+ Not in standard five-field cron, whose smallest unit is one minute. Quartz and Spring add a seconds field, and GitHub Actions enforces a five-minute minimum. For sub-minute work, run a long-lived process with its own timer, or a job that loops with sleeps — and guard against overlaps either way.
+
+ References
+
+ 
+  crontab(5) — Linux manual page . Field ranges, the day-of-month OR day-of-week rule, shortcuts, and  CRON_TZ .
+
+  CronJob API reference , Kubernetes. The  schedule  and  timeZone  fields and their defaults.
+
+  Workflow syntax for GitHub Actions , GitHub Docs. UTC default, optional IANA  timezone: , five-minute minimum, daylight-saving behaviour.
+
+ 
+ Next step: build your expression, read it back field by field, and list the next five runs in the scheduler's own time zone before deploying. For the payloads those jobs carry, see our  Base64 guide  and  URL encoding guide .
+
+
+---
+
+# FTC Chairman Shoebox Scam: Never Mail Cash to Anyone
+
+URL: https://blog.kluzar.com/ftc-chairman-shoebox-scam/
+Category: Cyber Security
+Published: 2026-12-19
+Author: Zain Naveed
+
+If someone claiming to be FTC Chairman Andrew Ferguson tells you to put your money in a shoebox and mail it to him, it is a scam. The FTC warned on 17 December 2026 that Chairman Ferguson will never tell you to do that, and neither will anyone else at the FTC. Hang up and move no money.
+
+ Picture the moment this is designed for. Your phone rings, or a text lands about a fraudulent charge you do not recognise. A calm, official-sounding voice says you are in trouble, that your name needs clearing, and that your money is not safe where it is. Then comes the instruction that should end the call instantly: withdraw your cash, pack it in a shoebox, and mail it to the government for safekeeping. It sounds absurd written down. On the phone, frightened and rushed, people have followed instructions like it.
+
+ This guide explains exactly how the FTC says the script unfolds, the three tests that expose it in seconds, and — most importantly — what to do in the first hour if you have already withdrawn, mailed or handed over money, or given the caller your account details.
+
+ What did the FTC warn about on 17 December 2026?
+
+ The FTC's consumer alert,  Scammers are still pretending to be Chairman Andrew Ferguson , describes a new twist on government imposter scams: scammers posing as the chairman now ask victims to put money in a shoebox and mail it to him to protect it. The agency's verdict is blunt — that is a lie, and if you do it, the scammers will steal your money.
+
+ According to the alert, it usually starts one of two ways. You get an unexpected call or text about a supposed fraudulent charge on one of your accounts. Or a warning pops up on your computer saying something is wrong and giving you a number to call. Either route ends with you on the phone to someone claiming to be Chairman Ferguson, telling you that you are in trouble but that he can help clear your name and secure your money — if you put all of it in a shoebox and send it to them.
+
+  
+   What the caller says  What the FTC says is true  What you do 
+ 
+ 
+  "Mail your cash in a shoebox so we can protect it"  No one from the FTC will ever tell you to withdraw money, mail it, or give it to a courier  Hang up; move no money 
+
+  "You are in trouble, but I can clear your name"  No one from the FTC will ever threaten to arrest you, fine you, or demand money to fix a problem  Hang up; threats mean scam 
+
+  "Give me your account details / Social Security number"  No one from the FTC will ever contact you unexpectedly and ask for money, financial information, or your Social Security number  Share nothing; hang up 
+
+  "Stay on the line, do not tell anyone"  Pressure and secrecy are pressure tactics; honest organisations give you time  Hang up and talk to someone you trust 
+
+  "Check the number on your caller ID, it is official"  Scammers use technology to change the name and number on caller ID  Look up the agency yourself on its .gov site 
+
+ 
+  
+
+ Why a shoebox? Why not a bank transfer?
+
+ Because cash in a box leaves no trail a bank can reverse. A card payment can be disputed. A wire can sometimes be recalled if you act within hours. Physical cash, once collected by the scammer, is simply gone. That is the whole point of the instruction, and it is why the FTC groups mailing money and handing it to a courier together in the same warning: both move your savings out of the protected banking system and into the scammer's hands before you have time to slow down.
+
+ The shoebox itself is the newest costume, not a new crime. The FTC's wider guidance on  how to avoid a scam  lists the payment methods scammers insist on — cryptocurrency, wire transfers, payment apps, gift cards — precisely because they are hard to reverse. Mailed cash belongs on that list. Whenever someone dictates an unusual, irreversible way to pay, that instruction alone identifies the scam, whatever name or badge they quote.
+
+ Notice, too, how the script borrows authority. Andrew Ferguson is a real person and really is the FTC chairman, which is why the name works: a quick search confirms he exists, and that half-truth makes the rest feel verified. The FTC anticipates this. Its advice is to search the name of the person or agency plus the word "scam" — which is how you would find the 17 December alert itself — rather than searching the name alone and stopping at the official biography.
+
+ Confirmed facts vs things nobody has proven
+
+  Confirmed:  the FTC published the shoebox alert on 17 December 2026, describing the unexpected call or text about a fraudulent charge, the computer pop-up variant, and the instruction to mail all your money in a shoebox. The three "never" statements in the table above are quoted from that alert. The FTC also confirms, in its general guidance, that scammers spoof caller ID and pressure people to act before they can think or check.
+
+  Not confirmed:  the alert does not publish a victim count or a dollar-loss total for the shoebox variant specifically, and this article will not invent one. You may see individual stories shared online with specific amounts; a single story, even a true one, does not establish how widespread this exact script is. What is established is the pattern — government imposter scams are a long-running, high-loss category, which is why the FTC keeps issuing alerts as the script mutates.
+
+ One more distinction matters. The FTC is a consumer-protection agency; it does not hold, guard or "secure" individual people's bank savings, and its chairman does not personally call members of the public about fraudulent charges. Any call that claims otherwise fails before the shoebox is even mentioned. The same logic exposes the  toll text scam about unpaid tolls  and the  USPS package on hold text : a real agency does not collect money through a surprise message.
+
+ What if you are on this call right now?
+
+ Hang up. You do not need a polite exit line, an excuse, or proof. The FTC's instruction for a strange call or message from "the government" is to hang up and check the official .gov website for contact information. Staying on the line only gives the script more time, and callers who insist you must not hang up are telling you exactly why you should.
+
+ 
+  Hang up, even mid-sentence.  If the caller rings back, let it go to voicemail. A real agency can write to you.
+
+  Do not withdraw, mail or hand over anything.  If you have already taken cash out of the bank, put it back or keep it at home somewhere safe. Cash in your hands is still yours.
+
+  Talk to someone you trust before doing anything else.  The FTC recommends this step explicitly: describing the call out loud to a friend or family member often breaks the spell.
+
+  Verify through a door you open.  Search the person's name plus "scam", or go to the agency's official .gov site that you typed in yourself. Never call a number the caller or a pop-up gave you.
+
+  Report it  at ReportFraud.ftc.gov, even if you lost nothing. Reports are how the FTC spots script changes like the shoebox twist.
+
+ 
+
+ If the contact started as a text rather than a call, the same rules apply, and our guide to  how to spot a scam text message  walks through the four signs the FTC uses. Job-offer versions of the script exist too — see the  fake job text message  the FTC warned about this month — and they all share the same skeleton: borrowed authority, a problem, pressure, and a specific way to pay.
+
+ What if you already mailed or handed over money?
+
+ Act in the first hour, in this order. Speed is the only variable still in your control, and different payment methods have different recall windows.
+
+  
+   What you did  Do this first  Then 
+ 
+ 
+  Mailed a parcel of cash  Call the shipping company immediately with the tracking number and ask whether the package can be stopped or returned  Report to the FTC and your local police; keep the tracking receipt 
+
+  Handed cash to a courier  Call your local police non-emergency line and report it now, with any description of the courier and vehicle  Report at ReportFraud.ftc.gov and ic3.gov 
+
+  Wired money or used a payment app  Call the bank or app provider and report the payment as fraud; ask about recall  Ask the bank to flag the account for further attempts 
+
+  Gave bank or card details  Call your bank on the number on the back of your card; ask to block and reissue  Change online banking passwords; use a  strong password generator  for replacements 
+
+  Gave your Social Security number  Start a recovery plan at IdentityTheft.gov  Consider a free credit freeze with Equifax, Experian and TransUnion 
+
+  Only talked; sent nothing  Report the attempt at ReportFraud.ftc.gov  Warn family members who might get the same call 
+
+ 
+  
+
+ Be honest with the bank and the shipping company about exactly what happened, including that you were told to keep it secret. Staff who handle fraud see this script regularly; the detail that embarrasses you is often the detail that identifies the scam pattern and speeds up any recall. Shame is the scammer's last tool — it delays reporting, and delay is what makes cash losses permanent.
+
+ While you are securing accounts, replace any password you may have spoken aloud or typed into a page the caller directed you to, and make each replacement unique. Our explainer on  choosing a strong password  covers what makes one hard to guess, and keeping your phone patched matters too — see whether to  install the iOS 27.3 security update  Apple released this week.
+
+ How do you protect parents and grandparents from this call?
+
+ Agree the rule in advance, when nobody is frightened: no government agency, bank or police force will ever ask anyone in this family to withdraw cash, mail it, hand it to a courier, buy gift cards or move money to a "safe account". If a call asks for any of those, the answer is to hang up and call a family member first — every time, without exception, however official it sounds.
+
+ A family code word helps against the related "relative in trouble" variant, but for government imposter calls the simpler shield is the pause. The FTC's four signs — pretending to be an organisation you know, a problem or a prize, pressure to act immediately, and payment in a specific way — describe this call perfectly, and teaching those four signs takes five minutes. If a relative does get the call, praise them for hanging up; people who feel foolish about nearly falling for it are the ones who stay silent next time.
+
+ Finally, reduce the raw material scammers use. Turn on spam filtering for calls and texts, register numbers you control, and treat unexpected pop-ups with phone numbers as hostile — close the tab or restart the browser rather than calling. A pop-up cannot lock your computer or your bank account; it can only frighten you into calling the number it displays.
+
+ Frequently asked questions
+
+ Will the FTC chairman ever call me about my money?
+
+ No. The FTC's 17 December 2026 alert says no one from the FTC will ever contact you unexpectedly and ask for money, financial information or your Social Security number. Chairman Andrew Ferguson will not call you about a fraudulent charge, and anyone claiming he has is a scammer borrowing a real name.
+
+ What should I do if I already mailed cash in a shoebox?
+
+ Call the shipping company immediately with your tracking number and ask if the package can be stopped or returned — minutes matter. Then report it to your local police, to the FTC at ReportFraud.ftc.gov and to the FBI at ic3.gov. Keep every receipt, tracking record and note of the call.
+
+ How can I check whether a government call is real?
+
+ Hang up, then verify through a channel you chose: search the person's or agency's name plus the word "scam", or find contact details on the official .gov website you typed in yourself. Never call a number from the caller, a text or a computer pop-up, and never trust caller ID, which scammers spoof.
+
+ Why do scammers want cash instead of a bank transfer?
+
+ Cash is untraceable and irreversible. Card payments can be disputed and wires can sometimes be recalled, but mailed or couriered cash is gone once collected. That is why the FTC groups mailing money and handing it to a courier in the same warning, alongside gift cards, crypto and wires.
+
+ Where do I report the shoebox scam?
+
+ Report it to the FTC at ReportFraud.ftc.gov, even if you lost nothing, and to the FBI at ic3.gov if you sent money. If a text started the contact, forward it to 7726 so your carrier can block the sender. Reports help investigators spot new script twists like this one.
+
+ References
+
+ 
+ Federal Trade Commission —  Scammers are still pretending to be Chairman Andrew Ferguson  (17 Dec 2026)
+
+ Federal Trade Commission —  How To Avoid a Scam  (four signs of a scam)
+
+ Federal Trade Commission —  How to Recognize and Report Spam Text Messages
+
+
+---
+
+# Toll Text Scam: Unpaid Tolls Text? Do Not Tap the Link
+
+URL: https://blog.kluzar.com/toll-text-scam-unpaid-tolls/
+Category: Cyber Security
+Published: 2026-12-19
+Author: Zain Naveed
+
+A text saying you owe a small amount for unpaid tolls and must pay through a link to avoid a late fee is a scam. The FBI, FTC and FCC have all warned about these messages. Do not tap the link or reply; check your real toll account through the agency's own website or app, opened by you.
+
+ It is easy to see why this one works. The amount is tiny — small enough that paying feels easier than investigating — and almost every driver has, at some point, wondered whether a toll camera caught them without a transponder. Add a deadline and a late fee ten times the original amount, and the message manufactures exactly the hurry it needs. You are not careless for pausing over it. You would only be careless to pay through the link.
+
+ This guide shows you the FBI's published example of the wording, explains why the small amount is the trap rather than the point, and gives you a one-minute check plus step-by-step recovery if you already paid or typed in card details.
+
+ What does the toll text scam look like?
+
+ The FBI's Internet Crime Complaint Center (IC3) published the template in its  public service announcement on toll smishing : a message naming a state toll service, claiming an outstanding toll amount of $12.51, and warning of a $50.00 late fee unless you visit a look-alike website to settle your balance. IC3 notes the texts contain almost identical language, the link is created to impersonate the state's toll service name, and the sending phone numbers change between states.
+
+ Newer versions borrow the names of real programmes. The FTC's 2026 review of imposter scams says bogus toll messages might spoof real toll collection programmes like E-ZPass, SunPass, FasTrak and TxTag to seem more credible, and threaten late fees or suspension of your vehicle registration if you do not pay right away. The FCC's  guide to toll road payment scam texts  adds that the sender's number may be spoofed to look like a toll company, and the link leads to a phishing site designed to fool you.
+
+  
+   Red flag in the text  Why it gives the scam away  What to do instead 
+ 
+ 
+  Unexpected text with a payment link  The FCC says toll operators typically do not use text messages to collect on overdue accounts  Open the toll agency's app or type its address yourself 
+
+  Small balance, huge late fee, short deadline  Manufactured urgency; the FCC says real operators do not use threatening language to rush customers  Slow down — a real bill survives a day of checking 
+
+  Threat of registration or licence suspension  The FTC identifies this threat as part of the bogus toll script  Check your account; ignore the threat in the text 
+
+  Link address is not the agency's real site  IC3 says the link is built to impersonate the toll service name  Never pay through a link from a text 
+
+  Asks for card, bank or personal details  The real target is your card number and identity details, not the toll  Share nothing; forward the text to 7726 
+
+  You never drove that toll road, or have no car  Messages go to huge number lists, not to actual toll users  Delete it; still report it to 7726 
+
+ 
+  
+
+ Why is the amount always so small?
+
+ Because the toll is not the product — your card is. A fake payment page that collects a $6 toll also collects the full card number, expiry date and security code, and often your name, address and date of birth. That bundle can be charged for far more than the toll, used for other fraud, or sold. The small amount simply lowers your guard: nobody wants a $50 late fee over a $6 bill, so paying quickly feels like the financially careful choice. It is the opposite.
+
+ The FTC made the same point in its January 2025 alert, "Got a text about unpaid tolls? It's probably a scam", noting that scammers pretend to be tolling agencies from coast to coast and send texts demanding money whether or not you have driven through a toll recently. If you receive one for a state you have never visited, that is not a billing error to sort out — it is the clearest possible proof of a mass-mailed scam.
+
+ Recognising the skeleton helps beyond tolls. Borrowed authority, a problem, pressure, and a specific way to pay are the FTC's four signs of a scam, and they appear identically in the  USPS package on hold text , the  fake job text message  and the new  FTC chairman shoebox scam . Learn the shape once and every costume becomes easier to spot; our walkthrough of  how to spot a scam text message  uses exactly that approach.
+
+ Confirmed facts vs unconfirmed claims
+
+  Confirmed:  IC3 said in April 2024 that it had received over 2,000 complaints since early March 2024 about smishing texts representing road toll collection services from at least three states, and that the scam appeared to be moving state to state. The FTC confirmed the campaign was still running in January 2025, and its May 2026 imposter-scam review says reports of government imposter scams rose 40% in 2025, thanks in part to messages about overdue tolls, with imposter scams overall drawing more than 1 million reports and $3.5 billion in reported losses that year. The FCC confirms it has received consumer complaints about imposters posing as E-ZPass, FasTrak and I-PASS.
+
+  Not confirmed:  neither IC3's announcement nor the FTC alerts publish a single verified dollar-loss total for toll texts alone, so be wary of any precise figure attached to this one scam. The $3.5 billion above covers all imposter scams reported to the FTC in 2025, not toll texts specifically. Screenshots of individual messages prove those messages existed; they do not measure the campaign.
+
+ How do you check a toll text in one minute?
+
+ 
+  Do not tap the link and do not reply.  The FCC is explicit: do not engage with the texter, including pressing a button or responding. Replying confirms your number is active.
+
+  Open your real toll account yourself.  Use the agency's official app, or type the website address from a past statement or bill. IC3's advice is to check your account using the toll service's legitimate website.
+
+  Look for the balance there.  If nothing is owed, the text was a scam and you are done. If something is owed, pay it there, through the account you opened — never through the text.
+
+  Unsure which agency?  Call the customer service number from your statement or the agency's official site. The FCC advises independently finding the number online if the text names a toll company in another state.
+
+  Report and delete.  Forward the text to 7726, use your phone's report-junk option, then delete it and block the number.
+
+ 
+
+ One caution on searching: typing a toll programme's name into a search engine can surface look-alike payment sites and ads. Prefer the address printed on your transponder paperwork or a previous bill, or start from your state transportation department's .gov site and follow its link to the toll programme. The habit to build is simple — the message that found you never gets to choose the door you walk through.
+
+ What if you already tapped the link or paid?
+
+ What matters is what you typed, not whether you opened the page. IC3's advice is to secure your personal information and financial accounts and dispute any unfamiliar charges. Work down this table and start with the row that matches you.
+
+  
+   What happened  Do this first  Then 
+ 
+ 
+  Opened the page, entered nothing  Close it, forward the text to 7726, delete it  Watch card statements for a few weeks 
+
+  Entered card details or paid the toll  Call your card issuer on the number on the back of the card; ask to block, reissue and dispute  Ask whether the card was added to a digital wallet 
+
+  Typed a code your bank texted you  Tell your bank immediately; the code may have approved a charge or wallet enrolment  Change the password on that account 
+
+  Entered a password  Change it on the real site and everywhere you reused it  Turn on two-factor authentication; use a  strong password generator  for the replacement 
+
+  Gave date of birth, licence or Social Security number  Start a recovery plan at IdentityTheft.gov  Consider a free credit freeze with Equifax, Experian and TransUnion 
+
+ 
+  
+
+ Password reuse is what turns one fake toll page into several compromised accounts, so our guide to  strong, unique passwords  is worth two minutes now. If you were troubleshooting a sign-in and need to see what a token actually contains, our explainer on how to  decode a JWT token online safely  shows how to inspect one without handing it to a stranger's website — the same caution the toll page deserved.
+
+ How do you report a toll text scam?
+
+ Three reports, three different jobs. Forward the text to 7726 (SPAM) so your wireless provider can spot and block similar messages, as the FTC recommends. File a complaint at ic3.gov including the phone number the text came from and the website listed in it — IC3 asks for both because numbers and sites change between states. And report it to the FTC at ReportFraud.ftc.gov; the FCC also accepts complaints about illegal robotexts.
+
+ Report even if you lost nothing and even if the toll road named is one you have never driven. Your report is a data point that helps carriers block the sending number and helps investigators map how the campaign moves. Then turn on your phone's filtering for unknown senders, and set transaction alerts on your cards so any unexpected charge is visible within minutes rather than at statement time.
+
+ Keeping the phone itself patched closes the other door these messages try: a link that installs malware instead of asking for a card. If you have not updated recently, our guide to whether to  install the iOS 27.3 update  covers the 137 security fixes Apple shipped on 14 December.
+
+ Frequently asked questions
+
+ Is a text about unpaid tolls ever real?
+
+ Treat an unexpected text demanding toll payment through a link as a scam. The FCC says toll operators typically do not use text messages to collect on overdue accounts and do not use threatening language to rush you. If you might genuinely owe a toll, check your account on the agency's official site or app, opened by you.
+
+ Why did I get a toll text for a state I never visited?
+
+ Because the messages are sent to huge lists of numbers, not to people who actually used a toll road. The FTC notes they arrive whether or not you have driven through a toll recently, and IC3 found the campaign moving from state to state with changing sender numbers.
+
+ What happens if I ignore a real unpaid toll?
+
+ A genuine toll balance does not vanish, but it also does not require payment through a text link within hours. Real agencies bill through your account, their official app or mailed notices, giving you time to check and dispute. Verify any balance through the agency directly and pay there if it is real.
+
+ I paid the toll on the fake site. What now?
+
+ Call your card issuer immediately on the number on the back of your card, report the payment as fraud, ask for the card to be blocked and reissued, and dispute unfamiliar charges. Then report at ReportFraud.ftc.gov and ic3.gov, and watch statements closely for follow-up charges.
+
+ Where do I report a toll scam text?
+
+ Forward it to 7726 for your carrier, file at ic3.gov with the sending number and the website from the text, and report to the FTC at ReportFraud.ftc.gov. The FCC also takes complaints about illegal texts. Reporting helps block senders even when you lost no money.
+
+ References
+
+ 
+ FBI Internet Crime Complaint Center (IC3) —  Smishing Scam Regarding Debt for Road Toll Services  (12 Apr 2024)
+
+ Federal Trade Commission —  New trends in reports of imposter scams  (May 2026; 2025 data)
+
+ Federal Communications Commission —  How to Spot and Avoid Toll Road Payment Scam Texts 
+
+ Federal Trade Commission —  How to Recognize and Report Spam Text Messages
+
+
+---
+
+# How to Spot a Scam Text Message: The 60-Second Check
+
+URL: https://blog.kluzar.com/how-to-spot-a-scam-text-message/
+Category: Cyber Security
+Published: 2026-12-19
+Author: Zain Naveed
+
+To spot a scam text message, run the FTC's four signs: it pretends to be an organisation you know, claims a problem or a prize, pressures you to act immediately, and tells you to pay in a specific way. Any one sign means stop. Do not tap or reply; check via the company's real app or website, opened by you.
+
+ That is the whole method, and it works because scam texts are not really about tolls, parcels or bank accounts. They are about a feeling: a small jolt of worry or excitement, plus a deadline, plus a link. The costume changes every month. The skeleton underneath does not, which is why one check, learned once, protects you from next month's version too — including versions nobody has named yet.
+
+ This guide turns the FTC's four signs into a 60-second routine, maps them onto the scam texts circulating right now, and then covers the part people actually panic about: what to do if you already clicked, replied, entered a password or paid.
+
+ What are the FTC's four signs of a scam?
+
+ The Federal Trade Commission's guide  How To Avoid a Scam  lists four signs. First, scammers pretend to be from an organisation you know — the government, a utility, a tech company, a charity — and they use technology to change the name and number on your caller ID, so what you see may not be real. Second, they say there is a problem or a prize: trouble with the government, money owed, a family emergency, a virus, or a lottery win that needs a fee.
+
+ Third, they pressure you to act immediately, before you have time to think — threatening arrest, a lawsuit, loss of your licence, or telling you not to hang up so you cannot check the story. Fourth, they tell you to pay in a specific way: cryptocurrency, a wire through MoneyGram or Western Union, a payment app, gift card numbers, or a check you deposit and send money back from. The FTC's summary is worth memorising: honest businesses give you time to make a decision, and anyone who pressures you to pay or hand over personal information is a scammer.
+
+  
+   FTC sign  What it sounds like in a text  Your move 
+ 
+ 
+  Pretends to be an organisation you know  "USPS", "E-ZPass", "your bank", "FTC Chairman" from a random number  Ignore the name; check via the real app or site 
+
+  A problem or a prize  Unpaid toll, package on hold, account locked, you won a gift card  Ask: did I expect this? If not, assume scam 
+
+  Pressure to act immediately  "Pay today", "within 24 hours", "final notice", suspension threats  Slow down on purpose; real bills survive a day 
+
+  Pay in a specific way  Link to pay, gift cards, wire, crypto, cash in a shoebox  Never pay the way a surprise message dictates 
+
+ 
+  
+
+ What do this month's scam texts look like?
+
+ December's crop illustrates every sign. The  toll text scam about unpaid tolls  spoofs E-ZPass, SunPass, FasTrak or TxTag, invents a small balance and threatens late fees or registration suspension — signs one, two and three in two lines. The  USPS package on hold text  claims an incomplete address and asks for a small redelivery fee through a link, harvesting your card number under cover of a parcel you may genuinely be expecting.
+
+ The  fake job text message  offers easy remote work you never applied for, then moves to buying supplies or depositing a fake check — sign four in its purest form. And the newest twist, the  FTC chairman shoebox scam  the FTC warned about on 17 December, starts with a text or call about a fraudulent charge and ends with an instruction to mail your cash in a shoebox. Different stories, identical skeleton.
+
+ The FTC's spam-text guidance,  How to Recognize and Report Spam Text Messages , adds the text-specific tells: messages promising free prizes, gift cards or coupons; offers of low-interest cards or student-loan help; claims of suspicious account activity, payment problems or fake invoices; and fake package-delivery notifications. Its core rule is simple — legitimate companies will not ask for information about your account by text.
+
+ How do you run the 60-second check?
+
+ 
+  Stop before you tap.  If the text was unexpected and asks for personal or financial information, do not click any links. The FTC warns links can lead to spoofed websites that steal your login, or install malware that steals information quietly.
+
+  Run the four signs.  Pretending? Problem or prize? Pressure? Specific payment? One yes is enough to treat it as a scam until step three proves otherwise.
+
+  Check through a door you open.  Open the company's app, type its website yourself, or call the number on your card or statement. Never use the link, number or reply option inside the message.
+
+  Talk to someone you trust.  The FTC recommends this before acting on anything that frightened or excited you. Describing it out loud exposes pressure that hope or fear filters out.
+
+  Report, block, delete.  Forward the text to 7726, use the report-junk option in your messaging app, then delete it.
+
+ 
+
+ Two habits make the check almost automatic. First, never reply — not even STOP, and not even to say the sender has the wrong number. A reply confirms your number is live and responsive, which is valuable to scammers and brings more messages. Second, distrust the sender label. Caller ID and sender names can be spoofed, and a message can arrive from a number with your own area code, an unfamiliar state, an email address or a short code. The content's behaviour matters; the label proves nothing.
+
+ Confirmed facts vs unconfirmed claims
+
+  Confirmed:  the FTC publishes the four signs as its core scam-recognition framework and confirms that scammers spoof caller ID, impersonate government agencies and known businesses, and insist on hard-to-reverse payment methods. Its spam-text guidance confirms that fake texts aim to steal passwords, account numbers and Social Security numbers, that links may lead to spoofed sites or install malware, and that forwarding to 7726 helps your wireless provider spot and block similar messages. The FCC likewise advises forwarding unwanted texts to 7726 and not responding to texts from numbers you do not recognise.
+
+  Not confirmed:  no agency can tell you whether one specific text on your phone is a scam — that judgement is the check above, applied by you. Be equally careful with statistics attached to individual scam types in social-media posts; agencies publish report totals for broad categories, and a precise loss figure for a single text campaign is usually unproven. This guide sticks to what the FTC and FCC have actually published.
+
+ What if you already clicked, replied or paid?
+
+ Do not panic, and do not let embarrassment slow you down — speed is what limits damage. Find your row and start there.
+
+  
+   What you did  Do this first  Then 
+ 
+ 
+  Replied, even just STOP  Stop engaging; block the number  Expect more scam texts; filter unknown senders 
+
+  Clicked the link, entered nothing  Close the page; update your phone software  Forward the text to 7726 and delete it; watch statements 
+
+  Entered a password  Change it on the real site and everywhere you reused it  Turn on two-factor authentication; use a  strong password generator  
+
+  Entered card details or paid  Call your bank on the number on the back of the card; block, reissue, dispute  Ask whether the card was added to a digital wallet 
+
+  Gave Social Security number or ID  Start a recovery plan at IdentityTheft.gov  Consider a free credit freeze with Equifax, Experian and TransUnion 
+
+  Sent money by wire, app, gift card or cash  Contact the provider or shipping company immediately and report fraud  Report at ReportFraud.ftc.gov and ic3.gov; keep receipts 
+
+ 
+  
+
+ Password reuse deserves emphasis because it is the multiplier. One fake login page becomes several compromised accounts if the same password protects your email, bank and shopping accounts. Our guide to  strong, unique passwords  explains the fix, and if you ever need to inspect what a sign-in token contains while sorting out an account, our explainer on how to  decode a JWT token online safely  shows how to look without handing the token to an untrusted site.
+
+ If the click may have installed something, update the phone's operating system, remove apps you do not recognise, and run any built-in security scan. Keeping the phone patched is prevention as well as cure — see whether to  install the iOS 27.3 update  with its 137 security fixes.
+
+ How do you report a scam text to 7726?
+
+ The FTC lists three ways to report an unwanted text, and doing all three takes about a minute. Copy or forward the message to 7726, which spells SPAM on a keypad; this helps your wireless provider spot and block similar messages in the future, and your carrier may reply asking for the sender's number. Report it in your messaging app using the report-junk or report-spam option where it appears. Then report it to the FTC at ReportFraud.ftc.gov — reports feed the database investigators use to build cases, even when you lost nothing.
+
+ If you lost money or shared sensitive information, add a complaint to the FBI at ic3.gov, including the sending number and any website from the text. The FCC also accepts complaints about illegal robotexts. Before deleting, a screenshot showing the sender, wording and timestamp is useful evidence for any of these reports — save it, then delete the thread so nobody in the household taps the link later.
+
+ Finally, shrink the target. Turn on filtering for unknown senders in your messaging app, ask your carrier about its blocking tools, and set transaction alerts on your cards. You cannot stop scammers sending texts, but you can make sure the next one lands in a filtered folder, gets recognised in seconds, and costs you nothing.
+
+ Frequently asked questions
+
+ What is the fastest way to tell if a text is a scam?
+
+ Run the FTC's four signs: pretending to be an organisation you know, a problem or a prize, pressure to act immediately, and payment in a specific way. Any one sign means stop, do not tap or reply, and check through the company's real app or website that you open yourself.
+
+ Should I reply STOP to a scam text?
+
+ No. Replying, even with STOP or to say the sender has the wrong number, confirms your number is active and can bring more scam messages. Instead, forward the text to 7726, use your app's report-junk option, block the sender and delete the message.
+
+ What does forwarding a text to 7726 do?
+
+ 7726 spells SPAM, and it is the number US wireless carriers use to collect reports of unwanted texts. The FTC says forwarding helps your provider spot and block similar messages in the future. Your carrier may reply asking for the number the text came from.
+
+ I clicked the link but entered nothing. Am I safe?
+
+ Probably, but act anyway: close the page, update your phone software, remove any app you do not recognise, and watch your statements for a few weeks. The FTC warns some links install malware, so keeping the phone patched and scanning it is worthwhile. Report the text to 7726.
+
+ I paid money after a scam text. Can I get it back?
+
+ Contact the payment provider immediately — your bank or card issuer on the number on the back of the card, the payment app, or the shipping company if you mailed cash — and report the payment as fraud. Speed decides recall chances. Then report at ReportFraud.ftc.gov and ic3.gov.
+
+ References
+
+ 
+ Federal Trade Commission —  How To Avoid a Scam  (four signs of a scam)
+
+ Federal Trade Commission —  How to Recognize and Report Spam Text Messages 
+
+ Federal Communications Commission —  Stop Unwanted Robocalls and Texts 
+
+ Federal Trade Commission —  Scammers are still pretending to be Chairman Andrew Ferguson  (17 Dec 2026)
+
+
+---
+
+# Who Dies in Avengers: Doomsday? Confirmed Deaths List
+
+URL: https://blog.kluzar.com/who-dies-in-avengers-doomsday/
+Category: Trending
+Published: 2026-12-19
+Author: Zain Naveed
+
+Spoiler warning: this page names every major death in  Avengers: Doomsday .  Thor, Loki, Ant-Man, Beast, Nightcrawler, Cyclops, Tobey Maguire's Spider-Man and James Rogers die, according to multiple reports published after the film opened. Professor X, Sentry, Mystique and Mobius remain disputed or unconfirmed.
+
+ That distinction is the whole point of this page. Opening-weekend lists disagree because  Doomsday  kills some heroes on screen, finds others already dead, and simply stops showing several more when worlds collide. Counting all three groups as "confirmed deaths" is how false certainty spreads. Below, a death is called confirmed only when at least two reputable post-opening reports describe it, including  9to5Marvel's cross-checked list, updated 17–18 December ,  ComicBook.com's 17 December breakdown  and ComingSoon's ending report. If outlets read the same scene differently, the name stays in the disputed column, however confident a social post sounds.
+
+ If you have not seen the film yet and landed here by accident, stop now and use our spoiler-free  Avengers Doomsday release date, cast and tickets guide  instead. Everyone else: here is the honest ledger.
+
+  
+   Character  Status  How reports describe it 
+ 
+ 
+  Thor  Confirmed dead  Breaks Doom's mask, sees Tony Stark's face, hesitates; Doom blasts him through the chest 
+
+  Loki  Confirmed dead (found dead)  Thor and Steve find him at the End of Time; Doom tore out the World Heart, triggering the incursions 
+
+  Ant-Man (Scott Lang)  Confirmed dead  Enters the Earth-828 cannon to stop it firing; dies after a final call with Cassie 
+
+  Beast (Hank McCoy)  Confirmed dead  Doom snaps his neck when Beast attacks after the betrayal 
+
+  Nightcrawler (Kurt Wagner)  Confirmed dead  Mortally wounded against the Sentinels; dies aboard the escaping X-Jet 
+
+  Cyclops (Scott Summers)  Confirmed dead  Stays behind holding off the Sentinels so others escape; lost with his Earth 
+
+  Spider-Man (Tobey Maguire)  Confirmed dead  Dies in the opening sequence as his Earth is destroyed 
+
+  James Rogers  Confirmed dead  Steve and Peggy's son, sacrificed by Doom to complete the Battleworld ritual 
+
+  Valeria and Malachi von Doom  Confirmed dead (flashback)  Doom's wife and son, killed years earlier when his experiment overloaded 
+
+  Professor X  Disputed  Some lists count him killed while linked to Sentry; others file him as presumed/implied only 
+
+  Sentry, Mystique, Mobius  Unconfirmed  Last seen falling, missing, or replaced by a disguised witch; no body shown 
+
+  Deadpool, Wolverine, Steve Rogers, Fantastic Four  Confirmed alive  Held in Doom's collection or standing on Battleworld at the end 
+
+ 
+  
+ How do Thor, Loki and Ant-Man die?
+
+ Thor's death is the one audiences will argue about in the lobby, because he nearly wins. Reports agree he gains the Odinforce, fights Doom alone and tears off the mask — then sees Tony Stark's face underneath and hesitates for a fatal second. Doom blasts him through the chest. 9to5Marvel, ComicBook.com and ComingSoon all describe the same beat, including Thor naming Stark before the blast. It is a cruel piece of writing: the Avenger who survived Thanos, Hela and Gorr is killed not by weakness but by recognition.
+
+ Loki, by contrast, is already dead when the story reaches him. Thor and Steve Rogers find him at the End of Time, bonded to the World Tree, with the World Heart torn from his chest. The reports attribute the killing to Doom and say removing the heart is what set the incursions in motion. That makes Loki less a casualty of the final battle than the first domino of the entire film — Doom did not stumble into the multiverse's collapse, he engineered it. Whether a variant could return in  Secret Wars  is speculation; this Loki, the one who held the timelines together, is reported dead.
+
+ Ant-Man gets the film's most human death. Scott Lang volunteers to shrink inside the cannon on Earth-828 because he is the only one small enough to reach its core. Once inside, he learns the mechanism cannot be stopped safely and that the chamber will superheat when it fires. His final call with his daughter Cassie — including, of all things, a family cake recipe and the advice not to wait — is described consistently across reports. Paul Rudd's Scott was often the MCU's comic relief;  Doomsday  reportedly gives him its clearest act of self-sacrifice.
+
+ Which X-Men and Spider-Man die?
+
+ The returning X-Men take the heaviest losses, and the film does not pretend otherwise. Beast attacks Doom after the betrayal is revealed and has his neck snapped almost casually. Nightcrawler, wounded in the Sentinel battle, dies aboard the X-Jet while escaping, with Sam Wilson closing his eyes. Cyclops finally gets the heroic stand earlier X-Men films denied him: he stays behind to hold off the Sentinels so the others can escape and is lost as his Earth breaks up. One outlet initially left Cyclops as still fighting during the planet's destruction, but a second report settled him as dead on the night of 17 December, which is why he sits in the confirmed column here.
+
+ Tobey Maguire's Spider-Man dies in the opening sequence, before the title has any right to hurt this much. Deadpool and Wolverine are sent to destroy his Earth to save their own; Peter fights to protect his world's plan to push the colliding Earths apart, fails to stop Magneto's anti-matter bomb, and falls with it as his planet is obliterated. Reports are equally clear that Deadpool and Wolverine do  not  die there, despite appearances — both turn up later in Doom's collection. That fake-out is exactly why "looked dead" and "confirmed dead" must stay separate categories in this film.
+
+ Who are James Rogers, Valeria and Malachi?
+
+ James Rogers is the death that turns Doom from conqueror into something colder. He is the son of Steve Rogers and Peggy Carter, born on Earth-828 after Loki placed them in a universe where neither existed. Doom sacrifices James to join his soul with Loki's heart and finish creating Battleworld — revenge, reports note, because Steve and Peggy's arrival on Earth-828 is what killed Doom's own family. Valeria, Doom's wife, and Malachi, his son, died years earlier when the energy of Steve and Peggy's arrival overloaded Victor's experiment. Their flashback deaths are confirmed in multiple reports and are the emotional engine of the whole plot: Doom is not collecting worlds for power alone, he is answering a loss with a larger one.
+
+ That symmetry also explains why Steve Rogers survives. Doom does not want him dead; he wants him to live inside the punishment, reportedly as a gladiator on Battleworld with altered memories. Peggy is held in stasis, and all four Fantastic Four are last seen standing with Doom. Survival in  Doomsday  is not the same as freedom.
+
+ Which deaths are still disputed or unconfirmed?
+
+ Professor X is the hardest call, so this page refuses to force it. 9to5Marvel counts Charles Xavier among nine confirmed deaths, describing a Latverian witch killing him while his mind is linked to Sentry's. ComicBook.com, however, places Professor X among the "presumed dead" whose deaths are implied rather than shown, and ComingSoon's death list does not include him at all. When reputable reports split like that, the honest label is disputed. He may well be dead; the film, as reported, does not give every viewer the same certainty.
+
+ Sentry, Mystique and Mobius are clearer cases of "not shown". Sentry is last seen falling as Earths collide in some accounts and counted dead in others. Mystique vanishes during the Sentinel battle, with Nightcrawler unable to find her — presumed dead by some outlets, fate unknown by others. The Mobius who meets Thor and Steve turns out to be a witch in disguise, which tells us the real Mobius is missing and the TVA has fallen, but no report shows his body. A longer list — Magneto, Namor, Shang-Chi, Yelena Belova, Gambit, Kate Bishop, Ms. Marvel and Cassie Lang — were on the final Earths when they collided, yet nobody is shown dying, and reports conflict even on Yelena, who is described as stabbed in one account and surviving injured in another. Until Marvel or  Secret Wars  settles them, treat every "confirmed" post about these names as a guess wearing a headline.
+
+ Who survives, and what does it set up?
+
+ Doom wins, and his prize is people. Reports consistently place Deadpool, Wolverine, Scarlet Witch, Doctor Strange, Wong, Hulk, Peggy Carter, Captain Marvel, Monica Rambeau, Tom Holland's Spider-Man and Franklin Richards in Doom's collection of frozen heroes, with Sam Wilson, Shuri, Bucky Barnes, John Walker, Ghost, Red Guardian, M'Baku and Joaquin Torres captured in the final battle. That is not mercy; it is casting for Battleworld. Our  Avengers Secret Wars release date guide  explains when that story arrives and which cast members Marvel has actually confirmed, as opposed to the far longer rumour lists.
+
+ Before you share a death list of your own, check the credits question too: the final scene plays only in certain auditoriums, as our  Avengers Doomsday post-credits scene guide  explains, and it points directly at Battleworld. Seeing the other half of this weekend's double feature? The  Dune Part Three runtime and IMAX guide  has the timings. For a finale with a cleaner answer, compare  who won Survivor 51 and the jury vote , and if the group chat needs a palate cleanser afterwards, the  GTA 6 sales record explained  is the week's other record story.
+
+ Frequently asked questions
+
+ Who dies in Avengers: Doomsday?
+
+ Confirmed across multiple post-opening reports: Thor, Loki, Ant-Man, Beast, Nightcrawler, Cyclops, Tobey Maguire's Spider-Man and James Rogers, plus Valeria and Malachi von Doom in flashback. Professor X is disputed; Sentry, Mystique and Mobius are unconfirmed.
+
+ Does Thor die in Avengers: Doomsday?
+
+ Yes. Reports agree Thor tears off Doom's mask, sees Tony Stark's face, hesitates, and is blasted through the chest. It is one of the most consistently described deaths in the film.
+
+ Is Professor X dead in Doomsday?
+
+ Disputed. Some lists count him killed while linked to Sentry; others describe his death as implied or presumed rather than shown. This page does not list him as confirmed until reports agree.
+
+ Do Deadpool and Wolverine die?
+
+ No. They appear to die in the opening sequence, but reports agree both are later found alive in Doom's collection of captured heroes, held for Battleworld.
+
+ Could the dead characters return in Secret Wars?
+
+ Possible, but unconfirmed. Marvel has announced almost no Secret Wars cast, and a multiverse story can always introduce variants. No return for any named death has been officially confirmed.
+
+ References
+
+ 
+  9to5Marvel — Who dies in Avengers: Doomsday? Every death (SPOILERS), updated 17–18 Dec 2026 
+
+  ComicBook.com — Who Dies in Avengers: Doomsday? Every Confirmed Marvel End (17 Dec 2026) 
+
+  ComingSoon — Avengers: Doomsday ending: who dies and who lives (17 Dec 2026) 
+
+  Beyond the Pop Culture — Who Dies in Avengers: Doomsday? Every Death Explained (Dec 2026)
+
+
+---
+
+# Avengers Secret Wars Release Date: Dec 17, 2027 Guide
+
+URL: https://blog.kluzar.com/avengers-secret-wars-release-date/
+Category: Trending
+Published: 2026-12-19
+Author: Zain Naveed
+
+Avengers: Secret Wars  opens in US theatres on Friday, 17 December 2027, Marvel's own listing confirms. Anthony and Joe Russo direct, principal photography begins on 6 January 2027, and Robert Downey Jr. as Doctor Doom is the only cast member Marvel has officially announced so far.
+
+ That last clause is where most "everything we know" pages quietly mislead you.  Secret Wars  cast lists online run to twenty names, but Marvel.com names one. The rest is a ladder of evidence: actors who have said themselves they are in it, names reported by trades, and a long tail of scooper rumours. This guide keeps those tiers separate, because after  Avengers: Doomsday  opened on 18 December 2026 — see our  Doomsday release date, cast and tickets guide  for that film — the difference between "confirmed" and "everyone assumes" is exactly where spoilers and false certainty breed. If you want the spoiler version of who is even left alive to appear, our  who dies in Avengers Doomsday guide  has it, clearly fenced.
+
+  
+   Detail  What is known  Status 
+ 
+ 
+  US release date  Friday, 17 December 2027, theatres  Confirmed — Marvel.com listing 
+
+  Directors  Anthony and Joe Russo  Confirmed — Marvel, SDCC 2024 
+
+  Filming start  Principal photography from 6 January 2027, London  Confirmed — Marvel co-president Louis D'Esposito, 7 Dec 2026 
+
+  Official cast  Robert Downey Jr. as Doctor Doom  Confirmed — only name on Marvel.com 
+
+  Actor-confirmed cast  Chris Evans, Anthony Mackie, Letitia Wright, Simu Liu, Samuel L. Jackson  Each has said so publicly; not on Marvel's list 
+
+  Reported cast  Pedro Pascal, Vanessa Kirby, Joseph Quinn, Ebon Moss-Bachrach, Florence Pugh, Hayley Atwell, Sadie Sink, Noah Jupe  Reported by press/trades; Marvel silent 
+
+  International dates  16 December in select markets  Reported from a Disney slate image, 4 Nov 2026; no Disney statement 
+
+  Trailer  None released  Confirmed absence; YouTube "trailers" are fake 
+
+  Streaming date  Not announced  Unknown — theatres first 
+
+ 
+  
+ When does Avengers: Secret Wars come out?
+
+ Friday, 17 December 2027 in US theatres — 364 days after  Doomsday . Marvel's own  Doomsday  guide states plainly that it "will be followed by  Avengers: Secret Wars , releasing in theaters December 17, 2027" and that Joe and Anthony Russo direct it. Disney reportedly repeated the date at an overseas slate presentation in November 2026, with 16 December listed for select international markets; that detail comes from a slate image reported on 4 November, not a Disney statement, so treat the international day as reported rather than announced. No UK date, runtime, rating or streaming window has been published.
+
+ The date has travelled a long way to get here. Marvel first announced  Secret Wars  at San Diego Comic-Con in July 2022 for 7 November 2025, then moved it to 1 May 2026, then 7 May 2027, and finally, in May 2025, to 17 December 2027 alongside  Doomsday 's move. Knowing that history matters for the next question, because this is a film Marvel has already rescheduled three times when the plan demanded it.
+
+ Could the December 2027 date still move?
+
+ It could, and the director said so himself. Asked by Vanity Fair whether December 2027 is realistic, Anthony Russo answered, "Listen, all options are on the table," in an interview published on 14 December 2026. Marvel Studios president Kevin Feige pushed back in the other direction: told about Russo's answer, he said he is "confident" the film makes its date, barring "acts of God", pointing to similar schedules on recent Marvel productions including  Spider-Man: Brand New Day . Both quotes are on the record within the same week, which is why this page calls the date confirmed but not guaranteed — those are different claims, and honest coverage keeps them apart.
+
+ The schedule explains the tension. Principal photography begins on 6 January 2027, a date Marvel Studios co-president Louis D'Esposito gave at a London fan event on 7 December. That leaves roughly eleven months from first day of the main shoot to opening night, the shortest run-up of any Avengers film. Joe Russo told Variety at the  Doomsday  premiere that only "a few tiny, tiny pieces" of  Secret Wars  were filmed alongside  Doomsday  — "nothing I would call substantial" — and that the production starts properly in London in the new year. Feige's version matches: some material was cross-boarded into the  Doomsday  shoot, full production begins in January. If the shoot wraps around April or May 2027 as reported, post-production gets about seven months. Tight, precedented, and exactly the kind of plan where one disruption becomes a date change. Watch January: cameras rolling on schedule is the strongest signal the date holds.
+
+ Who is actually in the Avengers: Secret Wars cast?
+
+ Officially: Robert Downey Jr. as Victor von Doom, revealed at San Diego Comic-Con 2024 for both films, and still the only name on Marvel.com's  Secret Wars  page. That is not Marvel being coy for fun — announcing the full cast now would give away who survives  Doomsday , which is why the official list stays at one name while the film that decides the rest is in theatres.
+
+ One tier down, five actors have said themselves they are in it: Chris Evans as Steve Rogers, Anthony Mackie as Captain America, Letitia Wright as Shuri, Simu Liu as Shang-Chi and Samuel L. Jackson as Nick Fury, who says he is in this film and not in  Doomsday . Mackie's schedule even corroborates the production window — he plays Macbeth on Broadway from spring 2027 and says he will finish his remaining  Secret Wars  work after the run ends in July. Actor statements are strong evidence, but they are not Marvel announcements, and roles can shrink in the edit.
+
+ The reported tier is longer: the four Fantastic Four leads (Pedro Pascal, Vanessa Kirby, Joseph Quinn, Ebon Moss-Bachrach), Florence Pugh, Hayley Atwell, Sadie Sink and Noah Jupe in a key undisclosed role, all reported by press or trades without Marvel confirmation. Below that sits pure rumour — returning X-Men, three Spider-Men, Thanos, the Defenders — none of it announced, some of it directly denied: Charlie Cox says he is not in it, Feige says Miles Morales is not part of the story at this point, and Patrick Stewart, who died in October 2026, is reported to have chosen  Doomsday  as his final appearance. Any cast list that prints rumour names without labels is selling you certainty Marvel has not issued.
+
+ What is Secret Wars about?
+
+ Marvel has released no synopsis. What is confirmed is the source and the shape: the film is inspired by Marvel's 2015  Secret Wars  comics event, in which collapsing realities are stitched into Battleworld, a patchwork planet ruled by a god-like Doctor Doom. Feige has called it "different than any other movie we've ever made" and pointed to Jonathan Hickman's "Time Runs Out" run as groundwork; the Russos call its setting "a really unique world" and say the story "needed two movies to tell". Anything more specific — brainwashed Barons, a rebel team, who rules which kingdom — is rumour or comics inference, not Marvel's plot.
+
+ Structurally,  Secret Wars  closes Phase Six and the Multiverse Saga, and Feige frames it as a launching pad for 2028 and a streamlined new era, with an X-Men film dated 5 May 2028 kicking off a Mutant Saga. There is deliberately no MCU film between  Doomsday  and  Secret Wars  — Joe Russo says the empty cinema year exists because  Doomsday  has "significant impact and ramifications" — so the 364-day gap is part of the storytelling, with only Disney+ series in between. The  Doomsday post-credits scene  is the one piece of footage bridging that gap, which is why its Infinity Vision exclusivity caused such argument.
+
+ Trailer, tickets and streaming: what to expect
+
+ There is no trailer, teaser or official clip, and the "trailers" circulating on YouTube are fan-made fakes. Based on previous Avengers campaigns, a first trailer around San Diego Comic-Con in July 2027 is a reasonable expectation, but Marvel has promised nothing — treat any specific date as an estimate. Tickets will not go on sale until much closer to release, typically weeks rather than a year out; any site selling  Secret Wars  seats today is not selling you a real seat. Streaming is likewise unannounced: this is a theatres-first release, and a Disney+ date will follow the theatrical window, not precede it.
+
+ While the year-long wait runs, this weekend still has a second giant release — our  Dune Part Three runtime and IMAX guide  covers the film holding IMAX screens right now — and the  Steam Winter Sale 2026 guide  covers December's other screen event. Travelling over Christmas instead? Check the  Christmas storm forecast 2026  before you set off, because NOAA expects an active, disruptive week.
+
+ Frequently asked questions
+
+ When is the Avengers: Secret Wars release date?
+
+ Friday, 17 December 2027 in US theatres, per Marvel's own listing. A 16 December date for select international markets has been reported from a Disney slate image but not announced by Disney.
+
+ Who is confirmed in the Secret Wars cast?
+
+ Only Robert Downey Jr. as Doctor Doom is on Marvel's official list. Chris Evans, Anthony Mackie, Letitia Wright, Simu Liu and Samuel L. Jackson have each said they are in it; everyone else is reported or rumoured.
+
+ When does Secret Wars start filming?
+
+ Principal photography begins on 6 January 2027 in London, according to Marvel Studios co-president Louis D'Esposito. A few small pieces were filmed alongside Doomsday, per Joe Russo.
+
+ Could Secret Wars be delayed again?
+
+ Possibly. Anthony Russo told Vanity Fair "all options are on the table" on 14 December 2026, while Kevin Feige said he is confident it makes the date barring "acts of God". The date stands until Marvel moves it.
+
+ Is there a Secret Wars trailer?
+
+ No. No trailer, teaser or official clip has been released, and circulating YouTube trailers are fake. A first trailer around July 2027 is an expectation based on past campaigns, not a Marvel promise.
+
+ References
+
+ 
+  Marvel.com — Everything to Know About Avengers: Doomsday (Secret Wars dated 17 Dec 2027) 
+
+  9to5Marvel — Avengers: Secret Wars (2027): release date, cast, filming, updated 17 Dec 2026 
+
+  Just Jared — Could Avengers: Secret Wars be delayed? Russo and Feige address 2027 date (14 Dec 2026) 
+
+  9to5Marvel — Avengers: Secret Wars cast: confirmed and rumoured list, updated 18 Dec 2026
+
+
+---
+
+# Christmas Storm Forecast 2026: Snow, Rain and Travel
+
+URL: https://blog.kluzar.com/christmas-storm-forecast-2026/
+Category: Trending
+Published: 2026-12-19
+Author: Zain Naveed
+
+NOAA expects a powerful, rapidly intensifying low to cross the Midwest and Great Lakes during Christmas week 2026, bringing heavy snow to the Plains and Upper Midwest, widespread eastern rain, strong winds and a sharp cold front, with a second Pacific system renewing western rain and mountain snow by Christmas Day.
+
+ Read that first sentence carefully, because it is more honest than most headlines you will see this week. There is no single named storm and no coast-to-coast blizzard in the official forecast. What the National Weather Service Weather Prediction Center described in its  extended forecast discussion issued early on Saturday, 19 December 2026  is a "multi-phase winter storm system" traversing the country from Tuesday 22 to Saturday 26 December, with "a wide range of weather hazards expected to disrupt Christmas-related travel at times". Different regions get different hazards on different days. A traveller in Michigan, a driver in Georgia and a skier in the Cascades are not facing the same storm, and this guide will not pretend they are.
+
+  
+   When  Where  What NOAA expects  Status 
+ 
+ 
+  Tue night 22 Dec  Lower Mississippi Valley; southern Plains to Upper Midwest  Widespread rain develops; heavy snow stripe on the cold side of the low  Forecast — WPC, 19 Dec 
+
+  Wed 23 Dec  Southeast up the Eastern Seaboard; Midwest/Great Lakes  Moderate to heavy rain, possibly severe thunderstorms in the south-central US; heavy snow bands continue  Forecast — WPC, 19 Dec 
+
+  Wed night–Thu 24 Dec  Great Lakes; East Coast  Wrap-around and lake-effect snow possible; cold front pushes off the East Coast around Thursday night  Forecast — timing still uncertain 
+
+  Thu 24 Dec  Pacific Northwest, Cascades, northern Rockies  Second system: moderate to locally heavy rain, high mountain snow  Forecast — WPC, 19 Dec 
+
+  Fri 25 Dec  Michigan and downwind of eastern Great Lakes; Pacific Northwest and northern California  Moderate risk (40–60%) of heavy snow in the Great Lakes; moderate risk of heavy precipitation, high winds and mountain snow in the West  Outlook — CPC, updated 17 Dec 
+
+  Fri 25 Dec  Great Lakes to Mid-Atlantic; Deep South  Moderate risk of high winds in the East; below-normal cold behind the front, mid-20s lows possible in the Deep South Thursday night  Outlook/forecast — CPC and WPC 
+
+ 
+  
+ What does NOAA actually expect this Christmas week?
+
+ The pattern is a deep trough crossing the country Tuesday to Friday, with a powerful low intensifying as it lifts into the Midwest and Great Lakes midweek and a sweeping cold front behind it. Ahead of the system, southerly flow pulls Gulf moisture north: widespread moderate to heavy rainfall, and possibly severe thunderstorms, from the south-central US through much of the Eastern Seaboard from Tuesday night into Thursday. Behind the low, heavy snow bands develop Tuesday night through Wednesday along a swath from the southern Plains through the Upper Midwest, with prolonged wrap-around and lake-effect snow possible over the Great Lakes Wednesday night into Thursday. A broad, strong wind field accompanies the deep low, especially across the north-central US into the Northeast.
+
+ Temperatures will swing hard enough to catch people out. Ahead of the front, highs run 15 to 25 degrees above average across the central US and East from Tuesday to Thursday — the WPC describes 50s and 60s shifting through the Ohio Valley into New England as "more like October". Behind the front, below-average cold spreads from the West southward, including mid-20s overnight lows in the Deep South by Thursday night. Pack for both seasons if your trip spans the front, and expect wet roads to freeze where rain falls ahead of the cold air.
+
+ The West gets its own act. Another shortwave reaches the Northwest on Wednesday night, bringing moderate to locally heavy rain to the Pacific Northwest, high mountain snow in the Cascades and northern Rockies on Thursday, then the Sierra Nevada by Friday. NOAA's Climate Prediction Center, in key messages issued 16 December and updated 17 December, puts a moderate risk — a 40 to 60 percent chance — of heavy precipitation for the Pacific Northwest and northern California on Christmas Day, a moderate risk of high winds along the immediate Pacific Coast, and a moderate risk of heavy snow from the Cascades through the Klamath and northern Sierra Nevada ranges. Some areas could see three-day precipitation totals of two inches or more, with potential for over twelve inches of snow in three days in the higher terrain, and king tides peaking alongside the wind and rain raise a coastal flooding risk.
+
+ What is confirmed, and what is still uncertain?
+
+ Forecasters are unusually clear about the split, so this page will be too. The WPC says guidance shows good agreement on the large-scale pattern — the amplified trough, the deepening low lifting through the central US, the hazards in broad strokes. What remains uncertain is the detail that decides your trip: the exact track, the timing of the cold front into the East on Thursday and off the coast by Friday, where the heaviest snow stripe sets up, and how much falls. Models disagreed on speed, with some guidance faster and other guidance slower, and the WPC explicitly warns those timing differences have "impactful implications for rainfall timing through the East, especially considering Christmas travel".
+
+ That means any snow total for a specific city published today is a guess with a map attached. The Climate Prediction Center's Christmas Day risks are probabilities, not promises: a moderate risk means a 40 to 60 percent chance, a slight risk 20 to 40 percent. Michigan and the eastern Great Lakes carry a moderate risk of heavy snow on 25 December, continuing downwind of the lakes into 26 December; the East Coast's heaviest rain was expected earlier, on 23–24 December, which is why the updated outlook dropped the moderate heavy-precipitation risk there for Christmas Day and kept only a slight one. If a headline tells you exactly how many inches your town will get on Christmas morning, it knows something NOAA does not.
+
+ Winter weather advisory vs watch vs warning: what is the difference?
+
+ These three words will appear on your phone this week, and they do not mean the same thing. The National Weather Service uses them as a ladder of certainty and severity, and local offices set the exact thresholds for their area, so the same snowfall can trigger different products in different states.
+
+  
+   Product  Meaning  What to do 
+ 
+ 
+  Winter Weather Advisory  Winter weather expected to cause significant inconvenience, but not serious enough for a warning; conditions could still threaten life or property if caution is not exercised  Slow down, allow extra time, expect slippery roads 
+
+  Winter Storm Watch  Hazardous winter weather is possible, typically in the next 24 to 72 hours; risk has increased but occurrence, location or timing is still uncertain  Make a backup plan; check forecasts again before leaving 
+
+  Winter Storm Warning  Hazardous winter weather is occurring, imminent or very likely (generally over 80 percent probability) and poses a threat to life or property  Avoid travel if you can; if you must go, carry emergency supplies 
+
+ 
+  
+ Advisories are already part of this week's picture in the West, where mountain areas have cycled through winter storm warnings and advisories ahead of the main system — a reminder that "advisory" does not mean "ignore it", especially at elevation. And because the southern side of this system may produce severe thunderstorms, know the tornado rules too: our  what to do during a tornado warning guide  covers the minutes that matter if a warning is issued where you are.
+
+ How do you check your local Christmas forecast properly?
+
+ Start at weather.gov and enter your ZIP code or city. That takes you to your local National Weather Service forecast office, which issues the point forecast, the hourly breakdown and any watches, warnings or advisories for your exact area — the products that actually govern road and school decisions. Check both ends of your trip and the corridor between them: a clear departure city means little if your route crosses the Upper Midwest snow stripe on Wednesday or the Great Lakes lake-effect bands on Christmas Day. Then recheck on the morning you travel, because the WPC's stated uncertainty is precisely about timing shifts of hours, and those shifts decide whether rain, snow or ice is falling when you drive.
+
+ For flights, the airline's own status page and app notifications beat any forecast article, including this one. Build slack into connections through Midwest and Great Lakes hubs midweek, keep the airline app installed with notifications on, and know your rebooking options before you reach the airport. AAA projected about 121.46 million Americans travelling at least 50 miles between 23 December and 3 January, so rebooking seats will be scarce exactly when everyone wants them.
+
+ Christmas travel checklist for this forecast
+
+ If you can move your trip, the pattern rewards flexibility: travelling before Tuesday's system organises, or waiting until the front and lake-effect snow pass, avoids the worst windows in most regions. If you cannot, prepare for the specific hazards on your route. Drivers crossing the Plains, Upper Midwest or Great Lakes should carry a winter kit — blanket, water, snacks, phone charger, ice scraper, torch and a full tank — and tell someone your route and timing. Eastern drivers should expect heavy rain, standing water and gusty winds midweek, then a hard freeze behind the front; never drive through flooded roads, and slow down when temperatures crash after rain. Western mountain travellers should check pass conditions and chain requirements before leaving, because Cascade and Sierra snow measured in feet is possible in the higher terrain.
+
+ At home, the same front brings the cold: protect exposed pipes where mid-20s lows are forecast in the South, bring pets in, and charge phones and battery packs ahead of the strongest winds. None of this requires panic. It requires reading the right forecast — your local one — at the right time, which is the morning you move, not the week before.
+
+ If the weather rewrites your plans entirely, the indoor options are strong this week:  Avengers Doomsday tickets and showtimes  and the  Dune Part Three runtime guide  cover the two big releases, the  Steam Winter Sale 2026 guide  covers staying in with games, and  who won Survivor 51  settles the week's TV finale. The  GTA 6 sales record  is there for anyone whose Christmas gift list just changed.
+
+ Frequently asked questions
+
+ Is there a Christmas storm coming in 2026?
+
+ There is no single named storm. NOAA expects a powerful multi-phase system crossing the country 22–26 December: Plains and Upper Midwest snow, eastern rain and wind, Great Lakes lake-effect snow, then a second Pacific system bringing western rain and mountain snow by Christmas Day.
+
+ Will it snow on Christmas Day 2026?
+
+ Most likely around the Great Lakes and western mountains. NOAA's Climate Prediction Center gives Michigan and areas downwind of the eastern Great Lakes a moderate risk (40–60 percent chance) of heavy snow on 25 December, with a similar moderate risk for the Cascades, Klamath and northern Sierra Nevada. Exact city totals are not yet predictable.
+
+ What is the difference between a winter weather advisory and a warning?
+
+ An advisory means inconvenient winter weather is expected and caution is needed. A warning means hazardous winter weather is occurring, imminent or very likely and threatens life or property. A watch sits between them: hazardous weather is possible in the next 24 to 72 hours.
+
+ When is Christmas travel most likely to be disrupted?
+
+ Midweek. The WPC expects hazards to disrupt travel at times from Tuesday 22 through Friday 26 December, with the central system strongest Tuesday night to Thursday and western mountain snow and Great Lakes lake-effect snow continuing into Christmas Day.
+
+ How do I check the forecast for my exact area?
+
+ Go to weather.gov, enter your ZIP code, and read your local National Weather Service office forecast plus any watches, warnings or advisories. Check your destination and route too, and recheck on the morning you travel.
+
+ References
+
+ 
+  NWS Weather Prediction Center — Extended Forecast Discussion, issued 19 Dec 2026 (valid 22–26 Dec) 
+
+  NOAA Climate Prediction Center — Key Messages: active pattern may impact western holiday travel, updated 17 Dec 2026 
+
+  National Weather Service — Difference between a Winter Storm Watch, Warning and Advisory 
+
+  National Weather Service — Expanded Winter Weather Terminology
+
+
+---
+
+# 2027 Tax Brackets: Standard Deduction and Paychecks
+
+URL: https://blog.kluzar.com/2027-tax-brackets-standard-deduction/
+Category: Money & 2027
+Published: 2026-12-19
+Author: Zain Naveed
+
+The 2027 standard deduction is $16,600 for single filers, $33,200 for married couples filing jointly and $24,925 for heads of household, the IRS confirmed on 5 November 2026. The seven tax rates stay at 10% to 37%, but every bracket threshold rises, so slightly less of the same salary is taxed.
+
+ That is the short version. The longer version matters because these numbers are easy to apply to the wrong return. The 2027 brackets and standard deduction govern income you earn during calendar year 2027, which most people report on a return filed in early 2028. The return you file in spring 2027 still uses the 2026 figures. What does change immediately is your paycheck: employers switch to the 2027 withholding tables for pay dated on or after 1 January 2027, so the new standard deduction starts showing up — a few dollars at a time — in January. This guide gives the full official table, works through what it means at several salaries, and separates what the IRS has confirmed from what still depends on your own W-4, credits and state.
+
+ 2027 tax brackets: the full IRS table
+
+ The IRS published the 2027 inflation adjustments in news release IR-2026-133 on 5 November 2026, with the operative tables in Revenue Procedure 2026-35. The adjustments cover almost 70 tax provisions. For the rate schedules, the seven marginal rates are unchanged — 10%, 12%, 22%, 24%, 32%, 35% and 37% — and the taxable-income thresholds at which each rate begins are indexed upward by roughly 3%. The table below shows taxable income, meaning income after the standard deduction or itemised deductions, not your gross salary.
+
+  
+   Rate  Single  Married filing jointly  Head of household  Married filing separately 
+ 
+ 
+  10%  Up to $12,800  Up to $25,600  Up to $18,250  Up to $12,800 
+
+  12%  $12,801–$52,025  $25,601–$104,050  $18,251–$69,650  $12,801–$52,025 
+
+  22%  $52,026–$109,125  $104,051–$218,250  $69,651–$109,100  $52,026–$109,125 
+
+  24%  $109,126–$208,325  $218,251–$416,650  $109,101–$208,300  $109,126–$208,325 
+
+  32%  $208,326–$264,550  $416,651–$529,100  $208,301–$264,550  $208,326–$264,550 
+
+  35%  $264,551–$661,375  $529,101–$793,650  $264,551–$661,350  $264,551–$396,825 
+
+  37%  Over $661,375  Over $793,650  Over $661,350  Over $396,825 
+
+ 
+  
+
+ Source: IRS Revenue Procedure 2026-35, rate schedules; summary in IR-2026-133. The IRS states the top rate remains 37% for single taxpayers with incomes greater than $661,375 and $793,650 for married couples filing jointly, with the other thresholds as shown. Note the head-of-household schedule: it is wider than the single schedule at the bottom — the 10% bracket runs to $18,250 instead of $12,800 — but the two schedules nearly converge at the top, where the 37% rate begins at $661,350 for heads of household against $661,375 for single filers.
+
+ Standard deduction 2027: $16,600, $33,200, $24,925
+
+ For tax year 2027 the standard deduction rises to $33,200 for married couples filing jointly, up $1,000 from 2026; to $16,600 for single taxpayers and married individuals filing separately, up $500; and to $24,925 for heads of household, up $775, the IRS says. The standard deduction is the amount of income taxed at 0% before the bracket table even starts, for everyone who does not itemise. A single filer earning $16,600 or less in 2027 owes no federal income tax on that income under these figures, before considering any other adjustments or credits.
+
+  
+   Filing status  2026 standard deduction  2027 standard deduction  Increase 
+ 
+ 
+  Single  $16,100  $16,600  +$500 
+
+  Married filing jointly  $32,200  $33,200  +$1,000 
+
+  Head of household  $24,150  $24,925  +$775 
+
+  Married filing separately  $16,100  $16,600  +$500 
+
+ 
+  
+
+ Additional amounts apply if you are 65 or older or blind, and a separate senior deduction also exists under current law — the IRS release confirms the personal exemption itself remains $0 for 2027 and that the senior deduction is distinct from it. If either applies to you, your effective tax-free amount is higher than the base figures above, so check the current IRS guidance or a tax professional before relying on the base number. Readers over 65 should read this alongside our guide to  Medicare premiums in 2027 , where the standard Part B premium rises to $209.40 a month, and the  3.6% Social Security COLA  that lands in the same January.
+
+ What the 2027 brackets do to real salaries
+
+ Brackets tax slices of income, not the whole salary. Crossing into the 22% bracket does not tax everything at 22%; only the dollars above the threshold face that rate. The examples below assume one salary, the standard deduction, no other income, deductions or credits, and tax computed slice by slice from the table above. They are illustrations of the arithmetic, not a prediction of anyone's bill.
+
+  
+   Example  Taxable income  Federal income tax  Effective rate on salary  Top (marginal) rate 
+ 
+ 
+  Single, $40,000 salary  $23,400  $2,552  6.4%  12% 
+
+  Single, $52,000 salary  $35,400  $3,992  7.7%  12% 
+
+  Single, $60,000 salary  $43,400  $4,952  8.3%  12% 
+
+  Single, $85,000 salary  $68,400  $9,590  11.3%  22% 
+
+  Single, $120,000 salary  $103,400  $17,290  14.4%  22% 
+
+  Head of household, $70,000  $45,075  $5,044  7.2%  12% 
+
+  Married filing jointly, $120,000  $86,800  $9,904  8.3%  12% 
+
+  Married filing jointly, $200,000  $166,800  $25,779  12.9%  22% 
+
+ 
+  
+
+ Check one row by hand. A single filer on $60,000 subtracts the $16,600 standard deduction, leaving $43,400 of taxable income. The first $12,800 is taxed at 10%, which is $1,280. The remaining $30,600 falls in the 12% bracket, which is $3,672. Total: $4,952, an effective rate of about 8.3% of the salary, even though the top slice is taxed at 12%. A joint return on $120,000 works the same way at double width: $86,800 taxable, $2,560 at 10% on the first $25,600, then 12% on the remaining $61,200, which is $7,344, for $9,904 in total.
+
+ The marginal rate is the number that prices your next decision — a raise, a bonus, a pre-tax retirement contribution. A single filer reaches the 22% bracket when taxable income passes $52,025, which with the standard deduction means a salary above $68,625. Earn $1,000 more than that and roughly $220 of that $1,000 goes in federal income tax, not 22% of everything. The same logic prices a  pre-tax 401(k) contribution in 2027 : at a 22% marginal rate, each extra $1,000 deferred saves about $220 of current federal income tax, while at 12% it saves about $120. Whether deferring is right for you is a separate question from the arithmetic.
+
+ Your January 2027 paycheck and withholding
+
+ Withholding is where the 2027 figures touch you first. Employers use IRS Publication 15-T tables, and the 2027 edition builds in the new standard deduction and bracket thresholds. For a single filer with one job and a straightforward Form W-4, the tables are calibrated so annual withholding lands close to the actual tax on that salary. On a $52,000 salary, for example, 2027 withholding works out to about $3,992 for the year — matching the tax computed above — against about $4,060 under the 2026 tables, roughly $68 a year or about $1.31 a week less withheld from the same pay. On an $85,000 single salary, annual tax of about $9,590 spreads to roughly $369 per biweekly paycheck before any W-4 adjustments, credits or pre-tax deductions.
+
+ Three cautions before you spend the difference. First, the pay date decides which tables apply: a paycheck paid in January 2027 uses the 2027 tables even if some hours were worked in December. Second, federal income tax is only one line on the stub. Social Security tax at 6.2% applies up to a higher wage base in 2027 — $192,300, up from $184,500 — so higher earners may see more Social Security tax withheld even as income-tax withholding falls; Medicare tax and any state tax are separate again. Third, if your W-4 claims credits or extra withholding, or you have two jobs or a working spouse, your withholding will not match the simple examples. January is also when 16 states raise their wage floors, covered in our  minimum wage by state 2027 table , and when the  2027 federal holidays calendar  starts affecting pay schedules.
+
+ Other confirmed 2027 figures in the same release
+
+ Revenue Procedure 2026-35 adjusts almost 70 provisions. The ones most households will notice: the maximum child tax credit rises to $2,300 for 2027, up $100, with up to $1,800 refundable; the maximum Earned Income Tax Credit for taxpayers with three or more qualifying children rises to $8,496, up from $8,231; the monthly qualified transportation fringe benefit and parking limits rise to $350; and the health flexible spending arrangement salary-reduction limit rises to $3,500. The estate tax basic exclusion for people who die during 2027 is $15,480,000, and the annual gift exclusion rises to $20,000 per recipient. Retirement limits were announced separately a week later — the  401(k) limit rises to $25,500 for 2027  while the IRA limit stays at $7,500.
+
+ Confirmed vs not confirmed
+
+ Confirmed by the IRS on 5 November 2026: the seven rates, every bracket threshold in the table, the three standard-deduction amounts, the child tax credit and EITC figures, and that the 2027 adjustments generally apply to returns filed in 2028. Not settled by this release: your state tax, which follows its own brackets and may not index the same way; whether Congress changes any rate during 2027; and your personal outcome, which depends on itemised deductions, credits, other income and withholding choices. Households also weighing health coverage changes should see our guide to the  Medicaid work requirements from January 2027 , and anyone worried about federal operations during funding fights can check  what a government shutdown does and does not stop  — tax filing and withholding continue either way.
+
+  This article is general information about published IRS figures, not tax or financial advice. For decisions about your own return, withholding or retirement contributions, check IRS.gov or speak to a qualified tax professional. 
+
+ Frequently asked questions
+
+ What is the standard deduction for 2027?
+
+ $16,600 for single filers and married filing separately, $33,200 for married filing jointly, and $24,925 for heads of household, per IRS Revenue Procedure 2026-35 released 5 November 2026.
+
+ Do the 2027 tax brackets apply to the return I file in spring 2027?
+
+ No. They apply to income earned in 2027, reported on returns generally filed in 2028. The spring 2027 return uses 2026 figures. The 2027 numbers reach you first through January 2027 paycheck withholding.
+
+ Did tax rates change for 2027?
+
+ No. The seven rates remain 10%, 12%, 22%, 24%, 32%, 35% and 37%. Only the taxable-income thresholds where each rate starts were indexed upward, by roughly 3%.
+
+ How much tax does a single person on $60,000 pay in 2027?
+
+ About $4,952 in federal income tax in the simple case — standard deduction only, no credits — which is an effective rate of about 8.3%, with the top slice taxed at 12%.
+
+ Will my January 2027 paycheck be bigger?
+
+ Probably by a small amount if your pay and W-4 are unchanged, because the 2027 withholding tables build in the larger standard deduction. On a $52,000 single salary the difference is roughly $68 over the year. Other lines, such as the higher Social Security wage base, can move the other way for high earners.
+
+ References
+
+ 
+ Internal Revenue Service, "IRS releases tax inflation adjustments for tax year 2027", IR-2026-133, 5 November 2026.  irs.gov 
+
+ Internal Revenue Service, Revenue Procedure 2026-35 (2027 rate schedules and standard deduction), linked from IR-2026-133 above.
+
+ Internal Revenue Service, Publication 15-T, Federal Income Tax Withholding Methods (2027 edition).
+
+ Internal Revenue Service, "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500", IR-2026-136, 12 November 2026.  irs.gov 
+
+ 
+
+  General information only, checked 19 December 2026 against IRS sources. Your own tax depends on your full return.
+
+
+---
+
+# 401(k) Contribution Limit 2027: $25,500 and Catch-Ups
+
+URL: https://blog.kluzar.com/401k-contribution-limit-2027/
+Category: Money & 2027
+Published: 2026-12-19
+Author: Zain Naveed
+
+The 401(k) contribution limit for 2027 is $25,500, up $1,000 from $24,500 in 2026, the IRS announced on 12 November 2026. Workers aged 50 and over can add an $8,500 catch-up, for $34,000 total. Ages 60 to 63 get a higher $11,750 catch-up, for $37,250. The IRA limit stays at $7,500.
+
+ Those four numbers are the whole announcement, but they do not apply themselves. A 401(k) limit is a ceiling, not a default: if your payroll election is a fixed dollar amount set in 2026, it will keep contributing the old amount in 2027 until you change it, and if it is a percentage of pay, a raise can push you into the ceiling earlier than you planned. This guide covers the confirmed limits, the per-paycheck amounts needed to reach them, the separate cap that includes your employer's money, and the SECURE 2.0 Roth catch-up rule that decides whether higher earners' catch-ups go in before or after tax.
+
+ 401(k) contribution limit 2027: the confirmed numbers
+
+ The IRS announced the 2027 retirement limits in news release IR-2026-136 on 12 November 2026, with the technical detail in Notice 2026-66. The annual contribution limit for employees in 401(k), 403(b), governmental 457 plans and the federal Thrift Savings Plan rises to $25,500. The catch-up limit for employees aged 50 and over in most of those plans rises to $8,500, up from $8,000, so participants 50 and older can generally contribute up to $34,000. Under SECURE 2.0, a higher catch-up applies at ages 60, 61, 62 and 63: $11,750 for 2027 instead of $8,500, making the total $37,250. The IRA contribution limit remains $7,500, and the IRA catch-up at 50 and over remains $1,100, for $8,600.
+
+  
+   Limit  2026  2027  Change 
+ 
+ 
+  Employee deferral: 401(k), 403(b), governmental 457, TSP  $24,500  $25,500  +$1,000 
+
+  Catch-up, age 50 and over  $8,000  $8,500  +$500 
+
+  Total employee deferral, age 50–59 or 64+  $32,500  $34,000  +$1,500 
+
+  Higher catch-up, ages 60–63 (SECURE 2.0)  $11,250  $11,750  +$500 
+
+  Total employee deferral, ages 60–63  $35,750  $37,250  +$1,500 
+
+  IRA contribution (traditional and Roth combined)  $7,500  $7,500  No change 
+
+  IRA catch-up, age 50 and over  $1,100  $1,100  No change 
+
+  SIMPLE plan deferral  $17,000  $17,500  +$500 
+
+ 
+  
+
+ Source: IRS IR-2026-136 and Notice 2026-66. Two details in that table trip people up. First, the 60-to-63 catch-up replaces the standard catch-up; it is not added on top of it. A 61-year-old's ceiling is $25,500 plus $11,750, which is $37,250 — not $25,500 plus $8,500 plus $11,750. Second, the age that counts is the age you reach during the calendar year: turn 50 at any point in 2027 and the catch-up is available for 2027; turn 64 during 2027 and you are back to the standard $8,500 catch-up, because the higher amount covers only ages 60 through 63. Plans also have to offer catch-ups and the higher 60-to-63 amount — most do, but the plan document, not the IRS announcement, is what your payroll system follows.
+
+ Per-paycheck maths: what maxing out actually takes
+
+ Divide the annual ceiling by your number of paychecks. On the common biweekly cycle of 26 paychecks, reaching $25,500 takes $980.77 a paycheck; the age-50 total of $34,000 takes $1,307.69; and the ages 60–63 total of $37,250 takes $1,432.69. Because payroll systems round, many people set a round figure slightly above the exact quotient for the first paychecks and let the plan's cap stop contributions at the limit — but check how your plan handles the final paycheck and whether stopping early costs you employer match, covered below.
+
+  
+   2027 ceiling  Weekly (52)  Biweekly (26)  Semimonthly (24)  Monthly (12) 
+ 
+ 
+  $25,500 (under 50)  $490.38  $980.77  $1,062.50  $2,125.00 
+
+  $34,000 (50–59, 64+)  $653.85  $1,307.69  $1,416.67  $2,833.33 
+
+  $37,250 (ages 60–63)  $716.35  $1,432.69  $1,552.08  $3,104.17 
+
+  $7,500 IRA  $144.23  $288.46  $312.50  $625.00 
+
+  $8,600 IRA at 50+  $165.38  $330.77  $358.33  $716.67 
+
+ 
+  
+
+ As a share of salary, the ceiling bites very differently at different incomes. Maxing out on a $60,000 salary means deferring 42.5% of gross pay, which few households can do; on $85,000 it is 30%; on $100,000, 25.5%; on $150,000, 17%. That is worth knowing before treating the limit as a target. The limit is permission, not a recommendation — how much to save depends on your debts, emergency fund, employer match and other goals. If your state is one of the 16 raising its wage floor in January, our  minimum wage by state 2027 table  shows the new hourly rates that change the starting point of that calculation. And because pre-tax deferrals reduce taxable income, the value of each deferred dollar depends on your marginal bracket under the  2027 tax brackets and standard deduction : at 22%, an extra $1,000 deferred saves about $220 of current federal income tax; at 12%, about $120.
+
+ The other ceiling: $75,000 including your employer
+
+ The $25,500 figure caps only your own elective deferrals — pre-tax and Roth combined, across every 401(k) and 403(b) you contribute to in the year. Change jobs mid-year and the limit does not reset; your new employer's payroll has no automatic knowledge of what you deferred at the old one, so tell them or track it yourself to avoid an excess deferral. A separate, higher cap covers everything going into the plan: employee deferrals plus employer matching and profit-sharing contributions and any after-tax contributions. Notice 2026-66 raises that defined-contribution annual-additions limit to $75,000 for 2027, up from $72,000, with catch-up contributions sitting on top of it — so the all-in ceiling is $83,500 at 50 and over and $86,750 at ages 60 to 63.
+
+ For most employees the $75,000 cap never binds. On a $100,000 salary with a 4% employer match, maxing your own $25,500 plus a $4,000 match puts $29,500 into the plan, far below the cap. It matters mainly for high earners with generous employer contributions and for self-employed people with a solo 401(k), who can contribute in both employee and employer roles up to the same overall ceiling, subject to compensation rules. If you are near retirement and weighing contributions against health costs, read this with our guide to  Medicare premiums in 2027  and the  3.6% Social Security COLA  — the three January figures interact in a retirement budget.
+
+ The Roth catch-up rule for higher earners
+
+ SECURE 2.0 added a condition to catch-ups that is now fully in force. If your prior-year FICA wages from the employer sponsoring the plan exceeded a threshold — $155,000 of 2026 wages for 2027 catch-ups, up from $150,000 — your catch-up contributions must be made as Roth contributions: after tax now, tax-free growth and qualified withdrawals later, with no upfront deduction. The regular $25,500 deferral is unaffected; only the catch-up portion is forced into Roth. If your plan does not offer a Roth option, higher earners in that plan may not be able to make catch-ups at all until the plan adds one, so check your plan's 2027 communications rather than assuming.
+
+ The practical effect is a smaller paycheck than a pre-tax catch-up of the same size, because tax is withheld on money that previously went in pre-tax. On an $8,500 catch-up at a 24% marginal rate, that is roughly $2,040 of extra tax withheld across the year compared with the pre-tax treatment — the contribution still goes in, it just costs more take-home pay to make it. Whether that trade is good or bad over a lifetime depends on your tax rates now versus in retirement, which nobody can know in advance; the rule simply removes the choice for people above the wage threshold.
+
+ IRA limits and income phase-outs for 2027
+
+ The IRA limit staying at $7,500 is the one headline that did not move, but the income ranges around IRAs did. The IRS says the Roth IRA contribution phase-out for 2027 rises to between $158,000 and $173,000 for singles and heads of household, and between $250,000 and $260,000 for married couples filing jointly. For deductible traditional IRA contributions where you are covered by a workplace plan, the phase-out rises to $83,000–$93,000 for single filers and $133,000–$153,000 for joint filers where the contributing spouse is covered; a spouse who is not covered by a workplace plan but is married to someone who is faces a $250,000–$260,000 phase-out. The SIMPLE plan deferral limit rises to $17,500, with the higher amount for certain applicable SIMPLE plans at $19,100, and SIMPLE catch-ups remain $4,000 generally and $5,250 at ages 60 to 63.
+
+ One January trap applies across all of these: front-loading. If you max out early in the year and your employer matches per paycheck without a year-end true-up, you can miss match money on later paychecks when you are contributing nothing. Spreading deferrals evenly across the year, as in the table above, avoids that in most plans. Use the  2027 federal holidays calendar  to sanity-check how many pay dates your employer actually runs, since a 27-paycheck year changes the per-check amount. Households also dealing with coverage rules should see the  Medicaid work requirements from January 2027 , and anyone anxious about federal operations can check  what a government shutdown does and does not stop  — private retirement plans and their limits are unaffected.
+
+ Confirmed vs not confirmed
+
+ Confirmed by the IRS on 12 November 2026: the $25,500 deferral limit, $8,500 and $11,750 catch-ups, the unchanged $7,500 IRA limit and $1,100 IRA catch-up, the SIMPLE amounts, and the IRA income phase-out ranges. Confirmed in Notice 2026-66: the $75,000 annual-additions cap and the $155,000 prior-year wage threshold for mandatory Roth catch-ups. Not determined by the IRS announcement: whether your specific plan offers catch-ups, the 60-to-63 amount or a Roth option; your employer's match formula and true-up policy; and whether contributing the maximum suits your household. Those are plan-document and personal-finance questions, not limit questions.
+
+  This article is general information about published IRS limits, not financial, tax or investment advice. Contribution decisions depend on your circumstances; consider speaking to a qualified adviser. 
+
+ Frequently asked questions
+
+ What is the 401(k) contribution limit for 2027?
+
+ $25,500 for employee elective deferrals, up from $24,500 in 2026, per IRS news release IR-2026-136 of 12 November 2026. The same limit applies to 403(b), governmental 457 plans and the Thrift Savings Plan.
+
+ How much can I contribute at age 55, and at age 61?
+
+ At 55, $25,500 plus the $8,500 catch-up, for $34,000. At 61, $25,500 plus the higher SECURE 2.0 catch-up of $11,750, for $37,250. The higher catch-up covers ages 60 to 63 only and replaces the standard catch-up.
+
+ How much per paycheck maxes out a 401(k) in 2027?
+
+ On 26 biweekly paychecks: $980.77 to reach $25,500, $1,307.69 to reach $34,000 at 50 and over, and $1,432.69 to reach $37,250 at ages 60 to 63.
+
+ Did the IRA limit change for 2027?
+
+ No. It remains $7,500, with a $1,100 catch-up at 50 and over, for $8,600. The Roth IRA income phase-out did rise, to $158,000–$173,000 for single filers.
+
+ Who must make Roth catch-up contributions in 2027?
+
+ Workers whose 2026 FICA wages from the plan's employer exceeded $155,000. Their 2027 catch-ups must be Roth; the regular $25,500 deferral can still be pre-tax.
+
+ References
+
+ 
+ Internal Revenue Service, "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500", IR-2026-136, 12 November 2026.  irs.gov 
+
+ Internal Revenue Service, Notice 2026-66, 2027 amounts relating to retirement plans and IRAs (linked from IR-2026-136 above).
+
+ Internal Revenue Service, "IRS releases tax inflation adjustments for tax year 2027", IR-2026-133, 5 November 2026.  irs.gov 
+
+ 
+
+  General information only, checked 19 December 2026 against IRS sources. Confirm your plan's options with your employer or plan provider.
+
+
+---
+
+# Medicare Premiums 2027: Part B $209.40, IRMAA Table
+
+URL: https://blog.kluzar.com/medicare-premiums-2027/
+Category: Money & 2027
+Published: 2026-12-19
+Author: Zain Naveed
+
+Medicare premiums for 2027 are confirmed: the standard Part B premium is $209.40 a month, up $6.50 from $202.90, and the Part B deductible is $292, the Centers for Medicare & Medicaid Services (CMS) announced on 17 November 2026. Higher-income beneficiaries pay income-related surcharges taking Part B as high as $711.80 a month.
+
+ That announcement settles the question readers ask every autumn — the 2027 figures are final, not projections, and they take effect on 1 January 2027. What the headline hides is the spread. About 91% of people with Part B pay the standard premium; CMS estimates roughly 9% pay an income-related monthly adjustment amount, known as IRMAA, based on the tax return from two years earlier. For 2027 premiums, that generally means your 2025 return. This guide gives every confirmed figure — Part A, Part B, the IRMAA brackets for both Part B and Part D, and the drug-coverage cap — and then does the maths that matters: what it costs over a year, and what is left of the 3.6% Social Security COLA after the premium comes out.
+
+ Medicare Part B premium 2027: $209.40, deductible $292
+
+ Part B covers physicians' services, outpatient hospital services, certain home health services and durable medical equipment. CMS set the 2027 standard monthly premium at $209.40, an increase of $6.50 — about 3.2% — from $202.90 in 2026, and the annual deductible at $292, up $9 from $283. CMS attributes the increase mainly to projected growth in health-care spending. Over a full year, the standard premium totals $2,512.80, which is $78 more than in 2026. For a couple who both have Part B at the standard rate, the combined premium is $418.80 a month, or $5,025.60 a year, before any drug-plan or supplemental coverage.
+
+  
+   Cost  2026  2027  Change 
+ 
+ 
+  Part B standard premium (monthly)  $202.90  $209.40  +$6.50 
+
+  Part B annual deductible  $283  $292  +$9 
+
+  Part A inpatient hospital deductible (per benefit period)  $1,736  $1,776  +$40 
+
+  Part A hospital coinsurance, days 61–90 (per day)  $434  $444  +$10 
+
+  Part A skilled nursing coinsurance, days 21–100 (per day)  $217  $222  +$5 
+
+  Part A premium, 30–39 quarters of coverage (monthly)  $311  $328  +$17 
+
+  Part A premium, under 30 quarters (monthly)  $565  $597  +$32 
+
+ 
+  
+
+ Source: CMS, "2027 Medicare Parts A & B Premiums and Deductibles", 17 November 2026. Part A — inpatient hospital, skilled nursing, hospice and some home health care — still has no premium for about 99% of beneficiaries, who have at least 40 quarters of Medicare-covered employment. The buy-in premiums in the table apply to people 65 and older with fewer quarters. The Part A deductible is per benefit period, not per year, and covers the beneficiary share for the first 60 days of inpatient hospital care in that period; lifetime reserve days cost $888 a day in 2027. A separate, lower Part B premium of $125.70 applies to people who keep Part B only for immunosuppressive drug coverage after a kidney transplant.
+
+ IRMAA brackets 2027: the full table
+
+ Since 2007, the Part B premium has been income-related. CMS published the 2027 tiers in the same fact sheet. The income measure is modified adjusted gross income — adjusted gross income plus tax-exempt interest — generally from your 2025 tax return for 2027 premiums. Surcharges begin above $112,000 for individual filers and $224,000 for joint filers. The Part D surcharge is added on top of whatever your drug plan charges, and is deducted from Social Security payments or paid directly to Medicare.
+
+  
+   2025 income: individual  2025 income: joint  Part B premium (monthly)  Part B (yearly)  Part D surcharge (monthly) 
+ 
+ 
+  $112,000 or less  $224,000 or less  $209.40  $2,512.80  $0 
+
+  Over $112,000–$141,000  Over $224,000–$282,000  $293.10  $3,517.20  +$15.40 
+
+  Over $141,000–$177,000  Over $282,000–$354,000  $418.80  $5,025.60  +$39.70 
+
+  Over $177,000–$212,000  Over $354,000–$424,000  $544.40  $6,532.80  +$64.00 
+
+  Over $212,000–under $500,000  Over $424,000–under $750,000  $670.00  $8,040.00  +$88.30 
+
+  $500,000 or more  $750,000 or more  $711.80  $8,541.60  +$96.40 
+
+ 
+  
+
+ The tiers are cliffs, not slopes. A single filer with 2025 modified adjusted gross income of exactly $112,000 pays the standard premium; at $112,001 the Part B premium jumps by $83.70 a month and the Part D surcharge adds $15.40, a combined $99.10 a month or $1,189.20 over the year, per person — for one extra dollar of income two years ago. Married couples who lived together at any point in the tax year but file separate returns face a compressed version: standard premium at $112,000 or less, then $670.00 a month above that up to $388,000, and $711.80 at $388,000 or more, with Part D surcharges of $88.30 and $96.40. That separate-filer schedule is one reason filing status in a high-income year deserves care, alongside the  2027 tax brackets and standard deduction  for current-year planning.
+
+ What is left of the COLA after the premium?
+
+ For most beneficiaries the Part B premium is deducted from the Social Security payment, so the January question is net, not gross. Social Security benefits rise 3.6% for 2027. The average retired worker's gross benefit rises by about $75 a month, and after the $6.50 premium increase the typical net deposit rises by about $68.50. At a $1,500 gross benefit, the COLA adds $54 and the net gain is about $47.50; at $2,500, the COLA adds $90 and the net gain is about $83.50. Our full guide to the  Social Security COLA 2027 and January payment dates  works through those examples and the payment Wednesdays.
+
+ A protection called hold harmless stops a Part B increase from reducing your Social Security payment below the previous year's amount, where the premium is deducted from the benefit and you were entitled in November and December. With a $6.50 rise it only matters for very small benefits — roughly under $180 a month gross. It does not apply if you enrol in Part B for the first time in 2027, pay an IRMAA surcharge, or have Medicaid pay your premium. It also covers only Part B: Medicare Advantage, Medigap and Part D plan premiums are billed separately and can rise on top of everything here. Households near the Medicaid line should also check the  Medicaid work requirements from January 2027 , which change eligibility rules for some adults in the same month.
+
+ Part D in 2027: $700 deductible ceiling, $2,400 cap
+
+ Drug coverage has its own confirmed 2027 figures. Under the standard Part D benefit set by CMS in its calendar year 2027 rate announcement, the maximum deductible is $700, up from $615 — a ceiling, not a requirement, since plans may charge less or nothing. After the deductible, the standard benefit has beneficiaries pay 25% of covered drug costs until their out-of-pocket spending reaches $2,400, up from $2,100; beyond that cap, covered Part D drugs cost nothing more for the rest of the calendar year. The national base beneficiary premium — a reference figure used to calculate plan premiums and the late-enrolment penalty, not a price anyone necessarily pays — is $41.33 a month for 2027, up from $38.99. Your actual Part D premium varies by plan, and the IRMAA surcharge in the table above is added to it if your income crosses the thresholds.
+
+ The cap is the figure worth planning around. Someone whose covered prescriptions are expensive enough to reach $2,400 of out-of-pocket spending pays nothing further for covered drugs in 2027, but premiums do not count toward the cap, and neither do drugs the plan does not cover. The deductible, coinsurance and cap all reset on 1 January 2028. If you are still working and contributing to a retirement plan while on Medicare, the  401(k) contribution limit for 2027  — $25,500, with catch-ups to $34,000 or $37,250 — is the other January number that affects the same household budget, and the  state minimum wage increases  matter for family members still in hourly work.
+
+ If your income has dropped since 2025
+
+ Because IRMAA looks back two years, it often lands on people whose income has since fallen — the classic case is retiring in 2026 after a high-earning 2025. Social Security can use a more recent year's income if the drop was caused by a qualifying life-changing event, such as work stoppage or reduction, marriage, divorce or annulment, death of a spouse, loss of income-producing property, loss of pension income, or an employer settlement payment. The route is Form SSA-44, Medicare Income-Related Monthly Adjustment Amount — Life-Changing Event, with evidence of the event and an estimate or return for the more recent year. A one-off income spike with no qualifying event — a Roth conversion, for example — does not qualify on its own. If you believe the determination itself is wrong, for instance because the tax data was incorrect or you filed an amended return, that is a separate reconsideration route with its own deadline stated in the notice, so read the letter rather than assuming one form covers both.
+
+ Timing helps to know before January: benefit payments and premium deductions follow the federal calendar, which our  2027 federal holidays guide  lays out, and both continue during funding lapses, as explained in  what a government shutdown does and does not stop . If a message claims you must pay a fee or confirm bank details to keep your 2027 premium or COLA, it is not CMS or Social Security — both apply these amounts automatically.
+
+ Confirmed vs not confirmed
+
+ Confirmed by CMS on 17 November 2026: the $209.40 standard Part B premium, $292 Part B deductible, every IRMAA tier for Part B and Part D, the Part A deductible and coinsurance amounts, and the Part A buy-in premiums. Confirmed in CMS's 2027 Part D rate announcement: the $700 maximum deductible, $2,400 out-of-pocket cap and $41.33 base beneficiary premium. Not set by CMS: your Medicare Advantage, Medigap or Part D plan premium, which each plan prices itself; your personal IRMAA tier, which depends on your 2025 return and any successful SSA-44 request; and 2028 premiums, which CMS will announce in late 2027. Anyone quoting a 2028 Part B premium today is estimating.
+
+  This article is general information about published CMS figures, not medical, financial or benefits advice. For your own premium, check your Social Security notice or speak to Medicare or a qualified adviser. 
+
+ Frequently asked questions
+
+ What is the Medicare Part B premium for 2027?
+
+ $209.40 a month for most beneficiaries, up $6.50 from $202.90 in 2026, confirmed by CMS on 17 November 2026. Higher-income beneficiaries pay IRMAA surcharges up to $711.80 a month.
+
+ What is the Part B deductible in 2027?
+
+ $292 for the year, up $9 from $283. The Part A inpatient hospital deductible is $1,776 per benefit period, up $40.
+
+ At what income does IRMAA start in 2027?
+
+ Above $112,000 of modified adjusted gross income for individual filers and $224,000 for joint filers, generally based on your 2025 tax return. Crossing the line by one dollar adds $99.10 a month in combined Part B and Part D surcharges per person.
+
+ How does the premium increase affect my Social Security check?
+
+ The 3.6% COLA applies to the gross benefit, then the premium is deducted. The average retiree gains about $75 gross and about $68.50 net after the $6.50 premium rise.
+
+ Can I appeal an IRMAA surcharge for 2027?
+
+ If your income dropped because of a qualifying life-changing event such as retirement, you can ask Social Security to use a more recent year with Form SSA-44. If the determination itself is wrong, the notice explains the reconsideration route and deadline.
+
+ References
+
+ 
+ Centers for Medicare & Medicaid Services, "2027 Medicare Parts A & B Premiums and Deductibles", 17 November 2026.  cms.gov 
+
+ Centers for Medicare & Medicaid Services, Calendar Year 2027 Rate Announcement (Part D standard benefit: $700 deductible, $2,400 out-of-pocket threshold), 6 April 2026; Part D base beneficiary premium $41.33, CMS fact sheet, 28 July 2026.
+
+ Social Security Administration, "Social Security Announces 3.6 Percent Benefit Increase for 2027", 14 October 2026.  ssa.gov 
+
+ Social Security Administration, Form SSA-44, Medicare Income-Related Monthly Adjustment Amount — Life-Changing Event.  ssa.gov 
+
+ 
+
+  General information only, checked 19 December 2026 against CMS and SSA sources. Your own premium is in your Social Security notice.
+
+
+---
+
 # Avengers Doomsday Post-Credits Scene: Who Sees It?
 
 URL: https://blog.kluzar.com/avengers-doomsday-post-credits-scene-infinity-vision/
