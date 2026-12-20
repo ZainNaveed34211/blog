@@ -7,6 +7,1809 @@ Author: Zain Naveed, founder of Kluzar. Author page: https://blog.kluzar.com/aut
 
 ---
 
+# Subdomain Finder: Find Every Subdomain of a Domain
+
+URL: https://blog.kluzar.com/subdomain-finder/
+Category: Tech Tools
+Published: 2026-12-20
+Author: Zain Naveed
+
+A subdomain finder lists the hostnames that sit under a domain — www, mail, blog, api, staging and the ones everyone forgot — by searching public records instead of guessing. Enter a root domain, and a good finder merges certificate logs and passive DNS data, then checks which names still resolve today.
+
+ Try it on your own domain first with our free  subdomain finder tool , then use this guide to read what comes back. Most people run a finder once, see a long list, and either panic or shrug. Both reactions waste the result. The list is a map of your public footprint: every row is either a service you meant to publish, a service you forgot, or a record pointing at something that no longer exists. Those three groups need three different responses, and telling them apart takes about ten minutes once you know what each column means. If a name on the list surprises you, that surprise is the value — attackers, competitors and curious customers can see the same public records you can.
+
+  
+   What the finder shows  What it means  What to do next 
+ 
+ 
+  Live subdomain with an IP address  The name resolves in DNS right now  Confirm you own the service and it is patched and intended to be public 
+
+  Name with a CNAME to a hosted service  The subdomain is an alias for another hostname  Check the target account is still yours and still active 
+
+  Name that no longer resolves  It existed historically but has no current DNS answer  Usually history; confirm no dangling record remains in your zone 
+
+  CNAME pointing at a deleted resource  A dangling record that may be claimable by someone else  Remove the record or reclaim the resource immediately 
+
+  Wildcard entry such as *.example.com  One certificate or record covers many possible names  Audit the wildcard itself; individual names may not be listed 
+
+  First-seen and last-seen dates  When public sources first and last observed the name  Old, forgotten names deserve the closest look 
+
+ 
+  
+ What is a subdomain, in plain terms?
+
+ A subdomain is a name written to the left of your domain: blog.example.com, mail.example.com and api.eu.example.com are all subdomains of example.com. Each one can point at a completely different server, run different software, and be managed by a different team or provider. That independence is exactly why they get forgotten. Your main website gets redesigned, monitored and patched; the support portal on help.example.com, set up by a contractor three years ago, often does not.
+
+ Think of the domain as a street and subdomains as the buildings on it. Owning the street name does not mean you know every building. A subdomain finder is the walk down the street with a notebook, except it reads public records rather than knocking on doors. It cannot see inside any building, and it should not try to. Its job is inventory: what names exist, where do they point, and which ones look abandoned. Inventory sounds dull until you realise most website compromises and embarrassing leaks start with a service nobody remembered was public. A test copy of a shop with real customer data, an old admin panel, a staging site Google indexed — all of these announce themselves as subdomains first.
+
+ How does a subdomain finder actually work?
+
+ It reads records other people already published. The biggest source is Certificate Transparency: publicly trusted certificate authorities log every TLS certificate they issue to public, append-only logs, a system described in  RFC 6962, Certificate Transparency . Because each certificate lists the hostnames it covers, searching those logs reveals nearly every name that has ever had a public HTTPS certificate. Services such as crt.sh make the logs searchable, and finders query them automatically.
+
+ The second source is passive DNS: datasets built from DNS answers that resolvers and sensors have observed over time. Passive DNS catches names that never had a certificate — a mail host, an internal-sounding name that leaked into public DNS, a service that only ever ran over plain HTTP. A good finder merges both sources, removes duplicates, and then resolves each name through public DNS to separate live hosts from history. That last step matters. A name on an expired certificate from 2019 is a memory; a name that resolves to a server today is a responsibility. Some finders also test common labels such as www, mail and staging directly in DNS, which catches live names hidden behind a wildcard certificate. None of this needs to contact your web servers, which is why passive finders are safe to run on a domain you own or are authorised to review. Our companion guide on  passive methods to find subdomains  goes deeper into each source and what it misses.
+
+ How to use a subdomain finder in five minutes
+
+ Start with the root domain, not a full web address: example.com, without www, without https:// and without a page path. Run the search, then resist the urge to read the list top to bottom. Sort or filter instead. Look at live names first, because those are reachable today. Then look for words that signal risk: dev, staging, test, old, backup, admin, internal, vpn, beta and anything named after a person or a long-finished project. Finally, check names whose CNAME target belongs to a hosting platform you no longer use.
+
+ 
+  Enter the root domain  in the  free subdomain finder  and run the search.
+
+  Separate live from historical.  Live names resolve to an address or alias today; historical names only appear in old records.
+
+  Flag unfamiliar names.  If nobody on your team can say what a live subdomain is for, treat it as a finding, not a curiosity.
+
+  Check every CNAME target.  Confirm the hosted service behind each alias still exists and belongs to you.
+
+  Export or note the list  with dates, so the next run shows what changed instead of starting from zero.
+
+ 
+ Run the same search on a domain you know well before trusting it on one you do not. Your own domain teaches you the tool's blind spots: names you know exist but the finder missed are probably covered by a wildcard certificate or have never appeared in public records. That calibration stops two opposite mistakes — believing a short list means a small footprint, and believing a long list means you have been hacked. Neither follows. The list is evidence, and evidence needs reading.
+
+ What the results are really telling you
+
+ A live result means DNS currently answers for that name. It does not prove a website is running there, that the software is updated, or that the content is yours. A name can resolve to a parked page, a default hosting page, or a service you cancelled but never unpointed. Click through carefully on names you own, and check who controls the destination. If a subdomain you barely remember loads a login page, that login page is part of your security whether you planned it or not. Pair the inventory with basic hygiene: our guide to a  strong password generator  is a sensible next step for any forgotten admin panel you decide to keep.
+
+ A non-resolving result is usually harmless history, but read it once before dismissing it. It tells you a name existed, which can reveal old product names, acquired companies, or a naming pattern an attacker could guess variations from. More importantly, check your own DNS zone for the matching record. If the public record is gone, the name is history. If your zone still contains a CNAME to a deleted hosted resource, the name may still resolve through that alias — and that is the dangerous case, covered next. Dates help you prioritise: a name first seen last month that nobody recognises deserves faster attention than a name retired in 2018. New and unexplained beats old and explained, every time.
+
+ The one result you must never ignore: dangling records
+
+ A dangling record is a DNS entry pointing at a resource that no longer exists — classically a CNAME to a hosted site, storage bucket or app you deleted. Microsoft's guidance on  preventing dangling DNS entries and subdomain takeover  describes the risk plainly: if the record stays, another account may be able to claim the same resource name, and your subdomain then serves their content under your trusted domain. Visitors see your name, your brand and possibly a valid certificate, while the page behind it belongs to a stranger.
+
+ This is why a subdomain finder is a security tool and not just a curiosity. The fix is simple and ordered: remove the DNS record first, or re-create the resource under your own account if the subdomain must keep working, and then check whether anything referenced the name. Prevention is a habit, not a product: whenever you delete a hosted service, delete its DNS record in the same sitting, and whenever you launch one, write down who owns the subdomain. Our step-by-step guide to  check subdomains and verify their DNS records  walks through confirming each record type once you have the list. If you find a dangling name you do not recognise, do not experiment with it — remove the record, then investigate with fresh eyes.
+
+ What a subdomain finder cannot find
+
+ No finder can promise every subdomain, and you should distrust any that does. A name that never had a public certificate, never appeared in passive DNS, and is covered by a wildcard record leaves almost no public trace. Internal names that only exist on a private network are invisible by design. Random-looking names cannot be guessed. The honest claim is narrower and still useful: a finder shows what public records know about your domain, which is also what an outsider can learn without touching your systems.
+
+ That limit cuts both ways. For your own audit, the finder is the outside view; your DNS zone export is the inside truth, and the two should be compared. Names in your zone that the finder missed are not automatically safe — they are simply unadvertised, and unadvertised is not the same as protected. Names the finder found that are not in your current zone are history or another provider's records, worth understanding but rarely urgent. If your website itself is the mystery — live for you, invisible to customers — our guide on  why a website is not showing up on Google  covers the search side of that problem, and  how long SEO takes  sets honest expectations for fixing it.
+
+ Who should run a subdomain finder, and how often?
+
+ Anyone who owns a domain with history: a business that has changed hosting providers, launched campaigns on landing-page subdomains, used hosted shops, help desks, status pages or email tools, or acquired another brand. Each of those events tends to leave a subdomain behind. Freelancers and agencies should run one before taking over a client's domain, because the inventory conversation is much easier before a forgotten staging site becomes an incident. Security teams run finders as part of attack-surface monitoring, but a small business gets most of the benefit from a quarterly run and a run after every provider change.
+
+ Keep the output. A dated list turns a one-off scare into a trend: new names appearing between runs are either your team's work, which should be explainable in one sentence each, or something to investigate. Pair the habit with the same scepticism you would apply to a suspicious message — our guide on  how to spot a scam text message  uses the same principle: verify the sender, in this case the subdomain, before trusting the name. Ten minutes a quarter is cheap rent for knowing every front door your domain has.
+
+ Frequently asked questions
+
+ Is it legal to use a subdomain finder?
+
+ Reading public certificate logs and passive DNS data is a normal, lawful research activity, and passive finders do not connect to the target's servers. Use the results responsibly: auditing your own domain is the intended use, and probing or logging into services you do not own is a different matter entirely.
+
+ Can a subdomain finder find every subdomain?
+
+ No. Names covered only by a wildcard certificate, names that never had a public certificate, and internal-only names may leave no public trace. A finder shows what public records know, which is the outsider's view of your domain, not a complete inventory.
+
+ What is the difference between a subdomain and a domain?
+
+ The domain is the registered name, such as example.com. A subdomain is a name under it, such as blog.example.com, and can point to a different server or provider entirely. Each subdomain is managed through DNS records in the domain's zone.
+
+ Why does the finder show subdomains I deleted?
+
+ Certificate Transparency logs are append-only, so a name that once had a public certificate stays visible in history even after you delete it. Check whether the name still resolves: non-resolving names are history, while a leftover CNAME to a deleted service needs removing.
+
+ How often should I check my subdomains?
+
+ Quarterly is a good rhythm for a small business, plus a check after changing hosting, email or any hosted service. Keep dated exports so new or changed names stand out instead of blending into a long list.
+
+ References
+
+ 
+  IETF — RFC 6962, Certificate Transparency 
+
+  Microsoft Learn — Prevent dangling DNS entries and avoid subdomain takeover 
+
+  Kluzar Tech — Subdomain Finder tool
+
+
+---
+
+# Check Subdomains: Verify DNS Records Step by Step Guide
+
+URL: https://blog.kluzar.com/check-subdomains/
+Category: Tech Tools
+Published: 2026-12-20
+Author: Zain Naveed
+
+To check subdomains properly, take each name you have — from your DNS zone, a finder list or a provider's instructions — and verify its records one type at a time: A and AAAA for addresses, CNAME for aliases, MX for mail, TXT for verification and email policy, plus the TTL that controls how fast changes spread.
+
+ Discovery and verification are different jobs. Our  subdomain finder tool  answers “what names exist?”; this guide answers “is each name correct, current and safe?” You need the second answer whenever you move hosting, connect a hosted shop or help desk, set up email, verify ownership with a search engine, or clean up after cancelling a service. Most subdomain problems are not exotic. They are a CNAME pointing at a deleted account, an A record still aimed at the old server, a verification TXT pasted onto the wrong name, or a change that looks broken simply because a cache has not expired. Checking methodically, in the right order, turns each of those from a mystery into a five-minute fix.
+
+  
+   Record type  What it proves  Check it when 
+ 
+ 
+  A  The IPv4 address the name points to  A site loads the old host, or will not load at all 
+
+  AAAA  The IPv6 address the name points to  Some visitors reach the site and others do not 
+
+  CNAME  The other hostname this name is an alias for  Connecting a hosted service, or hunting dangling records 
+
+  MX  Which servers accept mail, in priority order  Email stops arriving after a provider change 
+
+  TXT  Verification codes and email policy such as SPF  Ownership verification fails or mail lands in spam 
+
+  NS  Which nameservers hold the authoritative zone  Confirming a move to a new DNS host actually took effect 
+
+  TTL  How long resolvers may cache the answer  A correct change still shows the old result somewhere 
+
+ 
+  
+ Start with the list, then check name by name
+
+ Checking works from a list, so build one before you verify anything. Export your DNS zone from your DNS host if you can; that export is the inside truth of what you publish. Then run a finder to see the outside view, and merge the two. Names in both lists are your working set. Names only in the finder are usually history. Names only in your zone are published but unadvertised — still your responsibility. Our guide to  using a subdomain finder  explains how to read that outside list without panicking.
+
+ Work through the list in risk order, not alphabetical order. First, names that accept logins or payments. Second, names aliased to third-party services with CNAME records. Third, names nobody can explain. Last, the boring infrastructure names that have worked for years. For each name, write down four things: what it is for, who owns it, where it points, and when you last confirmed that destination is still yours. That little register is the real deliverable of checking. A one-off check fixes today's problem; a register makes next quarter's check take minutes and makes staff changes survivable, because the knowledge stops living in one person's memory.
+
+ How to check each DNS record type
+
+ DNS answers one question at a time: a name plus a record type. There is no reliable “show me everything” query, which is why lookup tools ask for each common type in turn and present the results together. Read the answer for each type against what you expect, not just whether an answer exists. An A record that returns an address is not automatically correct — it has to be your current server's address, not the one you migrated away from in spring. The same goes for AAAA: a stale IPv6 record can send a slice of your visitors to a dead or wrong host while everyone else sees a healthy site, which is one of the most confusing faults to diagnose from user reports alone.
+
+ A CNAME makes the name an alias: resolvers restart the lookup at the target hostname and use its addresses. Check the whole chain, not just the first hop, and confirm the final target belongs to an account you control. Remember the standing rule that a name with a CNAME cannot hold other record types at the same name, which is why the root of a domain uses A and AAAA records (or a DNS host's flattening feature) instead of a plain CNAME. MX records name the servers that accept mail for the domain, with lower priority numbers tried first; the target must be a hostname, never a raw IP address. TXT records carry free text — ownership codes for services, and the SPF, DKIM and DMARC policies that help receivers trust your email. DMARC lives on its own name, _dmarc.yourdomain, and DKIM keys live under selector names, so a TXT check on the bare domain will not show them; check those names explicitly. If a verification code is failing, compare character by character and confirm you pasted it on the exact name the service asked for. While you are tidying records, our guide on  showing up in AI search results  covers the visibility side once the technical side is sound.
+
+ Reading TTLs, propagation and NXDOMAIN without guessing
+
+ Every record carries a TTL, a time-to-live in seconds that tells resolvers how long they may cache the answer. When you change a record, the world does not update at once: each resolver keeps serving its cached copy until that copy's TTL expires. So “I changed it an hour ago and it still shows the old site” is often just a 24-hour TTL doing exactly what it was told. The practical habits follow directly. Before a planned move, lower the TTL a day ahead so the change spreads quickly when you make it. After a change, check through a public resolver rather than your own computer, whose cache may be the last to know. And when comparing results, note which resolver answered — two tools disagreeing usually means two caches at different ages, not two truths.
+
+ NXDOMAIN is the answer that means the name does not exist in DNS: unregistered, expired, misspelled, or a subdomain with no records. Treat it as information, not an error to fear. For a name you retired on purpose, NXDOMAIN is the healthy end state. For a name a provider told you to create, NXDOMAIN means the record was added to the wrong zone, the wrong name, or a DNS host that is no longer authoritative — which is why checking NS records belongs in every verification. If your registrar points at one set of nameservers and you have been editing records at another host, your edits are being made in a zone nobody queries. That single mismatch explains a large share of “DNS is broken” reports, and it is invisible until you check which nameservers the world actually uses. If the site resolves but search engines ignore it, that is a different problem; our guide on  a website not showing up on Google  separates indexing faults from DNS faults.
+
+ Spotting the dangerous checks: dangling and forgotten names
+
+ The check that matters most is the CNAME whose target no longer exists. When you delete a hosted site, app or bucket but leave the subdomain's CNAME in place, the record dangles: it advertises your trusted name while pointing at a resource name a stranger may be able to claim. Microsoft's guidance on  dangling DNS entries and subdomain takeover  is blunt about the remedy — remove records that point at deprovisioned resources, and review application code for stale references to the name. The same logic applies beyond any one provider: a record should never outlive the resource it names.
+
+ Order matters when you clean up. Delete the DNS record first, let its TTL expire, and only then delete the hosted resource — never the reverse, because the reverse creates the dangling window. Where a provider offers domain verification, such as a TXT record proving ownership, keep it in place for as long as the subdomain is connected; it helps stop another account binding your name. Forgotten live names deserve the same seriousness as dangling ones. A staging copy with real data, an old admin panel with a weak password, a test shop that still accepts orders — checking means deciding, for each one, to keep it deliberately, protect it properly, or remove it. “Leave it, it might be needed” is how inventories rot. If you keep an admin surface, protect it like one; our  strong password guide  is a quick start.
+
+ A repeatable subdomain check you can run quarterly
+
+ 
+  Export the zone  from your DNS host and save it with the date. This is your baseline.
+
+  Run the outside view  with the  subdomain finder  and note names you do not recognise.
+
+  Verify each live name:  A, AAAA and CNAME destinations match services you currently pay for or control.
+
+  Verify mail separately:  MX priorities, the single SPF TXT record, DKIM selector names and the _dmarc TXT policy.
+
+  Check authority:  NS records at the registrar match the DNS host where you actually edit records.
+
+  Remove, then delete:  for anything retired, remove the DNS record first and the resource second.
+
+  Update the register:  purpose, owner, destination and date checked for every surviving name.
+
+ 
+ Notice what this routine does not require: no special access, no scanning of anyone else's systems, no downtime. Every step reads records you publish or public data about them. That makes it safe to run on a schedule and easy to hand to a colleague or agency. It also pairs naturally with the discovery methods in our guide to  find subdomains from passive sources : discovery widens the list, checking keeps it honest. Businesses that sell online should add one more line to the routine — after any record change, place a test order and send a test email, because DNS can be perfectly correct while a checkout or mailbox still points at yesterday's provider. Verification ends at the user-visible behaviour, not at the record.
+
+ Common checking mistakes that waste hours
+
+ Checking from your own laptop only is the classic. Your machine, router and internet provider each cache answers, so you can stare at a stale result while customers see the new one — or the reverse. Use a public resolver view for the verdict and your own machine only as one sample. Second, editing the wrong zone: registrar, DNS host and hosting provider are often three different companies, and records only count where the authoritative nameservers live. Third, pasting the full hostname into a field that expects only the subdomain label, creating www.example.com.example.com, a name that exists, resolves to nothing useful, and confuses everyone. Fourth, adding a second SPF record instead of editing the first; receivers expect exactly one, and two can fail the check outright.
+
+ Fifth, and most expensive, treating a successful lookup as a successful service. DNS resolving means the name points somewhere; it does not mean the certificate is valid, the content is current, or the account behind a CNAME is still yours. Open the page, check the certificate name matches, and confirm the content is the content you expect. The same verify-the-sender instinct protects you elsewhere — it is the core of our guide on  spotting a scam text message , applied here to your own infrastructure. Check slowly, in order, and write down what you found; subdomain problems reward method and punish vibes.
+
+ Frequently asked questions
+
+ How do I check all subdomains of my domain?
+
+ Export your DNS zone for the inside list, run a subdomain finder for the outside view, then verify each live name's A, AAAA and CNAME records against services you control. No single query lists everything, so the merged list plus record checks is the reliable method.
+
+ What does NXDOMAIN mean when I check a subdomain?
+
+ It means the name does not exist in DNS — it was never created, was deleted, or was typed incorrectly. For a retired name that is the healthy result. For a name you just created, check you edited the authoritative zone and used the right label.
+
+ Why do DNS checkers disagree about my subdomain?
+
+ Resolvers cache answers for the record's TTL, so different checkers can hold copies of different ages after a change. Compare through public resolvers, note the TTL, and wait for the old copy to expire before declaring a change broken.
+
+ What is a dangling subdomain and why is it dangerous?
+
+ It is a record, usually a CNAME, pointing at a hosted resource you deleted. Another account may claim that resource name and serve content under your subdomain. Remove the DNS record first, then delete resources, to avoid creating the risk.
+
+ How often should I check my subdomains?
+
+ Quarterly, and after every hosting, email or hosted-service change. Keep a dated register of each name's purpose, owner and destination so each check is a comparison, not a fresh investigation.
+
+ References
+
+ 
+  Microsoft Learn — Prevent dangling DNS entries and avoid subdomain takeover 
+
+  IETF — RFC 6962, Certificate Transparency 
+
+  Kluzar Tech — Subdomain Finder tool
+
+
+---
+
+# Find Subdomains: Passive Methods That Actually Work
+
+URL: https://blog.kluzar.com/find-subdomains/
+Category: Tech Tools
+Published: 2026-12-20
+Author: Zain Naveed
+
+To find subdomains without touching the target's servers, read the places names leak: Certificate Transparency logs first, then passive DNS datasets, web archives and search-engine indexes. Merge the lists, remove duplicates, and resolve each name through public DNS to separate live hosts from history.
+
+ That passive-first order is the whole craft. Each source sees a different slice of a domain's past and present, and each has a blind spot the others cover. Certificate logs remember every name that ever had public HTTPS. Passive DNS remembers names resolvers actually answered. Archives remember pages that were linked and captured. Search engines remember what they indexed. No single source is complete, and anyone promising a complete list from one query is selling certainty they do not have. The good news is that combining sources is easy: our  subdomain finder tool  does the merging for a quick pass, and this guide explains the methods underneath so you can judge the result, extend it when it matters, and know exactly what might still be hiding.
+
+  
+   Passive source  Finds  Misses 
+ 
+ 
+  Certificate Transparency logs  Every name ever placed on a public TLS certificate  Wildcard-covered names, internal certificates, non-HTTPS services 
+
+  Passive DNS  Names resolvers have actually looked up, with history  Names nobody has queried through observed resolvers 
+
+  Web archives  Hosts captured in archived pages, including retired ones  Names that were never linked or archived 
+
+  Search engines  Indexed pages on subdomains you may not know exist  Unindexed, blocked or internal hosts 
+
+  The domain's own records  Mail, nameserver and verification hosts named in DNS  Everything the zone does not mention 
+
+  Public code and documents  Staging and service URLs pasted into scripts and docs  Names never written down in public 
+
+ 
+  
+ Why passive discovery comes first
+
+ Passive methods read records held by third parties, so the domain's own servers receive no traffic and its logs stay silent. That makes passive discovery safe for research, due diligence and auditing your own footprint, and it is the right starting point even when you have permission to go further. Active methods — guessing names against DNS, probing web servers, attempting zone transfers — touch the target, create noise, and belong in authorised security testing, not casual research. The distinction is not just etiquette. Passive sources also see history that active probing cannot: a subdomain deleted two years ago will never answer a probe, but its certificate and archived pages still testify that it existed, what it was called, and sometimes what it ran.
+
+ History is where the interesting findings live. Current subdomains are usually documented somewhere; retired ones reveal old products, acquired brands, naming patterns and, occasionally, records that were never cleaned up. A name that appears in a 2021 certificate and still resolves today, pointing at a provider you cancelled, is exactly the dangling-record risk described in our guide to  check subdomains and verify DNS records . Passive discovery finds the candidate; verification decides what to do about it. Keep those two steps separate in your mind and the workflow stays clean: gather widely first, judge second.
+
+ Method 1: Certificate Transparency logs
+
+ This is the strongest single source, so start here. Publicly trusted certificate authorities log every certificate they issue to public, append-only Certificate Transparency logs, a system set out in  RFC 6962 . Each certificate lists the hostnames it covers in its Subject Alternative Name field, so searching the logs for a domain returns nearly every name that has ever been secured with a public certificate — including names issued briefly, for a launch or a test, and then forgotten. Search interfaces such as crt.sh make the logs queryable, and finder tools query them automatically.
+
+ Read the results with three details in mind. First, wildcard entries such as *.internal.example.com prove a whole level of names exists without listing them; treat a wildcard as a signpost, not an answer. Second, issue dates show when a service first appeared, which helps you tell a current platform from a retired experiment. Third, expired certificates still count as evidence — the logs are append-only, so history does not expire with the certificate. The blind spots are equally clear: names covered only by a wildcard, names secured by a private internal authority, and services that never used HTTPS leave no certificate trail. That is why the next sources exist. Our guide to  using a subdomain finder  shows how these log results appear in a finished report.
+
+ Method 2: Passive DNS datasets
+
+ Passive DNS databases record DNS answers that cooperating resolvers and sensors have observed over time: which names were queried, what they resolved to, and when they were first and last seen. This catches a different population from certificate logs — mail hosts, verification names, services on plain HTTP, and names that existed briefly between certificates. First-seen and last-seen dates are the gift here. A name last seen years ago is probably history; a name seen this week that nobody recognises is a question to answer quickly.
+
+ The limits are coverage and access. A name nobody queried through an observed resolver is invisible, and the deepest historical datasets are commercial, with free tiers that show a sample rather than the whole record. For most owners that sample is plenty: you are building an inventory to verify, not an intelligence dossier. Combine passive DNS with certificate results and the overlap itself is informative — names in both sources are well-attested, names in only one are worth a second look, and names in neither, which you know from your own zone export, mark the edge of public knowledge. That edge is not a safety guarantee; it only means outsiders must guess or probe to find those names, which is why the names themselves should never be the security control.
+
+ Method 3: Web archives and search engines
+
+ The Wayback Machine's index lists hosts it has captured under a domain, including systems retired years ago, because archived pages preserve the URLs they linked to and loaded. Querying the archive by domain surfaces subdomains that once served public pages even if their DNS and certificates are long gone. Search engines offer a similar mirror: a query restricted to the domain, excluding the hosts you already know, surfaces indexed pages on subdomains you may never have heard of. If Google indexed it, customers can find it, which makes this check doubly worthwhile for a business.
+
+ Both sources share a bias toward the public web. A subdomain that never served a linked, crawlable page will not appear, and robots rules or login walls keep some hosts out of indexes while leaving them perfectly reachable. Treat archive and search results as leads with dates attached: an archived staging site from 2022 that still resolves today is a finding, while one that returns NXDOMAIN now is a closed chapter. This is also where reputation hides — an old campaign subdomain still indexed with outdated prices or claims can quietly contradict your current site. If visibility is the concern, our guide on  showing up in AI search results  covers how these surfaces are read by modern search, and  how long SEO takes  explains why cleaning them up pays off slowly but surely.
+
+ Method 4: The domain's own public records
+
+ Some subdomains announce themselves in the domain's own DNS. MX records name mail hosts. NS records name the authoritative nameservers. SPF records can name sending services, and verification TXT records reveal which platforms the domain has been connected to. Reading these is not discovery in the wide sense — the zone only mentions what it mentions — but it is free, authoritative and often surprising. Owners regularly discover a mail or sending service they cancelled years ago still authorised in an SPF record, which is both clutter and a small trust risk.
+
+ Public code and documents are the last passive well. Staging URLs pasted into scripts, configuration examples, support answers and job adverts have a long half-life, and searching for the domain in public code indexes surfaces names no certificate or archive caught. Expect noise: example hostnames, mock configurations and names that were planned but never created all appear. That noise is manageable because the next step filters it. Every candidate name, from every source, gets resolved through public DNS, and names that never existed fall away. What survives is a list with evidence attached — source, dates and current status — which is exactly what verification needs. The same scepticism applies to messages claiming to be from a brand; our guide on  spotting a scam text message  is built on checking the sender, and a subdomain deserves the same check before you trust it.
+
+ Turning five partial lists into one inventory
+
+ 
+  Gather from each source  — certificate logs, passive DNS, archives, search results and the domain's own records — or start with the  subdomain finder  merge.
+
+  Normalise the names:  lower-case everything, strip wildcard prefixes into a separate note, and remove duplicates.
+
+  Resolve every name  through a public resolver and record whether it answers, and with what address or alias.
+
+  Sort by status and date:  live and recent first, historical last, unfamiliar names flagged at every level.
+
+  Compare with your zone export  if the domain is yours; investigate names on either side that the other side cannot explain.
+
+  Verify the survivors  record by record, as in our  subdomain checking guide , and remove dangling records first.
+
+ 
+ Expect the merged list to be longer than any single source and shorter than the truth. That is the honest shape of passive discovery, and it is still the best outside view available without touching the target. For your own domain, pair it with the zone export and the picture is close to complete. For research on a domain you do not own, stay passive, respect the terms of the datasets you query, and remember that finding a name is not permission to probe, log into or test the service behind it. If a live name you own should not exist, protect or remove it promptly — a forgotten login page with a weak password is an invitation, and our  strong password guide  helps with the protect option. If the main site itself is the thing nobody can find, start instead with  why a website is not showing up on Google .
+
+ What passive methods will never find
+
+ Some names are structurally invisible: internal hosts on private networks, names under a wildcard that never had their own certificate, random-looking names nobody queried, and services that exist only as records in a zone you cannot export. Active guessing with wordlists can surface guessable live names the passive sources missed, which is why authorised security testing combines both — but guessing is noisy, touches the target's DNS, and still misses unusual names. The mature conclusion is not despair; it is layering. Passive discovery for the wide, historical, silent view. Your own zone and provider accounts for the authoritative list. Verification for correctness. Removal for anything that should not exist.
+
+ Run the passive sweep on a schedule, because the sources keep learning: new certificates are logged the day they are issued, archives keep capturing, and passive DNS keeps watching. A quarterly merge compared against last quarter's list turns discovery into monitoring, and new names become a short, answerable list instead of a surprise. That rhythm — find, verify, remove, repeat — is the entire discipline, and it costs an afternoon a quarter for a domain most businesses depend on for revenue, email and reputation.
+
+ Frequently asked questions
+
+ What is the best way to find subdomains?
+
+ Start with Certificate Transparency logs, which record nearly every name that ever had a public HTTPS certificate, then add passive DNS, web archives and search-engine results. Merge, deduplicate and resolve each name to separate live hosts from history.
+
+ Can I find subdomains without touching the target?
+
+ Yes. Certificate logs, passive DNS, archives and search indexes are third-party records, so reading them sends no traffic to the domain's servers. Resolving the names you find through a public DNS resolver is the usual, accepted finishing step.
+
+ Why do different tools find different subdomains?
+
+ Each tool queries a different mix of sources with different coverage and history. Certificate-based tools miss non-HTTPS names, passive DNS misses unqueried names, and archives miss unlinked hosts. Merging sources is how the gaps close.
+
+ Do wildcard certificates hide subdomains?
+
+ Partly. A wildcard entry such as *.example.com shows that a level of names exists without listing them, so names covered only by the wildcard may not appear in certificate logs. Passive DNS, archives or your own zone export can still reveal them.
+
+ Is finding subdomains legal?
+
+ Reading public records is a normal research activity. It does not grant permission to probe, log into or test services you do not own; active testing needs the owner's authorisation, while passive discovery of your own domain is simply good housekeeping.
+
+ References
+
+ 
+  IETF — RFC 6962, Certificate Transparency 
+
+  Microsoft Learn — Prevent dangling DNS entries and avoid subdomain takeover 
+
+  Kluzar Tech — Subdomain Finder tool
+
+
+---
+
+# Perplexity Free Plan Limits Explained: 3 Pro a Day
+
+URL: https://blog.kluzar.com/perplexity-free-plan-limits/
+Category: Free AI
+Published: 2026-12-20
+Author: Zain Naveed
+
+Perplexity free plan limits are simple once you see the split: basic searches are practically unlimited, but you get only 3 Pro Searches a day and 1 Research query a month. Everything else — model choice, image generation, the browser agent — sits behind a paid plan.
+
+ That split is the whole story. Perplexity is not a chatbot that happens to search; it is a search engine that writes answers with citations. The free tier gives away the searching and rations the thinking. If your questions are quick and factual, you may never feel a limit at all. If you ask hard, multi-part questions, you will feel it before lunch.
+
+ Every figure below comes from Perplexity's own  plan comparison in its Help Center  and its  pricing page , both checked on 20 December 2026. Where Perplexity does not publish a number, this page says so instead of guessing one.
+
+ What are the Perplexity free plan limits?
+
+     Feature  Free ($0)  Pro ($17/month billed annually)  Max ($167/month billed annually) 
+  
+  Basic searches  Practically unlimited  Included  Included 
+
+  Pro Searches  3 per day  Weekly limits (average use)  Weekly limits (advanced use) 
+
+  Research queries  1 per month  Monthly limits (average use)  Monthly limits (advanced use) 
+
+  Choose advanced AI model  No — Perplexity picks  Yes  Yes 
+
+  Image generation  No  Yes  Yes 
+
+  File and app creation  No  Monthly limits  Monthly limits, higher 
+
+  Browser agent (Comet Assistant)  No  Monthly limits  Monthly limits, higher 
+
+  File uploads  Limited, no number published  Weekly limits  Weekly limits, higher 
+
+  Support  Basic Help Center  Priority  Dedicated 
+
+   
+ Read that table the way Perplexity wrote it. The free column has exact numbers only where the ration is tightest: 3 and 1. The paid columns hide behind words like "weekly limits (average use)" — Perplexity does not publish the Pro or Max counters for individual accounts either. So the honest comparison is not "3 versus 400"; it is "3 a day versus a weekly pool sized for average use, size undisclosed".
+
+ What counts as a basic search, and what burns a Pro Search?
+
+ A basic search is the fast answer: Perplexity reads a small set of sources and writes a cited reply. The pricing page describes the free plan as "good for limited daily usage" and "better for simple questions", with citations in every answer and access to basic AI models. For opening hours, definitions, scores, prices and quick comparisons, that is genuinely enough, and there is no published daily cap to ration.
+
+ Pro Search is the slower, deeper pass. Perplexity breaks a complex question into steps, searches more broadly and reasons over what it finds. Crucially, it is not a separate toggle you control: when you search, Perplexity applies Pro Search automatically if your plan includes it and the question warrants it. On Free, that automatic upgrade can happen only three times a day. After that, your questions still get answers — they just get the basic treatment.
+
+ That automatic behaviour is the trap most free users miss. You do not choose to spend a Pro Search; a well-written, complicated question spends it for you. Ask three meaty questions in the morning and the rest of the day is basic-only, whether you meant to save them or not.
+
+ Is Research really only once a month?
+
+ Yes. Research is the report mode: many searches, many sources, one long structured answer. Free includes exactly 1 Research query per month in the official table. Treat it like a monthly coupon, not a habit. Spend it on the question you would otherwise research for an hour — a purchase decision, a market overview, a literature scan — and write the prompt carefully before you press enter, because a vague prompt wastes the month's only shot.
+
+ Before spending it, draft and tighten the prompt somewhere you can count and edit it. A  text analyser  helps you trim a rambling brief into one clear question with the constraints that matter: timeframe, geography, budget, and what a good answer must include.
+
+ What does the free plan leave out entirely?
+
+ Four absences matter more than the counters. First, model choice: on Free, Perplexity picks the best model for your query and you cannot select an advanced model by hand. Second, image generation is not included at all. Third, file and app creation — the tools that build documents, dashboards and small apps — is paid-only. Fourth, the Comet Assistant browser agent is not included on Free.
+
+ File uploads sit in a grey zone. Free includes "basic file uploads (limited)", and the table repeats "Limited" without a number. Perplexity does not publish the free upload allowance or show a remaining balance in the plan table, so anyone quoting you an exact free upload count is guessing. Plan on occasional PDFs and images, not a document-processing workflow.
+
+ Compare that shape with the other free tiers we have mapped:  ChatGPT's free plan limits  ration the best model,  Claude's free plan limits  ration total usage, and  Gemini's free plan limits  ration its advanced features. Perplexity is the only one of the four whose core job — cited search — stays practically unlimited.
+
+ How do you stretch 3 Pro Searches across a day?
+
+ 
+  Ask basic questions plainly.  Short, single-fact questions are less likely to trigger the deep pass. Save the multi-part, compare-and-recommend phrasing for questions that deserve it.
+
+  Batch your hard questions.  One well-built Pro Search that asks for a comparison table beats three separate Pro Searches asking one thing each.
+
+  Use follow-ups inside one thread.  Refining an answer in the same conversation is cheaper than starting three new deep searches on the same topic.
+
+  Keep Research for the monthly big one.  If a question needs a report every week, that is the clearest signal that Free no longer fits.
+
+  Check citations yourself.  Free answers cite sources; clicking through to verify is free and catches the confident mistakes every AI search tool still makes.
+
+ 
+ If your real need is a chatbot rather than cited search, our guide to a  free AI chatbot with no sign-up  covers the no-account options, and  NotebookLM's free limits  show a different bargain: generous analysis, but only of sources you supply.
+
+ When is Pro worth $17 a month?
+
+ Pro costs US$17 a month when billed annually on the pricing page checked for this article. It buys weekly Pro Search limits instead of 3 a day, monthly Research limits instead of 1, model selection, image and video generation, file and app creation, and higher upload limits. Education Pro is $10 a month for verified students and educators, with the same core allowances as Pro.
+
+ The decision rule is frequency, not curiosity. If you hit the 3-a-day wall most working days, or you plan your month around a single Research query, Pro pays for itself in saved tab-hopping. If you ask a handful of questions a week, Free is not a trial — it is the right plan, and Perplexity's own guidance says to choose Free if you are a light user who needs occasional answers.
+
+ One warning from the Help Center: trial and promotional subscriptions require a valid payment method, and unless you cancel before the trial ends, the subscription auto-renews at the standard rate. A "free month" that needs your card is a subscription with a delayed first charge. Set a cancellation reminder the day you redeem one.
+
+ What changes for free users in 2027?
+
+ Confirmed: very little is announced. Perplexity has published no 2027 change to the 3-a-day or 1-a-month free counters, and no date on which the free plan ends. One dated item does exist: Perplexity's HP promotion — a free month of Pro plus bonus credits on eligible HP devices — states that the promotion expires on 31 March 2027. That is a partner offer ending, not a free-plan cut.
+
+ Expected, but not confirmed: the direction of travel is toward weekly pools and credits on paid plans, which could eventually replace the free plan's simple daily counter with something harder to read. Until Perplexity publishes that, treat any "free plan ends in 2027" headline as speculation. The numbers in the table above are the contract you actually have.
+
+ For the wider picture of how these free tiers compare, see  Grok's free plan limits , where no cap is published at all, and  Microsoft Copilot free plan limits , where the cap moves with capacity. If you publish content yourself,  how to show up in AI search results  explains why cited answers like Perplexity's matter.
+
+ Frequently asked questions
+
+ How many Pro Searches do free Perplexity users get?
+
+ Three per day, according to Perplexity's official plan comparison checked on 20 December 2026. Basic searches are described as practically unlimited, so the cap applies only to the deeper Pro Search pass, which Perplexity applies automatically to complex questions. Once the three are used, questions still receive basic cited answers for the rest of the day.
+
+ Is Perplexity Research free?
+
+ Once a month. The free plan includes 1 Research query per month, while Pro and Education Pro move to monthly limits sized for average use and Max to higher monthly limits. Perplexity does not publish the exact paid Research counters for individual accounts, so the only exact Research number in its table is the free one.
+
+ Can free users choose which AI model answers?
+
+ No. On the free plan Perplexity picks the best model for your query, and advanced AI models are listed as not included. Choosing a model by hand is a Pro, Education Pro and Max feature. Free users still get citations in every answer and access to basic AI models, per the pricing page.
+
+ Does the free plan include image generation or file uploads?
+
+ Image generation is not included on Free at all. File uploads are included but limited, and Perplexity does not publish the free allowance as a number. If you need regular document analysis or generated images, those are paid-plan features rather than free features with a small cap, so budget accordingly before relying on them daily.
+
+ What does Perplexity Pro cost in the US?
+
+ US$17 a month when billed annually, per the pricing page checked on 20 December 2026. Education Pro is $10 a month with student or educator verification. Max is $167 a month billed annually. Trial and promotional redemptions require a payment method and auto-renew unless cancelled before the trial ends, so set a reminder on the day you redeem any promotional offer.
+
+ References
+
+ 
+  Perplexity Help Center — Which Perplexity subscription plan is right for you?  (updated 14 December 2026; checked 20 December 2026)
+
+  Perplexity pricing page  (checked 20 December 2026)
+
+
+---
+
+# Microsoft Copilot Free Plan Limits: No Daily Cap Given
+
+URL: https://blog.kluzar.com/microsoft-copilot-free-plan-limits/
+Category: Free AI
+Published: 2026-12-20
+Author: Zain Naveed
+
+Microsoft Copilot free plan limits have no published daily number. Copilot is free at no cost for chat, web answers and image creation, but Microsoft describes the free version as limited and subject to available capacity — when you hit a limit, you wait or upgrade.
+
+ If that sounds evasive, it is also the most honest summary available. Microsoft's own support pages, checked on 20 December 2026, explain what free Copilot includes and how paid usage is labelled, but never state a prompts-per-day cap for free users. This guide separates what is confirmed from what is folklore, and untangles the three different products that all answer to the name Copilot.
+
+ Sources are Microsoft's  support article comparing free Copilot with Copilot in Microsoft 365 , its  AI credits and limits page  (last updated December 2026), and the  Microsoft 365 plan comparison  with US prices.
+
+ What are the Microsoft Copilot free plan limits?
+
+     Feature  Copilot (free)  Microsoft 365 Personal ($9.99/month)  Microsoft 365 Premium ($19.99/month) 
+  
+  Chat and web answers  Yes, limited, capacity-based  Higher usage than free  Extensive usage 
+
+  Image creation  Yes, with sign-in; limited  Higher usage than free  Extensive usage 
+
+  Voice and longer conversations  With personal sign-in  Standard usage  More usage 
+
+  Copilot in Word, Excel, Outlook  No  Yes, subscription owner  Yes, subscription owner 
+
+  Researcher and Analyst agents  No  Not available  Extensive usage 
+
+  Published daily prompt cap  None published  None — labels and credits  None — labels and credits 
+
+  Where it runs  Web, Windows, macOS, mobile, Edge  Plus desktop Microsoft 365 apps  Plus desktop Microsoft 365 apps 
+
+   
+ Notice the pattern: Microsoft sells levels, not numbers. Paid usage is described as Standard, More, Extensive or Highest, and some features consume AI credits — monthly allotments tracked automatically across Copilot and apps like Designer, Photos, Paint, Notepad, Word and Excel. The free tier does not even get a label; it gets the phrase "subject to available capacity and limits".
+
+ Which Copilot are you actually using?
+
+ Most confusion starts here. Microsoft Copilot (free) is the personal assistant at copilot.cloud.microsoft, in the Copilot app on Windows, macOS, iOS and Android, and in Microsoft Edge, where it can summarise the page you are reading. Signing in is not required to start, but Microsoft says signing in with a personal account unlocks chat history, image creation, longer conversations and voice interactions. So the first free limit is not a counter — it is the sign-in wall around the better features.
+
+ Copilot in Microsoft 365 is the paid layer: Personal, Family, Premium and Pro subscriptions put Copilot inside Word, Excel, PowerPoint, Outlook and OneNote desktop apps, with higher usage than free. The catch households miss: AI features are available to the subscription owner only and cannot be shared, even on Family and Premium plans shared with up to six people. Everyone shares the apps and storage; only the payer gets the AI.
+
+ Business Copilot Chat is a third thing again: included with eligible Microsoft 365 business licences, grounded on the web, with limits on features such as file upload and image generation unless the organisation buys the Copilot add-on licence. If your limit message appears at work, your employer's licence — not your personal usage — is probably the explanation.
+
+ What does "subject to available capacity" mean in practice?
+
+ It means the limit can move. Microsoft states that limits may vary based on the feature, entry point and system conditions, and may change over time as new AI models become available. Image creation can pause while text chat keeps working, because feature limits are caps on a specific feature within a timeframe, separate from credit-based usage. A busy hour can tighten what a quiet hour allowed.
+
+ That design has one genuine advantage: there is no fixed daily allowance to exhaust by 9 a.m. on a heavy day. It has one obvious cost: you cannot plan. Unlike  Perplexity's free plan limits , where 3 Pro Searches a day is printed in an official table, Copilot gives you no meter to watch. You find the limit by meeting it, and Microsoft's stated options at that point are to come back later or upgrade.
+
+ Compare the philosophies across our free-tier guides:  ChatGPT's free plan limits  ration the flagship model,  Claude's free plan limits  ration total conversation volume,  Gemini's free plan limits  ration advanced features, and  Grok's free plan limits  publish nothing at all. Copilot sits with Grok on transparency, but ahead of it on how much the free tier actually does.
+
+ How do you get more from free Copilot?
+
+ 
+  Sign in with a personal account.  It is free, and it unlocks image creation, chat history, longer conversations and voice — the largest single upgrade available at $0.
+
+  Use Edge for page work.  Summarising and questioning the page in front of you is a free Copilot strength that chat-only tools cannot match without copy-pasting.
+
+  Spread heavy features out.  Because limits are per feature and capacity-based, alternating chat, images and voice is less likely to trip a cap than fifty images in a row.
+
+  Keep your own copies.  Draft important text locally; when you need to check length or clean a prompt before sending, a  text analyser  does it without spending any Copilot usage.
+
+  Do not chase folklore numbers.  Any site promising an exact free daily cap is guessing; Microsoft has not published one.
+
+ 
+ For source-bound work instead of open chat,  NotebookLM's free limits  offer a different trade, and students should check  Google AI Pro free for students  before paying for any assistant.
+
+ When is Microsoft 365 worth paying for?
+
+ US list prices on the plan comparison checked here: Personal $9.99 a month or $99.99 a year for one person with 1 TB of storage; Family $12.99 a month or $129.99 a year for up to six people with 2 TB shared; Premium $19.99 a month or $199.99 a year, adding extensive AI usage and the Researcher and Analyst agents. Introductory first-month and first-year discounts were shown at the time of checking, with renewal at the regular price.
+
+ Pay when Copilot inside Word and Excel is the point, or when free capacity limits interrupt you weekly. Personal is the sensible entry: it is the cheapest route to higher-than-free usage plus the desktop apps. Premium earns its price only if you will use the agents and extensive image and voice usage. And remember the owner-only rule before buying Family for its AI — the other five people get apps and storage, not Copilot.
+
+ Paid subscribers can check their position under Services & subscriptions in their Microsoft account, where AI credit usage is shown and in-product notifications warn when a limit approaches. Free users get no equivalent dashboard, which is itself a reason heavy users upgrade: visibility, not just volume.
+
+ What changes for free Copilot in 2027?
+
+ Confirmed: Microsoft has announced no 2027 end date for free Copilot and no published free cap to plan around. The December 2026 AI credits page does confirm the direction for paid plans — credits, feature limits and labels rather than numbers — and notes Copilot Credits for additional Cowork and Code usage for Premium and Pro subscribers in the US.
+
+ Expected, not confirmed: capacity-based free limits are likely to stay, because they let Microsoft balance demand without breaking a printed promise. The realistic 2027 risk is not free Copilot disappearing; it is more features moving behind sign-in or paid labels. If free Copilot is central to your routine, keep a second free assistant warm — our  free AI chatbot with no sign-up  guide is a good bench.
+
+ One last practical test settles most arguments. Use free Copilot signed in for a normal working week and note every time a feature pauses, what you were doing, and how long the pause lasted. If the answer is never, paying would buy you apps and storage, not relief. If pauses cluster around images or voice at the same busy hours, you have found your personal limit — the only version of the number Microsoft's capacity-based system will ever give you, and the evidence you need before spending $9.99 a month to raise it.
+
+ Keep that one-week log simple: date, feature, time of day and how long any pause lasted. Four columns are enough to separate a genuine capacity pattern from a one-off slow afternoon, and they stop you paying to solve a problem you do not actually have. If the log stays empty, free Copilot is already the right plan for your routine.
+
+ Frequently asked questions
+
+ Is Microsoft Copilot free to use?
+
+ Yes. Microsoft Copilot is available at no cost on the web, Windows, macOS, mobile and in Edge, for chat, web-based answers, writing help and image creation. Signing in with a personal account is optional to start but unlocks chat history, image creation, longer conversations and voice interactions, according to Microsoft Support pages checked for this guide in December 2026.
+
+ What is Copilot's daily limit on the free plan?
+
+ Microsoft does not publish one. The free version is described as limited and subject to available capacity, and limits can vary by feature, entry point and system conditions. When you reach a limit, Microsoft's stated options are to upgrade to a paid plan or come back later once capacity frees up again.
+
+ Does free Copilot include Copilot in Word and Excel?
+
+ No. Copilot inside the Microsoft 365 desktop apps — Word, Excel, PowerPoint, Outlook and OneNote — requires an eligible Microsoft 365 subscription such as Personal, Family, Premium or Pro, and the AI features belong to the subscription owner only, even when the plan itself is shared with other household members.
+
+ How much does the cheapest paid Copilot plan cost?
+
+ Microsoft 365 Personal is $9.99 a month or $99.99 a year at US list prices checked on 20 December 2026, with higher Copilot usage than free, the desktop apps and 1 TB of storage for one person. Family is $12.99 a month and Premium $19.99 a month at the same US list prices.
+
+ Why did Copilot stop making images but keep chatting?
+
+ Because limits are per feature. Microsoft applies feature limits — caps on a specific feature within a timeframe — alongside credit-based usage, and they can vary with system conditions. Image creation can reach its limit while ordinary chat continues, which is expected behaviour under Microsoft's published system rather than a service outage.
+
+ References
+
+ 
+  Microsoft Support — Difference between Microsoft Copilot (free) and Copilot in Microsoft 365  (checked 20 December 2026)
+
+  Microsoft Support — AI credits and limits for Microsoft 365 subscriptions  (last updated December 2026; checked 20 December 2026)
+
+  Microsoft — Compare Microsoft 365 plans and pricing  (checked 20 December 2026)
+
+
+---
+
+# Grok Free Plan Limits: What xAI Actually Publishes
+
+URL: https://blog.kluzar.com/grok-free-plan-limits/
+Category: Free AI
+Published: 2026-12-20
+Author: Zain Naveed
+
+Grok free plan limits come down to one published word: "Limited". The Free plan costs $0 and includes daily access to Grok, but xAI does not publish how many messages, images or voice minutes that means, or exactly when the allowance resets.
+
+ That is not a missing detail in this article; it is the finding. Search for a Grok free message cap and you will find confident numbers — ten messages every two hours, five images a day — repeated across blogs. None of them appears in xAI's own plan documentation checked for this page. Planning your work around an invented cap is worse than planning around an honest unknown, so here is what is confirmed, what is not, and how to use the free tier without hitting the wall mid-task.
+
+ The confirmed facts come from xAI's  The X Subscription pricing documentation  (updated 16 December 2026), its  usage limits documentation , and the  launch announcement of 12 October 2026 , all checked on 20 December 2026.
+
+ What are the Grok free plan limits?
+
+     Plan  Price (US, before tax)  Included usage  What it adds 
+  
+  Free  $0  Limited — no number published  Daily access to Grok, starter allowance for coding agents, standard X 
+
+  Plus  $8/month or $80/year  Base weekly pool  More AI usage, X checkmark, creator tools, fewer ads 
+
+  Premium  $30/month or $300/year  4x Plus  Grok Bot, full X Premium+ benefits 
+
+  Super  $100/month or $1,000/year  15x Plus  Same features, larger pool 
+
+  Ultra  $200/month or $2,000/year  50x Plus  Same features, largest pool 
+
+   
+ Since 12 October 2026, Grok is sold as part of The X Subscription, one plan covering Grok, the Grok Build coding app and X. New self-serve customers choose from these tiers; existing SuperGrok, Grok Build and X Premium plans continue unless the subscriber switches. If you are reading an older guide that prices "SuperGrok" as the way in, it predates the bundle.
+
+ What does Grok Free actually include?
+
+ The launch announcement describes Free in one line: daily access to Grok, a starter allowance for Cursor's coding agents (now Grok Build), and standard X. The pricing documentation adds that Free includes standard X, while paid individual plans include X Premium benefits when you connect your X account. Grok itself supports chat, voice, and image and video generation as a product — but the free allowance for each is described only as limited.
+
+ What Free clearly does not include is just as useful. Grok Bot, the AI teammates feature, is included on Premium, Super and Ultra only; even Plus does not include it. Third-party models in Grok Build are paid additional usage on Premium and above, and are not available on Plus, let alone Free. So the free tier is a taste of Grok chat and coding help, not a cut-down version of the agent products.
+
+ Contrast that with rivals who publish their ration.  Perplexity's free plan limits  state 3 Pro Searches a day in an official table.  ChatGPT's free plan limits  and  Claude's free plan limits  at least describe the mechanism. Grok asks you to trust the word "Limited".
+
+ Why is there no published message cap?
+
+ Because xAI chose multiples over numbers even for paying customers. Paid usage is expressed relative to Plus — Premium is 4x, Super 15x, Ultra 50x — without stating what 1x is in messages or tokens. The usage documentation explains the structure instead: each paid seat receives a weekly pool for eligible first-party usage, shared across Grok and Grok Build surfaces rather than split into separate product quotas, and different activities draw different amounts from the pool.
+
+ Free sits outside that described system. The documentation's weekly-pool rules are written for paid seats; for Free, the published position remains "Limited" included usage and "daily access". No reset hour, no window length and no per-feature allowance is stated in the pricing or usage pages checked here. Any exact figure you see elsewhere is, at best, one account's experience on one day — and allowances that are not published can change without an announcement.
+
+ Practically, that means two things. First, do not build a daily workflow that must finish inside Grok Free; keep the important draft somewhere you control. Second, when you do hit the limit, the product itself is the source of truth for when you can continue — not a blog post, including this one.
+
+ How does the paid weekly pool work?
+
+ Understanding the paid system tells you what the $8 actually buys. Each paid seat gets one weekly pool covering eligible first-party usage across Grok and Grok Build. Chat, images, voice and coding draw from the same pool at different rates, so a heavy coding afternoon leaves less for chat that week. Your account's live usage view shows how much has been used and the next reset date.
+
+ When the pool runs out, further first-party usage becomes Additional Usage, paid from prepaid credits bought as top-ups. Auto Top-up is controlled in your account settings, and spending caps can limit paid additional usage — worth setting before you enable any automatic top-up, so a busy week cannot quietly become a bill. Third-party models in Grok Build always draw from prepaid credits from the first request, even when the weekly pool still has room.
+
+ Before connecting accounts or pasting keys anywhere, generate any password you need with a  password generator  rather than reusing one — an X account now carries your AI subscription as well as your social profile, which makes it a more valuable target than it used to be.
+
+ How do you get the most from Grok Free?
+
+ 
+  Ask one complete question.  With an unpublished allowance, five short follow-ups may cost more than one well-built prompt that states the goal, constraints and format.
+
+  Use Grok for what only Grok sees.  Its home turf is X: live posts, fast-moving stories and public reaction. For cited research, a search-first tool may serve you better.
+
+  Keep images deliberate.  Image generation is part of the limited allowance; write the prompt properly first instead of iterating ten times.
+
+  Do not rely on it at deadline.  An unpublished cap plus no published reset time means Free is for exploration, not production.
+
+  Watch for the upgrade maths.  Plus at $8 a month is the cheapest paid entry among the major assistants we cover — cheaper than the tiers in  Gemini's free plan limits  guide or  Microsoft Copilot free plan limits  guide.
+
+ 
+ If no account at all is the point, our  free AI chatbot with no sign-up  guide is the better starting point; Grok Free still ties you to an account and the X ecosystem.
+
+ When is Plus worth $8 a month?
+
+ Plus is the base weekly pool, more AI usage in Grok and Grok Build, and X benefits — checkmark, creator tools, fewer ads. At $8 a month or $80 a year before tax, it undercuts the roughly $20 standard tier elsewhere. It does not include Grok Bot or third-party models in Grok Build; those start at Premium, $30 a month.
+
+ Pay when the free wall interrupts real work more than a couple of times a week, or when the X benefits alone justify $8 to you. Stay free when Grok is an occasional second opinion. And if you already pay for SuperGrok or X Premium, note that switching is optional and eligible plans are cancelled with a prorated refund when you switch — compare your current allowance before moving, because the new tiers are expressed as multiples, not numbers.
+
+ What changes for Grok Free in 2027?
+
+ Confirmed: nothing about the free tier. xAI has published no 2027 date for ending Free, raising its allowance or finally stating a message cap. The pricing documentation checked here was updated on 16 December 2026 and still lists Free at $0 with limited usage.
+
+ Expected, not confirmed: as the bundle matures, pressure will grow to state allowances plainly, because "4x an unpublished base" is hard to compare against rivals. Until xAI publishes numbers, the safe assumption for 2027 planning is the same as today — Free exists, it is limited, and the exact limit is whatever your account shows when you reach it. Students comparing options should also see  Google AI Pro free for students  before paying anyone.
+
+ Frequently asked questions
+
+ How many messages can you send on Grok for free?
+
+ xAI does not publish a number. Its pricing documentation lists the Free plan's included usage only as "Limited", and the launch announcement promises daily access to Grok. Exact figures circulating on blogs do not appear in xAI's own pricing or usage pages checked on 20 December 2026, so treat them as anecdotes, not allowances you can safely build a daily routine around.
+
+ Is Grok still free in December 2026?
+
+ Yes. The Free tier of The X Subscription costs $0 and includes daily access to Grok, a starter allowance for the coding agents and standard X. Paid tiers start with Plus at $8 a month. Existing SuperGrok plans continue for current subscribers, but new customers choose from The X Subscription.
+
+ Does Grok Free include image or video generation?
+
+ Grok as a product supports chat, voice, and image and video generation, but the free allowance is published only as limited, with no per-feature numbers. Grok Bot is not included on Free or Plus; it starts at Premium. Plan on occasional images rather than a production workflow you depend on every single day.
+
+ When do Grok free limits reset?
+
+ xAI does not publish a free reset time in the pricing or usage documentation checked here. Paid seats have a weekly pool with the next reset date shown in the account's usage view. For Free, the in-product message when you reach the limit is the only reliable source of truth available.
+
+ What is the cheapest paid Grok plan?
+
+ Plus, at $8 a month or $80 a year before tax. It provides the base weekly usage pool shared across Grok and Grok Build, plus X checkmark, creator tools and fewer ads. Premium at $30 a month quadruples the pool and adds Grok Bot and full X Premium+ benefits for heavier daily use.
+
+ References
+
+ 
+  xAI docs — The X Subscription pricing  (updated 16 December 2026; checked 20 December 2026)
+
+  xAI docs — Usage limits  (updated 16 December 2026; checked 20 December 2026)
+
+  Grok — Introducing The X Subscription  (12 October 2026; checked 20 December 2026)
+
+
+---
+
+# DNS Lookup Online: Check A, MX, TXT and NS Records
+
+URL: https://blog.kluzar.com/dns-lookup-online/
+Category: Tech Tools
+Published: 2026-12-20
+Author: Zain Naveed
+
+To do a DNS lookup online, enter a bare domain name such as example.com, choose All records or one type, and read the public records that come back with their TTL. A and AAAA show where the website points, MX shows where email goes, and TXT, NS, CAA and SOA explain verification, authority and certificates.
+
+ That is the whole job, and it takes seconds with the free  Kluzar DNS lookup tool : type the name without https:// or a page path, press Enter or the button, and the records appear grouped by type, each with its value and TTL, ready to copy. No signup is needed, and the tool only reads public DNS — the same answers any computer on the internet can ask for — so it never touches the domain itself. The Domain Name System itself is defined in  RFC 1035 , and modern record behaviour is documented by providers such as  Cloudflare's DNS record types reference . This guide shows how to read what comes back, which record to check for each common failure, and why a correct change can still look wrong for hours. If you are auditing a whole domain rather than one name, start with our  subdomain finder guide  and then look up each name you find.
+
+  
+   Record type  What it holds  Question it answers 
+ 
+ 
+  A  IPv4 address of the host  Where does the website live? 
+
+  AAAA  IPv6 address of the host  Where does it live for IPv6 visitors? 
+
+  CNAME  Alias pointing one name at another  Which other name should be used instead? 
+
+  MX  Mail servers, each with a priority  Who accepts email for this domain? 
+
+  TXT  Text for verification and email authentication  Who may send mail, and who proved ownership? 
+
+  NS  Authoritative name servers  Who holds the official copy of the records? 
+
+  CAA  Certificate authorities allowed to issue  Who may create an HTTPS certificate here? 
+
+  SOA  Primary name server and zone timing  How is the zone administered and cached? 
+
+ 
+  
+ How do you check DNS records of a domain?
+
+ Enter just the domain name, like example.com, without https:// and without a page path, because DNS knows names, not URLs. Choose All records when you want the full picture, or pick a single type when you only care about one thing: MX for email delivery, TXT for SPF and verification, A and AAAA for where the website points, NS for which name servers are in charge. Press Enter or the button and compare each value against what your hosting or email provider told you to set. That comparison — expected versus published — is where almost every DNS bug reveals itself.
+
+ Subdomains work the same way: enter the full name. Check mail.example.com for a mail host, _dmarc.example.com for a DMARC policy, and a DKIM selector such as default._domainkey.example.com for a signing key. A lookup on the bare domain will never show those records, because each name in DNS carries its own set. This is the single most common reason people conclude a record is missing when they simply asked the wrong name. Our guide on  how to check subdomains of a domain  covers finding those names in the first place, and a  subdomain scanner  helps when you suspect forgotten hosts are still answering.
+
+ What do A, AAAA and CNAME records tell you?
+
+ A and AAAA are the address records: A maps a name to an IPv4 address, AAAA maps it to an IPv6 address, and a healthy site usually publishes both. If the A record points at an old host, visitors land in the wrong place no matter how correct the new server is. If A exists but AAAA points somewhere stale, the failure gets stranger — some visitors reach the new site and others reach the old one, depending on which protocol their network prefers. When a site works for you and fails for a customer, a mismatched AAAA record belongs on your suspect list.
+
+ A CNAME is an alias: it says this name is really that other name, so look there instead. It is common for www and for services such as shop platforms and email tools that want you to point a subdomain at their hostname. Two rules matter. First, a CNAME cannot sit alongside other records at the same name, which is why providers ask for it on subdomains rather than the bare domain. Second, the target must itself resolve — a CNAME pointing at a deleted service hostname is a dangling record, and dangling records are both an outage and, on some platforms, a takeover risk. If your lookup shows a CNAME to a service you no longer use, remove it rather than leaving it as a souvenir.
+
+ How do MX and TXT records explain email problems?
+
+ MX records name the servers that accept email for the domain, each with a priority number, and lower priority is tried first. No MX records means no incoming mail at that name, full stop — messages to the domain will bounce or queue at the sender. When mail stops arriving after a provider change, the MX set is the first thing to compare against the provider's instructions, including the priorities, because a leftover record from the old provider with a low priority number will keep winning delivery attempts.
+
+ TXT records carry the text that proves things. An SPF record lists which servers may send the domain's mail. DKIM publishes a public key on a selector subdomain so receivers can verify signatures. DMARC, on _dmarc, tells receivers what to do when those checks fail. Services such as Google and Microsoft also ask for a TXT record to prove you own the domain before they enable features. Missing or duplicated SPF records are a frequent cause of failed authentication: two separate SPF TXT records do not merge, they invalidate each other in many receivers' eyes. When email lands in spam, check TXT for exactly one SPF entry, then look up the DKIM selector and the DMARC name separately. And when you add a verification record, look it up here and confirm it is public before pressing the service's verify button — if it is not visible yet, wait for propagation rather than adding it twice, because duplicate verification records can confuse some services.
+
+ What are NS, CAA and SOA records for?
+
+ NS records name the authoritative name servers, the servers that hold the official copy of every other record. This is the record to check when edits seem to do nothing: if you changed records at one provider but the NS records point at another, you edited a copy nobody reads. Records edited at the wrong provider never go live, and no amount of waiting fixes that. After any registrar or DNS-host change, confirm the NS set matches the provider whose dashboard you are editing.
+
+ CAA records state which certificate authorities are allowed to issue HTTPS certificates for the domain. They are invisible until they block you: if a CAA record names one authority and your host tries to issue through another, certificate creation fails even though the website records look perfect. SOA, the start-of-authority record, names the primary name server and carries the zone's timing settings, including how long negative answers — "that name does not exist" — may be cached. You will rarely edit SOA by hand, but its timing values explain why a newly created subdomain can keep returning "not found" for a while after you add it. Together these three records answer who is in charge, who may certify, and how the zone itself behaves.
+
+ What does TTL mean, and how long does propagation take?
+
+ Every record carries a TTL, its time to live in seconds: how long other DNS servers may cache the answer before asking again. The Kluzar tool shows each TTL in plain words — 300 is five minutes, 3600 is one hour, 86400 is one day — because raw seconds invite misreading under pressure. TTL is what makes propagation feel slow. When you change a record, servers holding the old value keep using it until that TTL runs out, so a change can appear instantly for you and hours later for someone else. Propagation is not one global update; caches around the world expire at different times.
+
+ That gives you a practical playbook for planned moves. A day before switching hosts, lower the TTL on the records you will change, so caches refresh quickly when the moment comes. Make the change, verify the new values with a lookup, then raise the TTL again afterwards for faster lookups and less load on your name servers. If a lookup still shows the old value, check the TTL before panicking: with 300 seconds most of the internet sees the change within minutes, while 86400 can mean waiting up to a day. Note also that the TTL you see in a lookup may be the time left on a cached copy rather than the value set in the zone, so a countdown that decreases between checks is normal behaviour, not a fault.
+
+ Why does a lookup show no records?
+
+ An empty result usually has a boring explanation. The domain may simply have no records of the type you asked for — a domain with no mail setup has no MX records but may still have A records, and many domains publish no CAA at all. The name may be misspelled, or you may have pasted a full URL with https:// and a path instead of a bare name. The record may have been added seconds ago and not yet be visible through caches, especially if a negative answer was cached earlier under the SOA timing. Or the domain may not be registered or delegated at all, in which case even NS comes back empty.
+
+ Work through it in order. Check the spelling and strip the name back to the bare domain. Run All records to see what does exist, because the pattern of what is present tells you whether the zone is alive. Check NS to confirm the domain is delegated to the provider you expect. Only then conclude a record is truly missing and go add it — at the provider the NS records name. This order prevents the classic loop of adding the same record repeatedly in the wrong dashboard while the real zone sits untouched elsewhere.
+
+ How does a DNS lookup fit with the rest of your checks?
+
+ A lookup is the first move in most infrastructure debugging because it separates naming problems from server problems. If DNS returns the right address but the site still fails, the fault is on the server or in the application, and you can stop editing records. If DNS returns the wrong address, no server fix will help until the record changes and caches expire. The same split applies to email: correct MX and TXT records with failing delivery point at the mail provider, while wrong records explain the failure before any provider ticket is opened.
+
+ Pair the lookup with the neighbouring checks in your toolbox. After confirming where a name points, our  website not showing up on Google  guide covers the indexing side when the site loads but search cannot find it. When you generate the crawler rules for the site you just pointed correctly, the  robots txt generator  guide explains how to avoid blocking the pages you worked to publish. Timestamps in server and mail logs become readable with the  unix timestamp converter  guide, which matters when you are matching a DNS change time against a failure window. And if a verification token or key needs encoding before it goes into a record, the  base64 encode decode online  guide explains the format those strings use. DNS is one layer; reading it well makes every other layer easier to trust.
+
+ Frequently asked questions
+
+ How do I check the DNS records of a domain?
+
+ Enter the bare domain name in the  DNS lookup tool , choose All records or a single type, and press Enter or the button. The records appear grouped by type, each with its value and TTL, ready to compare with your provider's instructions.
+
+ What is a DNS lookup?
+
+ A DNS lookup asks the Domain Name System for a domain's public records — the entries that point a website to its server, route its email and prove ownership to other services. It is the first check when a site will not load or mail is not arriving.
+
+ How do I check MX records for email?
+
+ Enter the domain and choose MX. The results list the mail servers that accept email for that domain, each with a priority number; lower numbers are tried first. If no MX records come back, the domain cannot receive email at that name.
+
+ What does TTL mean in DNS?
+
+ TTL stands for time to live: the number of seconds other servers may cache a record before asking again. A short TTL means changes spread quickly; a long TTL means faster lookups but slower changes. The tool shows TTL in plain words next to each record.
+
+ How long does DNS propagation take?
+
+ A changed record appears as caches holding the old value expire, which the old TTL sets. With a TTL of 300 seconds most of the internet sees the change within minutes; with 86400 seconds it can take up to a day.
+
+ References
+
+ 
+  Kluzar — DNS Lookup: Check DNS Records of a Domain 
+
+  RFC 1035 — Domain Names: Implementation and Specification 
+
+  IETF Datatracker — RFC 1035 
+
+  Cloudflare DNS docs — DNS record types 
+
+  The Tools Kit — DNS Lookup 
+
+  Devholster — DNS Lookup Online
+
+
+---
+
+# Unix Timestamp Converter: Epoch Seconds to UTC Date
+
+URL: https://blog.kluzar.com/unix-timestamp-converter/
+Category: Tech Tools
+Published: 2026-12-20
+Author: Zain Naveed
+
+A unix timestamp converter turns a number such as 1700000000 into a readable date — 14 November 2023, 22:13:20 UTC — and turns a date you pick back into the number. Paste the value and the date appears instantly in UTC and local time; seconds, milliseconds, microseconds and nanoseconds are detected automatically.
+
+ That is exactly what the free  Kluzar unix timestamp converter  does, with no button to press and no timezone maths by hand: paste a timestamp anywhere on the page and it converts, or pick a date and time and get the timestamp back. A live bar at the top shows the current Unix time ticking every second, so you can copy a fresh value without typing anything. The count itself is defined by POSIX as seconds since the Epoch — 00:00:00 UTC on 1 January 1970 — in  The Open Group Base Specifications, section 4.19 . Software stores dates this way because comparing two numbers is simpler and less error-prone than comparing date strings, which is why timestamps turn up in log files, database records, API responses and authentication tokens. This guide explains the units, the timezone trap, batch conversion for logs, and the 2038 boundary. If the number came from a token, our guide to  decode a JWT token online safely  shows where its expiry timestamp hides.
+
+  
+   Unit  Digits today  Example  Used by 
+ 
+ 
+  Seconds  10  1700000000  PHP, Python, MySQL, JWT exp claims 
+
+  Milliseconds  13  1700000000000  JavaScript Date.now(), Java 
+
+  Microseconds  16  1700000000000000  PostgreSQL, some logging systems 
+
+  Nanoseconds  19  1700000000000000000  Go time.UnixNano, tracing systems 
+
+ 
+  
+ What is a Unix timestamp?
+
+ A Unix timestamp is the number of seconds that have passed since 1 January 1970, 00:00:00 UTC. It is a single number representing one exact moment, with no timezone or date format attached. Unix time, Linux time, POSIX time and epoch time are all the same count, so converting Linux time uses exactly the same tool. On a Linux terminal, date +%s prints the current timestamp, and date -u -d @1700000000 converts a timestamp back to a UTC date.
+
+ POSIX defines the count with a formula that accounts for each day as exactly 86,400 seconds, which means leap seconds are not given their own number. That simplification is deliberate: it makes arithmetic trivial, because adding 86,400 always moves exactly one calendar day, and subtracting two timestamps always gives the gap in seconds. The trade-off is that Unix time is an approximation of physical elapsed seconds around leap-second insertions, which matters to astronomers and almost nobody reading application logs. Dates before 1970 have negative timestamps, and the converter accepts negative numbers and converts them the same way, which is useful for birth dates and historical records stored as epoch values.
+
+ Seconds or milliseconds: which unit is your number?
+
+ Mixing up units is the most common conversion mistake, and digit count settles it. A 10-digit number counts seconds, a 13-digit number counts milliseconds, and the same moment written in both forms differs by a factor of a thousand: 1700000000 seconds and 1700000000000 milliseconds are both 14 November 2023, 22:13:20 UTC. JavaScript's Date.now() returns milliseconds, while most server languages return seconds, so a value copied from a browser into a server API — or the reverse — is the classic source of the bug.
+
+ The symptoms are unmistakable once you know them. If your converted date lands in January 1970, a seconds value was read as milliseconds. If it lands tens of thousands of years in the future, milliseconds were read as seconds. Multiply or divide by 1,000 and convert again. The Kluzar converter detects the unit automatically — or lets you choose it — and shows the ISO date plus the value in seconds and milliseconds, so a number from JavaScript, an API or a database never gets misread by a factor of a thousand. A quick sanity check helps before you trust any conversion: current timestamps in seconds start with 17 or 18 and have 10 digits; in milliseconds they have 13. For microseconds or nanoseconds, the tool's own guidance is to drop the last three or six digits to get milliseconds, then convert — the date stays the same, only the sub-second precision is trimmed.
+
+ How do you convert a timestamp to a date, and back?
+
+ Paste the timestamp into the Timestamp box and the date appears instantly as you type, shown in ISO format in UTC together with the seconds and milliseconds forms and your local time. To go the other way, pick a date and time in the second box and the matching Unix timestamp appears immediately, ready to paste into code, a database or an API request. Everything runs in your browser, so the values you paste never leave your device — worth knowing when the timestamp came from a private log or a token.
+
+ Common values are one click away with copy buttons: the Unix epoch itself (0, Thursday 1 January 1970 00:00:00 GMT), local time, the start of 2030 (1893456000, Tuesday 1 January 2030 00:00:00 UTC), the end of 2022 (1672527600) and 2147483647, the 2038 boundary. Ready code snippets sit on the page too — JavaScript Math.floor(Date.now() / 1000), Python int(time.time()), PHP time(), shell date +%s, Go time.Now().Unix(), Java Instant.now().getEpochSecond(), C# DateTimeOffset.UtcNow.ToUnixTimeSeconds() and PostgreSQL SELECT extract(epoch FROM now()). When you need the current time inside your own code rather than on a web page, those one-liners are the answer, and dividing by a thousand is only needed where the language counts milliseconds.
+
+ Why is my converted date a few hours off?
+
+ A Unix timestamp itself has no timezone — it is one instant, the same everywhere on Earth. Timezones only appear when that instant is displayed as a date. The ISO result ends in Z, meaning UTC, while your local date for the same timestamp can be a few hours earlier or later depending on where you are, and can even fall on the previous or next calendar day. When a converted date looks a few hours off, it is almost always a UTC-versus-local difference, not a wrong timestamp. The date you pick in the date box is read in your local timezone, so converting a picked date and comparing it with a UTC value from a server will differ by your offset unless you account for it.
+
+ The working rule is simple: store the timestamp or the UTC form, and convert to local time only when showing it to a person. Logs, APIs and databases should keep epoch or UTC values so that records from machines in different regions sort and compare correctly. The moment a local time string without an offset enters storage, every later reader has to guess which timezone wrote it. If you schedule jobs from converted values, our  cron expression generator  guide covers the schedule syntax, but remember the schedule still fires in the server's timezone, not in epoch time.
+
+ How do you batch-convert timestamps from logs?
+
+ One timestamp is rarely the whole job. When you are reading a log extract, every line carries its own epoch value, and converting them one at a time breaks the flow of following an incident. The converter's batch mode takes one timestamp per line, detects seconds, milliseconds, microseconds and nanoseconds automatically, and converts the whole list at once. You can copy all results or download them as CSV for a spreadsheet or a report, which turns a wall of numbers into a timeline you can sort, filter and share with whoever is debugging alongside you.
+
+ Batch conversion also exposes patterns a single conversion hides. A run of timestamps that jumps backwards suggests clock skew or out-of-order ingestion. Values that suddenly gain three digits mark the point where a service switched from seconds to milliseconds. Gaps in an otherwise regular sequence show where events stopped. If the log lines themselves are JSON, our  free JSON formatter online  guide helps you read the structure around the timestamp, and  nested JSON to CSV  covers flattening those records for analysis once the times are human-readable.
+
+ What is the year 2038 problem?
+
+ Older systems stored timestamps in a signed 32-bit integer, which runs out at 2,147,483,647 — 19 January 2038, 03:14:07 UTC. After that moment a 32-bit value wraps around to a negative number, the same class of bug as Y2K: dates suddenly read as 1901 instead of 2038. Convert 2147483647 in the tool and you can see the exact boundary, and adding one more second shows where a 32-bit system would break.
+
+ Modern 64-bit systems store timestamps in 64-bit integers, which last hundreds of billions of years, so the risk is limited to old embedded devices, legacy databases and file formats that still use 32-bit fields. The practical question for any system you maintain is narrow: does anything in the chain — a database column, a protocol field, a file format — still hold epoch seconds in 32 bits? If it does, the fix is widening that field well before 2038, and testing with boundary values from the converter rather than waiting for the calendar. Scheduling a fix is a project-management problem, not a maths problem, and the numbers above are all you need to make the case.
+
+ Where do timestamps show up in everyday work?
+
+ Authentication tokens store expiry as a Unix timestamp in the exp claim, so reading a token means converting that number to know whether a session is still valid. APIs return created_at and updated_at as epoch values because numbers sort correctly in every language. Databases index them efficiently. Cache headers, cookie expiries and signed URLs all carry epoch deadlines. In each case the workflow is the same: copy the number, convert it, compare it with the live current timestamp at the top of the tool, and the difference tells you whether the thing is fresh, expired or scheduled.
+
+ Neighbouring tools complete the picture. A token's signature and payload structure are covered in the JWT guide linked earlier, and if a payload arrives encoded, the  base64 encode decode online  guide explains how to read it. Identifiers that sit beside timestamps in logs are explained in our  UUID generator online  guide. When the timestamp belongs to a DNS change or a mail failure, the  DNS lookup online  guide shows which records to check, and the  robots txt generator  guide covers crawler rules for the site involved. Time is one field among many; reading it instantly keeps the rest of the debugging honest.
+
+ Frequently asked questions
+
+ What is the current Unix timestamp?
+
+ The live bar at the top of the  unix timestamp converter  shows the current timestamp ticking every second, with a copy button, so you can read it without typing anything.
+
+ How do I convert a Unix timestamp to a date?
+
+ Paste the timestamp into the Timestamp box and the date appears instantly. A 10-digit value is read as seconds and a 13-digit value as milliseconds, and the matching date is shown in ISO format (UTC) with both unit forms and local time.
+
+ How do I convert a date to a Unix timestamp?
+
+ Pick the date and time in the Date and time box and the timestamp appears instantly. The result shows the timestamp in seconds and milliseconds for that moment, read in your local timezone.
+
+ What is epoch time?
+
+ Epoch time is another name for a Unix timestamp: the number of seconds since the Unix epoch, 1 January 1970, 00:00:00 UTC. Unix time, Linux time and POSIX time all mean the same count.
+
+ Can I convert a date before 1970?
+
+ Yes. Dates before 1 January 1970 have negative timestamps, and the tool accepts negative numbers and converts them the same way as positive ones.
+
+ References
+
+ 
+  Kluzar — Unix Timestamp Converter: Epoch to Date 
+
+  The Open Group — Seconds Since the Epoch (POSIX.1-2024) 
+
+  Tempura — Unix Timestamp Converter 
+
+  Solved — Unix Timestamp Converter 
+
+  LicenseSeat — Unix timestamp converter 
+
+  ToolMint — Unix Timestamp Converter
+
+
+---
+
+# Robots Txt Generator: Build Crawler Rules the Safe Way
+
+URL: https://blog.kluzar.com/robots-txt-generator/
+Category: Tech Tools
+Published: 2026-12-20
+Author: Zain Naveed
+
+A robots txt generator builds your robots.txt file from choices instead of hand-typed lines: choose the user agent, set the paths to disallow, add your sitemap URL, and copy the generated file to your domain root. Done right, crawlers skip your admin and staging paths and find your sitemap immediately.
+
+ That is what the free  Kluzar robots.txt builder  does, locally in your browser: pick * for all crawlers, Googlebot for Google specifically, or GPTBot for separate AI-training rules, decide whether the root is allowed, list disallow paths one per line such as /private/ and /admin/, add the sitemap URL, and copy the output into a file named robots.txt at the root of your host. Google's own guide states the core limit plainly: a robots.txt file tells crawlers which URLs they can access, mainly to manage crawler traffic, and "it is not a mechanism for keeping a web page out of Google" ( Google Search Central, Robots.txt Introduction and Guide ). The format itself is standardised in  RFC 9309, the Robots Exclusion Protocol . This guide walks through each decision, the mistakes that hurt more than they help, and how to test the file after publishing. If your site is already invisible and you suspect this file, start with our  website not showing up on Google  guide, then come back here to fix the rules.
+
+  
+   Line  What it does  Example 
+ 
+ 
+  User-agent  Names the crawler the group applies to  User-agent: * 
+
+  Disallow  Path prefix crawlers should not fetch  Disallow: /admin/ 
+
+  Allow  Exception inside a disallowed area  Allow: /admin/help/ 
+
+  Sitemap  Full URL of your XML sitemap  Sitemap: https://example.com/sitemap.xml 
+
+  Disallow: /  Blocks the whole site for that group  Staging sites only 
+
+ 
+  
+ How do you generate a robots.txt file for your site?
+
+ Choose which user agent the rules apply to: * for all crawlers, Googlebot for Google specifically, or GPTBot if you want separate rules for AI training crawlers. Decide whether the root is allowed, then list the paths to disallow, one per line, such as /private/ and /admin/. Add your sitemap URL so crawlers find it immediately, then copy the generated output into a file named robots.txt at your domain root, reachable at example.com/robots.txt. It applies per host, so subdomains need their own file — blog.example.com and shop.example.com each read only their own robots.txt, and rules on the main domain do not cascade down.
+
+ Typical paths worth disallowing are the ones with no search value: admin areas, internal search results, staging paths, cart and checkout flows, and account pages. Each disallowed path is crawl budget returned to the pages you actually want indexed, because crawlers that are not wandering through parameter variations reach new content sooner. Keep the list honest and current, though: stale rules for deleted sections create confusion during audits, and a rule written for a folder that later becomes public content will quietly keep it out of crawl queues. A small, reviewed file beats a long inherited one nobody dares to touch.
+
+ What does each robots.txt rule actually do?
+
+ A robots.txt file is a list of groups. Each group starts with one or more User-agent lines naming crawlers, followed by Allow and Disallow rules for URL paths. Google supports four fields — user-agent, allow, disallow and sitemap — and ignores others such as crawl-delay ( Google, How Google Interprets the robots.txt Specification ). Rules match path prefixes: Disallow: /admin/ blocks everything under that folder, an asterisk matches any run of characters, and a dollar sign anchors the end of the path. When several rules match, the longest, most specific match wins, and Allow wins a tie — which is how you block a folder but open one public page inside it.
+
+ The group selection rule surprises people most. A crawler follows the group that names it most specifically, and only falls back to the * group when no named group exists. The named group replaces the wildcard group for that crawler; the two are not merged. So if your * group disallows /admin/ and you add a Googlebot group that only disallows /search, Googlebot is no longer told to skip /admin/ — you must repeat every rule you still want applied inside the named group. Generators that build one group at a time make this easy to miss, which is why reading the final file as a whole, group by group, matters more than trusting each section separately.
+
+ Does robots.txt hide pages from Google?
+
+ No. Robots.txt controls crawling, not indexing. A blocked page can still appear in search results without a description if other sites link to it, because Google knows the URL exists even though it may not fetch the content. Worse, blocking a page there can prevent search engines from seeing its noindex tag, which sometimes keeps a page listed longer instead of removing it. To keep a page out of Google properly, use a noindex meta tag or response header on a page crawlers are allowed to fetch, password-protect it, or remove it entirely.
+
+ The same limit applies to security. Robots.txt is a request, not a lock: well-behaved crawlers obey it, malicious ones ignore it, and the file itself is public, so listing a sensitive path advertises exactly where it lives. Never use it to protect private pages — use authentication for protection and noindex for removal, and use robots.txt only for crawl management. Keeping those three jobs separate is the difference between a file that helps and a file that creates the problem it was meant to solve. For the wider picture of how pages get found at all, our  how long does SEO take  guide sets realistic expectations, and  how to show up in AI search results  covers the newer discovery surfaces your rules now affect.
+
+ Should you block AI crawlers like GPTBot?
+
+ That is a business decision about training data use, and the builder lets you set a separate rule for GPTBot without affecting search crawlers. The distinction that matters is purpose: GPTBot collects content that may be used to train models, while search-oriented AI crawlers surface your pages in answers with links back to you. Blocking the training crawler while leaving search crawlers allowed is a coherent middle position many publishers choose; blocking everything with a single Disallow: / under * also blocks the search engines your customers use, which is rarely the intent behind "stop AI".
+
+ Whatever you decide, decide per crawler and write it as its own group, remembering the replacement rule: a GPTBot group with Disallow: / is complete on its own, but a GPTBot group that allows most paths must repeat any private-path rules from your * group. Review the decision as policies change, because crawler names and purposes evolve, and a rule written for one year's landscape can silently govern the next. The file is small; the consequences of each line are not, which is exactly why generating it deliberately beats copying a template from a forum.
+
+ What robots.txt mistakes hurt more than they help?
+
+ The classic disaster is a single Disallow: / line left over from development, which can remove a business from search entirely. Staging sites legitimately block everything; production sites almost never should. Before publishing any generated file, read it once with fresh eyes and ask whether each disallow names a specific path rather than the whole site. If the root is disallowed for *, stop and confirm that is truly intended, because that one line outweighs every other SEO effort on the site.
+
+ Second, do not block the CSS and JavaScript files your pages need. Search engines render pages to understand them, and blocked assets can hurt how your content is understood, making a well-built page look broken or empty to the crawler. Third, do not write rules for paths that no longer exist or copy another platform's rules wholesale — a WordPress admin path means nothing on a static site, and dead rules mislead the next person auditing the file. Fourth, keep the file at the root with the exact lowercase name robots.txt; a file in a subfolder, or named Robots.txt, is simply never read. Finally, remember the sitemap line needs the full URL, not a relative path, or crawlers cannot follow it.
+
+ How do you test and maintain the file after publishing?
+
+ After publishing, open yourdomain.com/robots.txt in a browser to confirm it loads as plain text, then test it in Google Search Console's robots.txt report and confirm the rules parse as intended. Check a few representative URLs against the rules: a public page that must be crawlable, an admin path that must not be, and any Allow exception inside a blocked folder. Crawlers cache robots.txt, typically for up to a day, so changes can take a while to be reflected in crawl behaviour — a fix published this morning may not change today's crawl, and that delay is normal rather than a sign the file is wrong.
+
+ Maintenance is a calendar habit, not a one-time task. Review the file after site restructures, platform migrations and new subdomain launches, because each host needs its own file and each restructure changes which paths exist. Pair the review with the neighbouring checks: confirm the domain still points where you think with the  DNS lookup online  guide, read log timestamps from crawler visits with the  unix timestamp converter  guide, and encode any special characters in paths correctly using the  URL encoder decoder online  guide, since spaces and hash marks in a path must be percent-encoded to match. A robots.txt file that is generated carefully, tested once and reviewed occasionally does its quiet job for years: crawlers spend their time on the pages you want found.
+
+ Frequently asked questions
+
+ Where does robots.txt go?
+
+ At the root of the domain, so it is reachable at example.com/robots.txt. It applies per host, including subdomains separately, so each subdomain that needs rules needs its own file.
+
+ Does robots.txt hide pages from Google?
+
+ It stops crawling, not indexing. A blocked page can still appear in results without a description if other sites link to it. Use a noindex tag on a crawlable page for removal.
+
+ Should I block AI crawlers like GPTBot?
+
+ That is a business decision about training data use. The  robots.txt builder  lets you set a separate rule for GPTBot without affecting search crawlers.
+
+ How quickly do robots.txt changes take effect?
+
+ Crawlers cache robots.txt, typically for up to a day. Major changes can take longer to be reflected in crawl behaviour, so test the file itself rather than judging by same-day traffic.
+
+ What should a basic robots.txt contain?
+
+ A User-agent: * group, Disallow lines for private paths such as /admin/, and a Sitemap line with the full sitemap URL. Allow the root unless the site is genuinely private or a staging copy.
+
+ References
+
+ 
+  Kluzar — Robots.txt Builder 
+
+  Google Search Central — Robots.txt Introduction and Guide 
+
+  Google — How Google Interprets the robots.txt Specification 
+
+  RFC 9309 — Robots Exclusion Protocol 
+
+  SimplyUtils — Robots.txt Generator 
+
+  BulkMaker — Robots.txt Generator
+
+
+---
+
+# Klarna Buyer Protection FTC Case: Who Gets Refunds?
+
+URL: https://blog.kluzar.com/klarna-buyer-protection/
+Category: Cyber Security
+Published: 2026-12-20
+Author: Zain Naveed
+
+Klarna buyer protection was not included on every purchase, whatever the advertising said. On 15 December 2026 the Federal Trade Commission sued Klarna and filed a proposed order under which the buy now, pay later company pays $16 million and stops making misleading claims about refunds, returns and other protections. If a seller failed to deliver and Klarna refused your refund, this case is about you.
+
+ The timing matters. December is when Americans put flights home, concert tickets, hotel stays and gifts on instalment plans — and, according to the FTC, several of those are exactly the purchases Klarna left unprotected while telling shoppers protection "is always included." A shopper who chose Klarna at checkout because of that promise, then watched a merchant vanish, discovered the gap only when they asked for help.
+
+ This guide separates what the FTC alleged, what the proposed order would do, and what is still undecided. It also gives you the practical sequence — seller first, then Klarna, then your bank and the regulators — that protects you now, without waiting for a court signature or a refund program that has not been announced.
+
+ What did the FTC allege about Klarna buyer protection?
+
+ The FTC's case summary says Klarna deceived consumers by falsely claiming it provides buyer protection on every purchase and full and fast refunds when sellers fail to deliver. The complaint, filed 15 December 2026 in the Southern District of New York as case 1:26-cv-11041, quotes the promises directly: buyer protection "is always included," protection "on every purchase," "full reimbursement when merchants fail to deliver or misrepresent products," "consumers never pay for undelivered goods," plus "lightning-fast refunds" and "hassle-free returns."
+
+ Against those promises, the FTC alleges thousands of consumers could not get prompt refunds after returning merchandise or disputing a merchant, and that whole categories of spending had no buyer protection at all. The complaint brings two counts: deceptive buyer-protection claims under Section 5 of the FTC Act, and using false statements to obtain consumers' card and bank account information under the Gramm-Leach-Bliley Act. Read the primary documents on the  FTC's Klarna case page , which links the complaint and the proposed stipulated order.
+
+  
+   Purchase type  What shoppers were told  What the FTC says was true 
+ 
+ 
+  Services and events — concert tickets, plane tickets, accommodations  Buyer protection "on every purchase"  No buyer protection for these categories 
+
+  Klarna One-Time Card purchases  Protection "is always included"  No buyer protection on the single-use card 
+
+  In-store purchases and online orders picked up in store  "Full reimbursement when merchants fail to deliver"  Excluded from buyer protection, per the complaint 
+
+  Ordinary online goods that never arrived  "Consumers never pay for undelivered goods"  Consumers complained refunds were denied or delayed 
+
+  Returns to the merchant  "Lightning-fast refunds," "hassle-free returns"  Thousands unable to get prompt, timely refunds, the FTC alleges 
+
+ 
+  
+
+ Notice the pattern, because it is the same one behind the scams we cover on this site. A reassuring promise at the moment of decision, fine print that contradicts it, and the truth surfacing only when money is already gone. The difference here is scale and paperwork: this is a federal enforcement action with a complaint you can read, not an anonymous text. Compare it with the  FTC chairman shoebox scam  the agency warned about two days later — different actors, same lesson about verifying a promise before you rely on it.
+
+ Confirmed facts vs what is still expected
+
+  Confirmed:  the FTC filed the complaint and a proposed stipulated order on 15 December 2026, voting 2-0 to do so. The proposed order carries a $16 million monetary judgment, payable to the FTC within seven days of the order being entered, and would permanently bar Klarna from misrepresenting whether it provides refunds, returns, dispute rights or other protections, and under what circumstances. Klarna had earlier disclosed it set aside $16 million for a potential settlement, and a spokesperson said the company has resolved the matter and remains focused on customers and merchants. The FTC's consumer alert of 16 December 2026 summarises the charge in plain language.
+
+  Expected, not confirmed:  a stipulated order has the force of law only when a judge approves and signs it, so until entry this remains a proposed order, not a final judgment. Klarna neither admits nor denies the allegations in a settlement of this kind, which means the complaint is the FTC's account, not a court finding after trial. Most importantly for shoppers: no refund program, eligibility rules or claim form had been announced as of 20 December 2026. The order allows the FTC to deposit the money into a fund for consumer relief such as redress, and requires Klarna to hand over customer information the FTC needs to run refunds within 14 days of a written request — but "may fund refunds" is not "you will receive a cheque."
+
+ That gap is where a second wave of fraud usually grows. When a settlement makes headlines, scammers send texts and emails offering to "release" your share for a fee or your bank details. There is no Klarna settlement claim to file today, so any message inviting you to claim one is fake on its face. Our guide to  how to spot a scam text message  covers the four signs, and the  fake job text message  shows how quickly a plausible story becomes a payment request.
+
+ Why buy now, pay later is not a credit card
+
+ Many shoppers assume instalment plans carry the same dispute rights as a credit card. They do not automatically. With a credit card, federal billing-error rules let you dispute charges for goods never delivered or not as agreed, generally within 60 days of the statement, and you do not pay the disputed amount while the issuer investigates. The Consumer Financial Protection Bureau explains those rights in its guidance on  getting a refund for a credit-card purchase  — and notes that if you bought through a buy now, pay later service not offered by your card, your rights are different.
+
+ The CFPB tried to close that gap in 2024 with an interpretive rule treating BNPL lenders like credit-card providers for dispute and refund purposes, then withdrew that interpretation in 2025, leaving the protections uncertain and dependent on each provider's terms. That regulatory whiplash is precisely why Klarna's own marketing mattered so much: for many shoppers, the promised buyer protection was the protection. When the promise excluded the purchase, there was no statutory safety net underneath.
+
+ The practical takeaway for holiday spending is not "never use BNPL." It is to match the payment method to the risk. For flights, hotels, event tickets and anything from a seller you cannot verify — the categories at the centre of this case — a credit card's dispute rights are worth more than splitting the bill. For a known retailer with a clear returns policy, the calculus differs. And whatever you use, screenshot the protection promise shown at checkout; if a dispute comes, that screenshot is evidence.
+
+ What if a seller failed to deliver your Klarna purchase?
+
+ Work the sequence in order, in writing, and keep every reply. Speed matters less here than a paper trail, because each step becomes evidence for the next.
+
+ 
+  Contact the seller first.  State what you ordered, what did not arrive or was misrepresented, and that you want a refund. Keep the order confirmation, tracking page and your messages. Regulators and banks both ask whether you tried the merchant first.
+
+  Open a dispute with Klarna in the app.  Attach the seller correspondence. Ask explicitly whether buyer protection covers this purchase category, and if the answer is no, ask for that in writing — it is exactly the fact pattern the FTC described.
+
+  Ask about pausing payments while the dispute is open.  Do not simply stop paying without agreement; missed instalments can be reported and damage your credit. Get any pause confirmed in writing.
+
+  Escalate to your bank or card issuer  if instalments are being taken from a card or account for goods never received. Explain the merchant failure and the refused refund; ask what dispute options exist for the underlying payment method.
+
+  Complain to the regulators.  File at ReportFraud.ftc.gov and with the CFPB. Individual complaints built this case — the FTC cited consumers who could not get refunds — and yours joins that record whether or not a refund fund opens.
+
+ 
+
+ While you do this, secure the account itself. A dispute means logging in from links in emails, which is prime phishing territory. Open the Klarna app or type the address yourself, never through a message link, and if you reuse that password anywhere, change it using a  strong, unique password  for each account. The same caution applies to delivery messages this month — the  USPS package on hold text  and the  toll text scam  both exploit people mid-transaction, expecting a package or a bill.
+
+ Will you get money from the $16 million?
+
+ Nobody can honestly promise that today. Three things must happen first: the judge enters the order, Klarna pays the $16 million within the seven-day window, and the FTC decides to run a refund program and defines who qualifies. In past FTC cases, refunds typically go to identifiable consumers who lost money, distributed by the agency or its administrator — you do not pay a fee, and you are not asked for gift cards, crypto or your full bank login.
+
+ What you can do now is make yourself findable and documented. Keep the email address and phone number on your Klarna account current. Save order confirmations, dispute chats and any refusal messages outside the app, because app access can change. If the FTC announces a program, it will appear on ftc.gov and in the case page linked above; check there rather than trusting a message that finds you first.
+
+ Also keep expectations proportionate. Sixteen million dollars across a customer base of Klarna's size, even if every cent went to refunds, would not make every disappointed shopper whole. The larger win in the proposed order is the permanent ban on misrepresenting protection — the next shopper at checkout should see the exclusions before paying, not after a merchant disappears. Whether Klarna's revised wording actually achieves that is something to verify purchase by purchase, starting with tickets, travel and the One-Time Card.
+
+ A 60-second checkout checklist for instalment plans
+
+ 
+  Is this purchase category protected?  Tickets, flights, hotels, services, in-store and pickup orders were the excluded groups in this case. If the answer is buried, assume no.
+
+  What happens if the seller never ships?  Look for the dispute process, who decides, and whether payments pause during investigation.
+
+  How are refunds actually paid?  Back to your bank, or as credit toward future purchases? "Fast refunds" should mean a number of days.
+
+  What does missing a payment cost?  Late fees, credit reporting and account restrictions belong in the decision before checkout, not after.
+
+  Would a credit card protect this better?  For travel and events especially, statutory dispute rights usually beat a marketing promise.
+
+ 
+
+ None of this requires giving up instalments where they genuinely help cash flow. It requires treating "buyer protection" as a contract term to verify, not a badge to trust — the same habit that defeats the  gift card scam  and every other scheme that asks you to pay first and ask questions later.
+
+ Frequently asked questions
+
+ Is Klarna buyer protection real at all?
+
+ Yes, on many ordinary purchases — the FTC's complaint is that it was advertised as covering every purchase while excluding services and events such as concert and plane tickets and accommodations, One-Time Card purchases, and in-store or pickup orders. Check your category before relying on it.
+
+ Has the $16 million settlement been finalised?
+
+ Not yet as of 20 December 2026. The FTC filed the complaint and a proposed stipulated order on 15 December; the order takes effect when the judge approves and signs it, and Klarna then pays within seven days. Klarna neither admits nor denies the allegations.
+
+ Is there a Klarna settlement claim form?
+
+ No. This is an FTC enforcement case, not a class action, and no refund program or claim form had been announced as of 20 December 2026. Any text or email offering to release your settlement money for a fee or bank details is a scam.
+
+ What should I do if Klarna refused my refund?
+
+ Document the seller's failure, dispute in the Klarna app and ask in writing whether your category is covered, ask about pausing payments, escalate to your bank or card issuer, and complain at ReportFraud.ftc.gov and to the CFPB. Keep screenshots of the checkout promise.
+
+ Is a credit card safer than buy now, pay later for travel?
+
+ Generally yes. Credit cards carry federal billing-error dispute rights for undelivered or misrepresented purchases; BNPL dispute rights depend on the provider's terms after the CFPB withdrew its 2024 interpretive rule in 2025. Flights and hotels were excluded categories in this case.
+
+ References
+
+ 
+ Federal Trade Commission —  Klarna, Inc. case page  (complaint and proposed stipulated order, 15 Dec 2026)
+
+ Federal Trade Commission —  Complaint, FTC v. Klarna, Inc., No. 1:26-cv-11041  (S.D.N.Y., filed 15 Dec 2026)
+
+ Federal Trade Commission —  Consumer Alerts Archive, December 2026  (Klarna alert, 16 Dec 2026)
+
+ Consumer Financial Protection Bureau —  How can I get a refund on a product or service I purchased with my credit card?  (reviewed 20 Nov 2026)
+
+ Consumer Financial Protection Bureau —  CFPB action on BNPL dispute and refund rights  (2024 interpretive rule, withdrawn 2025)
+
+
+---
+
+# Home Warranty Letter Scam: Final Notice? Ignore It
+
+URL: https://blog.kluzar.com/home-warranty-letter-scam/
+Category: Cyber Security
+Published: 2026-12-20
+Author: Zain Naveed
+
+A "final notice" home warranty letter that names your mortgage or utility company is probably not from them. The Federal Trade Commission warned on 3 December 2026 that these letters may falsely claim a relationship with a company you know, and may lie that you are required to have the coverage when you are not. Do not call the number on the letter.
+
+ The envelope is designed to survive the ten-second sort over the recycling bin. Your lender's name is printed where a return address should be. "Final notice" or "immediate response required" sits at the top in the kind of typeface usually reserved for tax bills. Inside, your loan amount or property details may appear — information that feels private, but is largely public record. Everything about it whispers that a real account needs attention before a deadline.
+
+ That whisper is the product. A home warranty is simply a service contract covering repairs to appliances and home systems; it is something you may choose to buy, not a bill you owe and not a condition your mortgage imposes through a surprise letter. This guide shows how to read the letter for what it is, how to verify it in one safe phone call, and what to do if you already called or paid.
+
+ What did the FTC warn about on 3 December 2026?
+
+ The FTC's consumer alert,  That home warranty letter may not be what it seems , describes mail that seems to come from your mortgage or utility company, using language like "final notice" or "immediate response required" to get attention. The agency is blunt: none of that means it is legit. Senders might claim relationships with companies you know when they really do not, and might say you are required to have coverage when you are not.
+
+ The FTC's advice has three parts. Confirm who is behind the letter and whether you even need a warranty, by calling your mortgage or utility company on a number you know is true — not one listed on the letter — and asking whether they have a relationship with the warranty company and whether your loan or account requires coverage. Report misleading claims at ReportFraud.ftc.gov. And slow down: if you are interested in a home warranty, research it as the service contract it is.
+
+  
+   What the letter shows you  What it usually means  Your move 
+ 
+ 
+  "Final notice" / "immediate response required"  Urgency borrowed from real bills; the FTC names this exact wording  Slow down — urgency is the tell, not a deadline 
+
+  Your mortgage lender's or utility's name  A claimed relationship that may not exist, per the FTC  Call the lender on your statement number and ask 
+
+  "Home Warranty Dept." or "Home Warranty Division" as sender  A generic department name with no clear company behind it, per the BBB  Treat as a sales pitch, not an account notice 
+
+  Your loan amount or property details  Public-record information dressed up as account knowledge  Do not mistake it for proof of a real account 
+
+  Something that looks like a cheque or voucher  A hook to make you call; one BBB case ended in a $234 debit-card charge  Do not call to "activate" anything 
+
+  Fine print: "not affiliated with your current mortgage"  The truth, placed where few people read  Believe the fine print over the headline 
+
+ 
+  
+
+ The Better Business Bureau's November 2026 scam alert describes the same anatomy: letters signed by a "Home Warranty Dept.," stamped "Final Notice," carrying public-record details such as the lender's name and loan amount, with the disaffiliation buried in fine print at the bottom. In one case the BBB described, a woman called the number on a mailer made to look like a $199 cheque and was sold a $234 warranty plan charged to her debit card on the spot. That single call is the whole business model — the letter exists to make the phone ring.
+
+ Confirmed facts vs what nobody has proven
+
+  Confirmed:  the FTC published its warning on 3 December 2026, describing letters that imitate mortgage or utility companies, use urgent wording, claim relationships that may not exist, and falsely state coverage is required. The BBB independently documented the letter format and at least one case ending in an on-the-spot debit-card sale. Home warranties themselves are legal service contracts; the deception is the fake affiliation and manufactured deadline, not the existence of the product.
+
+  Not confirmed:  the FTC alert names no company and publishes no complaint count, so nobody can honestly tell you which sender mailed your letter or how many households received one this month. Some senders are real companies using aggressive, misleading marketing; others may be outright frauds harvesting card numbers. From the envelope alone you cannot reliably tell which — and you do not need to, because the safe response is identical either way: verify through your lender, on your number, or ignore it.
+
+ One more distinction protects you. Your mortgage lender does have real requirements — insurance, taxes, payments — and communicates them through your statement, your servicer's portal and letters on its own letterhead with your loan number. A warranty upsell arriving as a "final notice" from a department you have never heard of is not how a lender enforces a loan condition. The same borrowed-authority pattern drives the  FTC chairman shoebox scam  and the  toll text scam : a real institution's name, a problem, a deadline, and a specific way to pay.
+
+ How do you check the letter safely in one call?
+
+ Put the letter down and pick up your mortgage statement or utility bill instead. The number printed there, or on the company's official website that you type in yourself, is the only number that matters. The number on the letter reaches the seller, whose job is to keep you on the line until a card comes out.
+
+ 
+  Call your mortgage servicer or utility company  on the statement number. Say: "I received a home warranty letter that mentions your company. Do you have a relationship with this warranty company, and does my loan or account require a home warranty?"
+
+  If the answer to either is no, ignore the letter.  Shred it, because it contains your name, address and possibly loan details that should not sit in recycling intact.
+
+  If you already have a home warranty,  check your real renewal date on your existing contract and contact that provider on the contract's number — not the letter's.
+
+  Report the letter  at ReportFraud.ftc.gov if it claimed a relationship that does not exist or said coverage was required. Reports are how the FTC builds cases against repeat senders.
+
+ 
+
+ Talk to older relatives about this one specifically. The letter targets the mailbox, not the inbox, and it arrives looking like the paperwork that generation was trained never to ignore. A two-minute conversation — "if a final notice mentions your mortgage, call me before you call them" — is worth more than any filter. Our guide to  spotting scam messages  covers the text and email versions of the same trick, and the  USPS package text  shows the delivery-season variant.
+
+ What if you already called or paid?
+
+ Act today, in this order. What you do depends on how far the call went.
+
+  
+   What happened  Do this first  Then 
+ 
+ 
+  You called but gave no details  Hang up on any callback; expect more mail and calls  Report the letter at ReportFraud.ftc.gov; shred it 
+
+  You gave a card number but see no charge yet  Call your bank or card issuer on the number on the back of the card; ask to block the merchant and watch for charges  Ask whether a recurring plan was set up; cancel it in writing 
+
+  You were charged for a plan  Dispute the charge with your bank or card issuer and demand cancellation from the seller in writing  Report to the FTC and your state attorney general; keep the letter as evidence 
+
+  You gave bank account details  Call your bank immediately; ask about closing or flagging the account for unauthorised debits  Change online banking passwords with a  strong unique password  
+
+  You gave your Social Security number  Start a recovery plan at IdentityTheft.gov  Consider a free credit freeze with Equifax, Experian and TransUnion 
+
+ 
+  
+
+ Be direct with the bank about how the sale happened, including the "final notice" framing and any claim that coverage was required. Misleading-affiliation sales are a known pattern, and the detail that feels embarrassing — "the letter named my lender, so I believed it" — is the detail that supports your dispute. If the seller resists cancellation, your written demand plus the FTC report creates the paper trail regulators and card networks act on.
+
+ What if you actually want a home warranty?
+
+ Then buy one like you would any service contract: slowly, and on your initiative. The FTC's guidance is to research the company, understand exactly what is covered, ask friends and family for referrals, and get the offer in writing to read carefully before agreeing. A warranty that covers a water heater but excludes the failure mode yours is likely to have, or caps payouts below repair cost, is a subscription to disappointment.
+
+ 
+  Read the exclusions first.  Age limits, pre-existing conditions, caps per repair and per year, and the service-call fee decide the real value.
+
+  Check who does the repairs.  Whether you choose the contractor or the company assigns one changes response times and quality.
+
+  Compare against self-insuring.  The annual premium plus service fees, set aside in savings instead, covers many households' actual repair years.
+
+  Never buy on the inbound call.  Any offer that expires when you hang up is priced for pressure, not for value. A legitimate contract survives a night of comparison shopping.
+
+ 
+
+ The same discipline applies to every "required coverage" pitch that finds you first, whether it arrives by mail, text or a  fake job message  that turns into a payment request. Legitimate companies let you verify them through a door you open; scammers insist on the door they built. And if a pitch ever asks you to pay by gift card, wire or crypto, the conversation is already over.
+
+ Frequently asked questions
+
+ Is a "final notice" home warranty letter a scam?
+
+ Often it is a sales pitch dressed as a notice from your mortgage or utility company. The FTC warned on 3 December 2026 that senders may claim relationships that do not exist and falsely say coverage is required. Verify with your lender on your statement number, never the letter's.
+
+ Does my mortgage require a home warranty?
+
+ Almost certainly not through a surprise letter. The FTC says senders may lie that coverage is required when it is not. Ask your mortgage servicer directly, on the number from your statement, whether your loan requires a warranty and whether it works with the company that mailed you.
+
+ How did they know my lender and loan amount?
+
+ Much of that information is public record from property and mortgage filings. The BBB notes these letters carry public-record details to look like account knowledge. It proves the sender bought a mailing list, not that they service your loan.
+
+ I already paid for a plan from one of these letters. Can I cancel?
+
+ Yes — demand cancellation from the seller in writing and dispute the charge with your bank or card issuer, explaining the misleading affiliation claim. Report the letter at ReportFraud.ftc.gov and keep it as evidence. Act quickly; recurring plans renew quietly.
+
+ Are home warranties ever worth buying?
+
+ They are legal service contracts, and value depends on exclusions, caps, service fees and your appliances' age. The FTC advises researching the company, getting terms in writing and taking your time. Never buy on an inbound "final notice" call; compare against saving the premium yourself.
+
+ References
+
+ 
+ Federal Trade Commission —  That home warranty letter may not be what it seems  (3 Dec 2026)
+
+ Federal Trade Commission —  Consumer Alerts Archive, December 2026 
+
+ Federal Trade Commission —  How To Avoid a Scam  (four signs of a scam)
+
+ Federal Trade Commission —  Scammers are still pretending to be Chairman Andrew Ferguson  (17 Dec 2026, borrowed-authority pattern)
+
+
+---
+
+# IC3 Recovery Scam: Fake FBI Agents Want a Second Fee
+
+URL: https://blog.kluzar.com/ic3-recovery-scam/
+Category: Cyber Security
+Published: 2026-12-20
+Author: Zain Naveed
+
+If someone claiming to be from IC3 — the FBI's Internet Crime Complaint Center — contacts you saying your lost money has been recovered, it is a scam. The FBI warns that criminals impersonate IC3 personnel to re-victimise people who already lost money to fraud, and that IC3 will never directly contact you by phone, email, social media or chat, and never ask for payment to recover funds.
+
+ This is the cruellest script in the current scam catalogue because it is aimed at people already hurting. You reported a fraud, or posted about one, or simply searched for help getting money back. Then a message arrives that knows your story: an FBI agent on Facebook Messenger, a video of a senior FBI leader announcing recovered funds, a professional-looking law firm offering to retrieve your crypto. Hope does the rest. The fee they ask for — a retainer, a processing charge, a tax, "shipping" on money that was never going to ship — is the second loss.
+
+ This guide lays out the two schemes the FBI documented in its 2026 warnings, the tests that expose every variant, and the recovery steps that are actually real. Those steps are free, they start with your bank, and none of them begins with someone contacting you.
+
+ How does the IC3 recovery scam work?
+
+ The FBI's public service announcement of 20 July 2026,  FBI Warns of Scammers Impersonating the IC3 , updates an earlier April 2025 warning and describes an ongoing scheme combining three tactics: targeting previous victims, AI-generated videos promoting the fraud, and spoofed websites harvesting personal information. Almost all complainants said the scammers claimed to have recovered their lost funds or offered to help recover them. The FBI calls that claim a ruse to re-victimise people who already lost money.
+
+  
+   Scheme  How contact starts  Where it leads 
+ 
+ 
+  Fake FBI profiles on social media  Fraudulent persona profiles and pages impersonating FBI personnel; victims contacted on Facebook Messenger, moved to Telegram  A link to "update" your IC3 report that may install malicious code or solicit more financial information 
+
+  AI video of a senior FBI leader  AI-generated videos on social media urging viewers to file complaints on a spoofed IC3 website  A single fake form asking name, phone, email, scam type and estimated loss — a fresh victim list 
+
+  Fake recovery law firms  Letters and messages using real lawyers' names, claiming government authorisation to recover crypto losses  Upfront retainers, back-tax and release fees; over $9.9 million reported lost Feb 2023–Feb 2024 
+
+  Spoofed IC3 websites  Search ads and look-alike domains slightly altering the real address  Personal and banking details entered into a form the criminals control 
+
+ 
+  
+
+ Notice what the fake form collects: not evidence, not transaction records — just who you are, how to reach you, what scam hit you and how much you lost. That is a qualified lead list for the next pitch, and victim lists are bought, sold and traded among fraud groups precisely because someone who paid once, and is desperate to undo it, is statistically the easiest person to make pay again. The FBI's broader warning on  law enforcement and government impersonation  puts the scale in context: nearly 61,000 complaints and more than $1.6 billion in losses between January 2025 and July 2026 across impersonation schemes.
+
+ Confirmed facts vs what nobody can promise you
+
+  Confirmed:  the FBI documented IC3 impersonation in April 2025, updated the warning on 20 July 2026 with the AI-video and fake-profile schemes, and reiterated government-impersonation warnings in September 2026. IC3 does not maintain a social media presence, does not investigate or recover funds through Facebook or Telegram, never directly communicates with individuals by phone, email, social media, apps, online chat or public forums, and never asks for payment to recover lost funds or refers anyone to a company that does. If more information is needed on a real complaint, a local FBI field office or another law-enforcement officer makes contact — not an "IC3 agent" on Messenger.
+
+  Not confirmed, and never promiseable:  that your original loss will be recovered. Real recovery depends on how the money moved and how fast you acted. A wire reported to your bank within hours can sometimes be frozen at the receiving bank through the FBI's Recovery Asset Team process; cash mailed in a box, gift-card codes read aloud, or crypto sent to a scammer's wallet usually cannot. Anyone who guarantees recovery — the single most reliable tell in this entire category — is lying, because no legitimate agency or firm can guarantee it. The FTC's rule is equally flat: government agencies and legitimate organisations never ask for money to help you get a refund.
+
+ That honesty matters because the recovery pitch feeds on the opposite belief: that somewhere there is an office holding your money, waiting for a fee to release it. There is not. Money recovered in real cases moves through banks and courts, not through a release payment you send by wire, gift card or crypto. The payment methods demanded in recovery scams are the same irreversible ones in the  shoebox scam  and the  gift card scam  — chosen so the second loss, like the first, cannot be pulled back.
+
+ The 60-second tests that expose any recovery offer
+
+ 
+  They contacted you first.  IC3 never directly contacts individuals. An inbound call, text, email, DM or letter about recovered funds fails immediately, whoever it claims to be.
+
+  There is a fee before money moves.  Retainer, processing, tax, release, shipping — any upfront payment to unlock recovered funds is the scam itself. Real help is free.
+
+  Recovery is guaranteed.  No agency or law firm can guarantee getting scam losses back. A guarantee is a confession.
+
+  They know your story in detail.  That does not prove legitimacy; it proves your details are on a victim list, possibly from the original scammers or a spoofed form.
+
+  The channel is social media or a chat app.  IC3 has no social media presence. An FBI agent who moves you to Telegram is not an FBI agent.
+
+  The website is not exactly ic3.gov.  Type www.ic3.gov yourself, confirm it ends in .gov, and skip sponsored search results, as the FBI's  spoofed-website warning  advises.
+
+ 
+
+ AI video deserves its own caution. The FBI notes scammers use AI-generated depictions of public figures, spoofed caller ID and live video chats with impersonators, and suggests watching for distorted hands, unnatural movement, watermarks and lag between image and sound. But do not rely on spotting the fake: a flawless video of an FBI leader announcing recovered funds is still fake, because the real FBI does not announce your recovery on social media. Judge the channel and the ask, not the production quality. The same applies to the  scam texts  and  bitcoin ATM scam messages  that borrow real brands — the costume improves every year; the skeleton does not change.
+
+ What legitimate recovery actually looks like
+
+ 
+  Call the bank or payment provider that moved the money, immediately.  For wires, ask about a recall and a fraud flag; for cards, dispute the charge; for payment apps, report the transaction as fraud. Minutes and hours matter more than any form.
+
+  File at the real ic3.gov  — typed by you, ending in .gov — with dates, amounts, payment methods, account numbers, receiving institutions and any cryptocurrency addresses. Detailed complaints are what let the FBI's Recovery Asset Team ask receiving banks to freeze funds.
+
+  Report to the FTC  at ReportFraud.ftc.gov, including the recovery approach itself. Impersonating IC3 is a separate crime and a separate data point.
+
+  If you are 60 or older,  the Justice Department's National Elder Fraud Hotline, 833-372-8311, can help you file and navigate next steps.
+
+  Secure every account the scammers touched.  Change passwords from a clean device using a  strong unique password  per account, turn on two-factor authentication, and consider a credit freeze if identity details were shared.
+
+ 
+
+ Then prepare for the second wave rather than being surprised by it. Tell family members that recovery offers may arrive and that the answer is always no; a relative who knows the script can interrupt it. Keep the original evidence — messages, receipts, transaction hashes, the fake agent's profile — because investigators and banks work from records, not recollections. And be wary of delivery and toll messages while you wait for news: the  USPS hold text  and  unpaid toll text  target the same anxious, waiting state of mind.
+
+ What if you already paid a recovery scammer?
+
+ Treat it as a new fraud, because it is one, and run the same sequence again without shame. Contact the bank or provider behind the second payment immediately and report it as fraud; a fresh wire or card charge may still be recallable even when the original loss was not. File a new IC3 complaint describing the impersonation, and report the profile, page or website to the platform where it found you so it cannot harvest the next victim list.
+
+ If you installed remote-access or "support" software at the fake agent's request, disconnect the device from the internet, remove the software, run a security scan and change banking passwords from a different, clean device. If you shared identity documents or your Social Security number, start a recovery plan at IdentityTheft.gov and place credit freezes. The goal now is containment: the recovery scammer knows you are a proven payer with a documented loss, which makes you a target for a third approach under a new name. Every test in this guide applies again, unchanged.
+
+ Frequently asked questions
+
+ Does IC3 ever contact victims about recovered money?
+
+ No. The FBI states IC3 will never directly communicate with individuals via phone, email, social media, phone apps, online chat or public forums, has no social media presence, and never asks for payment to recover lost funds. Inbound contact claiming otherwise is impersonation.
+
+ Can a law firm recover my crypto scam losses?
+
+ Be extremely wary. The FBI warns fictitious law firms target crypto victims with real lawyers' names, fake government authorisation and upfront fees; victims reported over $9.9 million lost to this variant between February 2023 and February 2024. Guaranteed recovery does not exist.
+
+ How do I reach the real IC3 safely?
+
+ Type www.ic3.gov directly into your browser, confirm the address ends in .gov, and skip sponsored search results and links anyone sent you. The FBI warns spoofed sites slightly alter the domain to harvest personal and banking information.
+
+ What is the fastest real step after a fraud loss?
+
+ Call the bank or payment provider that moved the money and report fraud immediately — wire recalls and freezes are time-sensitive. Then file a detailed complaint at ic3.gov and report at ReportFraud.ftc.gov. All of it is free.
+
+ Why do scammers know exactly what I lost?
+
+ Victim lists are bought, sold and traded, and spoofed IC3 forms collect your scam type and loss amount specifically to build them. Detailed knowledge proves your data circulated, not that the caller is legitimate. IC3 still never contacts you.
+
+ References
+
+ 
+ FBI Internet Crime Complaint Center —  FBI Warns of Scammers Impersonating the IC3  (20 Jul 2026)
+
+ FBI Internet Crime Complaint Center —  Scammers Impersonating Law Enforcement and Government Officials in Fraud Schemes  (Sep 2026)
+
+ FBI Internet Crime Complaint Center —  Threat Actors Spoofing the FBI IC3 Website  (2025)
+
+ FBI Internet Crime Complaint Center —  Fictitious Law Firms Targeting Cryptocurrency Scam Victims Offering to Recover Funds  (2024)
+
+ Federal Trade Commission —  How To Avoid a Scam  (four signs of a scam)
+
+
+---
+
+# Social Security Earnings Limit 2027: $25,560 Guide
+
+URL: https://blog.kluzar.com/social-security-earnings-limit-2027/
+Category: Money & 2027
+Published: 2026-12-20
+Author: Zain Naveed
+
+The Social Security earnings limit for 2027 is $25,560 if you are under full retirement age for the whole year, the Social Security Administration (SSA) has confirmed. Earn more than that while collecting benefits and SSA withholds $1 for every $2 above the limit. In the year you reach full retirement age, the limit is $67,920.
+
+ That second figure comes with two conditions that change everything: only earnings in the months before you reach full retirement age count against it, and the withholding rate softens to $1 for every $3 above the limit. From the month you reach full retirement age, there is no earnings limit at all — you can earn any amount and keep your full benefit. This guide explains which limit applies to you in 2027, what counts as earnings and what does not, how much is withheld at common earnings levels, and the part almost every headline gets wrong: benefits withheld under the earnings test are not lost forever.
+
+ Social Security earnings limit 2027: the two confirmed figures
+
+ SSA publishes the retirement earnings test exempt amounts each year alongside the cost-of-living adjustment. For 2027, the lower exempt amount — for people who reach full retirement age after 2027 — is $25,560 a year, up from $24,480 in 2026. The higher exempt amount — for people who reach full retirement age during 2027, counting only earnings before that month — is $67,920, up from $65,160. Monthly equivalents are $2,130 and $5,660, which matter for the first-year grace rule explained below. The amounts are indexed to the national average wage index, which is why they rise most years even when the COLA is small.
+
+  
+   Your situation in 2027  2026 limit  2027 limit  Withheld above the limit 
+ 
+ 
+  Under full retirement age all year  $24,480 ($2,040/month)  $25,560 ($2,130/month)  $1 for every $2 over 
+
+  Reach full retirement age in 2027 (earnings before that month only)  $65,160 ($5,430/month)  $67,920 ($5,660/month)  $1 for every $3 over 
+
+  From the month you reach full retirement age  No limit  No limit  Nothing withheld 
+
+ 
+  
+
+ Source: SSA, Exempt Amounts Under the Earnings Test, and the 2027 COLA fact sheet. Full retirement age — SSA also calls it normal retirement age — is 67 for people born in 1960 or later, so the higher 2027 limit mainly concerns people born in 1960 who turn 67 during 2027. People born on 1 January should use the previous year's table, and SSA treats people born on the first of a month as reaching the age in the previous month, so check your exact month rather than assuming your birthday month is the dividing line. Survivor benefits use a slightly different full-retirement-age table, which is another reason to confirm your own month with SSA instead of copying a neighbour's.
+
+ Put the lower limit in wage terms. Earning exactly $25,560 across 2027 means about $491.54 a week, or $2,130 a month. Spread over a full-time year of 2,080 hours it is about $12.29 an hour; at 20 hours a week it is about $24.58 an hour. That framing matters because January 2027 also brings state wage-floor rises covered in our  minimum wage by state 2027 table  — a part-time job that sat safely under the limit in 2026 can drift over it in 2027 on the hourly rate alone, even with identical hours.
+
+ How much is actually withheld? Worked examples
+
+ The test withholds part of the excess, not all of it, and it never withholds more than the benefits payable for the year. Three examples under full retirement age all year, using the $1-for-$2 rate:
+
+  
+   2027 earnings (under full retirement age)  Amount over $25,560  Benefits withheld 
+ 
+ 
+  $25,560  $0  $0 
+
+  $27,560  $2,000  $1,000 
+
+  $30,000  $4,440  $2,220 
+
+  $40,000  $14,440  $7,220 
+
+  $50,000  $24,440  $12,220 
+
+ 
+  
+
+ Cash flow is lumpier than the annual figure suggests. SSA generally withholds whole monthly payments until the required total is recovered, based on the earnings estimate you give them. If your benefit is $1,800 a month and $2,220 must be withheld, expect roughly one full check withheld and a second reduced, rather than a tidy $185 trimmed from every month. That is why the estimate you report matters: underestimate your earnings and SSA pays too much, then recovers the overpayment later; overestimate and you wait for money that was yours. Report a change in expected earnings promptly — SSA adjusts benefits during the year on your estimate and reconciles against actual earnings afterwards. The same January deposit also reflects the  3.6% Social Security COLA for 2027  and, for most people on Medicare, the higher Part B premium in our  Medicare premiums 2027 guide , so a smaller-than-expected check can have three separate causes.
+
+ In the year you reach full retirement age the arithmetic is gentler. Suppose you reach 67 in October 2027 and earn $76,920 between January and September. The excess over $67,920 is $9,000, and at $1 for every $3, SSA withholds $3,000. Anything you earn from October onward is ignored by the test entirely, even if your full-year earnings end up far above $67,920. Someone who reaches full retirement age early in 2027 therefore has very little exposure: only a month or two of earnings count, against a $67,920 allowance.
+
+ What counts as earnings — and what does not
+
+ Only work income counts. For employees, SSA counts gross wages, including bonuses, commissions and vacation pay. For self-employed people, it counts net earnings from self-employment. It does not count pensions, annuities, investment income, interest, capital gains, veterans or other government retirement benefits, or withdrawals from retirement accounts. A large IRA withdrawal or a house sale does not trigger the earnings test, however much it may affect your taxes.
+
+ Two traps hide inside that simple list. First, pre-tax payroll deductions do not shrink your earnings for this test. SSA counts an employee's contribution to a pension or retirement plan when the amount is included in gross wages, so deferring pay into a 401(k) — up to the  401(k) contribution limit for 2027  of $25,500 — reduces your income tax but not your earnings-test wages. Contributing to an IRA does not reduce them either; the  IRA contribution limit for 2027  is a tax rule, not an earnings-test shelter. Second, timing follows when income is earned, not when it is paid: a bonus or back-pay amount earned in one year but paid in the next should not be counted in the year you receive it, but you may need to tell SSA so it is allocated correctly.
+
+ Do not confuse the earnings limit with the Social Security taxable maximum, which rises to $192,300 for 2027. That is the cap on wages subject to the 6.2% Social Security payroll tax; it has nothing to do with benefit withholding. Wages above that cap still count in full for the earnings test if you are under full retirement age, and you still owe Medicare tax on them. The  2027 tax brackets and standard deduction  are a third, separate system again: earnings can be under the SSA limit and still be taxable income, or over the limit and lightly taxed.
+
+ The first-year grace rule: the monthly test
+
+ People who retire mid-year often earn more than the annual limit before they claim, which would make the annual test unfair. SSA's answer is a special monthly rule that applies for one year, usually the first year of retirement — the grace year. In that year, you can receive your full benefit for any month in which you are considered retired, regardless of your total annual earnings. For 2027, a person under full retirement age all year is considered retired in a month with earnings of $2,130 or less; in the year full retirement age is reached, the monthly figure is $5,660. Self-employed people are judged on substantial services instead: generally, working more than 45 hours a month in your business means no benefit for that month, while very limited hours can still qualify.
+
+ Example: you earn $60,000 from January to June 2027, claim benefits in July, and then work part-time for $1,500 a month. Under the annual test alone, your $69,000 of earnings would wipe out most benefits. Under the grace-year monthly rule, July through December are non-service months because each month's earnings are under $2,130, so those monthly benefits are payable in full. The protection is one-time: from the following year, only the annual test applies, however your earnings are spread across months. If a health savings account is part of your retirement bridge, note that Medicare enrolment separately ends HSA contributions — see the  HSA contribution limit for 2027  before assuming you can keep funding one.
+
+ Withheld benefits are not lost — the recalculation
+
+ The most reassuring fact is the least reported. Benefits withheld because of the earnings test are credited back through a recalculation at full retirement age: SSA increases your monthly benefit permanently to account for the months in which benefits were withheld or reduced. Claiming early permanently reduces your benefit for the months you actually received it; months withheld under the earnings test are effectively removed from that early-claiming reduction. The money does not return as a lump sum, and the increase arrives through a higher monthly payment for the rest of your life, so the value depends on how long you live — but it is not a fine and it is not forfeited.
+
+ Continued work can also raise your benefit a second way. SSA checks your record each year, and if your new earnings rank among your highest 35 years, your benefit is recomputed upward. Meanwhile, your earnings can affect family members: excess earnings by a worker can reduce spouse or child benefits paid on the worker's record, while a spouse's own earnings affect the spouse's own benefit. Households where both partners work and claim should run the numbers together rather than treating each limit in isolation. Payment timing through the year follows the federal calendar in our  2027 federal holidays guide , and benefits continue during funding lapses, as explained in  what a government shutdown does and does not stop .
+
+ One boundary matters. This article is about retirement, spouse and survivor benefits. Social Security disability benefits and Supplemental Security Income follow different work rules — substantial gainful activity and SSI income counting — and earnings must be reported under those programs regardless of the limits above. Do not apply the $25,560 figure to a disability or SSI payment.
+
+ Confirmed vs not confirmed
+
+ Confirmed by SSA for 2027: the $25,560 lower exempt amount, the $67,920 higher exempt amount for months before full retirement age, the $1-for-$2 and $1-for-$3 withholding rates, the $2,130 and $5,660 monthly grace-year figures, and that earnings from the month of full retirement age are exempt. Not settled by the announcement: your personal full-retirement-age month, which depends on your exact birth date and benefit type; how much will actually be withheld from your checks, which depends on your earnings estimate and benefit amount; and the 2028 limits, which SSA will set with the next COLA determination. Anyone quoting a 2028 earnings limit today is estimating.
+
+  This article is general information about published SSA figures, not financial or benefits advice. For your own limit and estimate, check SSA.gov or speak to Social Security or a qualified adviser. 
+
+ Frequently asked questions
+
+ What is the Social Security earnings limit for 2027?
+
+ $25,560 if you are under full retirement age for the whole year, up from $24,480 in 2026. In the year you reach full retirement age it is $67,920, counting only earnings before that month. From that month on, there is no limit.
+
+ How much can I earn in 2027 without losing benefits?
+
+ Up to $25,560 from work if you are under full retirement age all year — about $2,130 a month. Above that, SSA withholds $1 for every $2 over the limit, generally by withholding whole monthly payments until the total is recovered.
+
+ Do pensions, investments or IRA withdrawals count toward the limit?
+
+ No. Only wages and net self-employment earnings count, including bonuses and commissions. Pensions, annuities, interest, dividends, capital gains and retirement-account withdrawals do not. Pre-tax 401(k) deferrals included in gross wages still count.
+
+ What if I retire mid-year after earning more than the limit?
+
+ The one-time grace-year monthly rule can still pay full benefits for months you are considered retired — earnings of $2,130 or less in 2027 if you are under full retirement age all year — regardless of your annual total.
+
+ Are withheld benefits lost forever?
+
+ No. At full retirement age SSA recalculates your benefit upward permanently to credit the months withheld under the earnings test. The increase comes as a higher monthly payment, not a lump-sum refund.
+
+ References
+
+ 
+ Social Security Administration, "Exempt Amounts Under the Earnings Test" (2027: $25,560 and $67,920).  ssa.gov 
+
+ Social Security Administration, "How Work Affects Your Benefits", Publication No. 05-10069.  ssa.gov 
+
+ Social Security Administration, "What happens if I work and get Social Security retirement benefits?"  ssa.gov 
+
+ Social Security Administration, Normal retirement age table.  ssa.gov 
+
+ Social Security Administration, Code of Federal Regulations §404.435 (grace year and non-service months).  ssa.gov 
+
+ Social Security Administration, "What You Need to Know When You Get Retirement or Survivors Benefits", Publication No. 05-10077.  ssa.gov 
+
+ 
+
+  General information only, checked 20 December 2026 against SSA sources. Your own limit depends on your birth date, benefit type and earnings estimate.
+
+
+---
+
+# IRA Contribution Limit 2027: $7,500, $8,600 at 50+
+
+URL: https://blog.kluzar.com/ira-contribution-limit-2027/
+Category: Money & 2027
+Published: 2026-12-20
+Author: Zain Naveed
+
+The IRA contribution limit for 2027 is $7,500 across traditional and Roth IRAs combined, or $8,600 if you are 50 or older by the end of 2027, the IRS confirmed on 12 November 2026. Both figures are unchanged from 2026. What did change is the income ranges: direct Roth contributions now phase out from $158,000 for single filers.
+
+ That flat headline misleads in a useful direction. A saver partly shut out of a Roth IRA in 2026 may fit inside the wider 2027 range, and a worker covered by a workplace plan may keep more of a traditional IRA deduction. The cap is only the first gate; taxable compensation, filing status, workplace-plan coverage and the contribution deadline decide how much of it you can actually use, and in which type of account. This guide covers the confirmed limits, the monthly and per-paycheck maths, every 2027 income phase-out, and the excess-contribution trap that catches people who treat the cap as per-account.
+
+ IRA contribution limit 2027: the confirmed numbers
+
+ The IRS announced the 2027 retirement limits in news release IR-2026-136 on 12 November 2026, with technical detail in Notice 2026-66. The limit on annual contributions to an individual retirement account remains $7,500, and the catch-up for individuals aged 50 and over — which SECURE 2.0 now indexes for inflation — remains $1,100, for a total of $8,600. Turning 50 at any point during 2027 qualifies you for the catch-up for the whole year. By contrast, the employee limit for 401(k) plans rises to $25,500, covered in our  401(k) contribution limit 2027 guide ; the IRA is the one major limit that stood still.
+
+  
+   Limit or income range  2026  2027  Change 
+ 
+ 
+  Traditional and Roth IRA contributions combined, under 50  $7,500  $7,500  No change 
+
+  Catch-up at 50 and over (total $8,600)  $1,100  $1,100  No change 
+
+  Roth IRA phase-out, single or head of household  $153,000–$168,000  $158,000–$173,000  +$5,000 
+
+  Roth IRA phase-out, married filing jointly  $242,000–$252,000  $250,000–$260,000  +$8,000 
+
+  Traditional deduction phase-out, single, covered at work  $81,000–$91,000  $83,000–$93,000  +$2,000 
+
+  Traditional deduction phase-out, joint, contributor covered  $129,000–$149,000  $133,000–$153,000  +$4,000 
+
+  Traditional deduction phase-out, joint, only spouse covered  $242,000–$252,000  $250,000–$260,000  +$8,000 
+
+  Married filing separately (Roth and covered deduction)  $0–$10,000  $0–$10,000  Not indexed 
+
+ 
+  
+
+ Source: IRS IR-2026-136 and Notice 2026-66. Notice the pattern: contribution caps froze while income thresholds moved. If your pay rises modestly in 2027, the higher thresholds may offset some of that rise for IRA purposes — but the measure is modified adjusted gross income, or MAGI, computed under IRA-specific definitions, not simply the salary on your offer letter. A year-end bonus, capital gain or Roth conversion can move MAGI after contributions are already made, which is why estimating income before front-loading a Roth IRA in January is basic housekeeping rather than fussiness.
+
+ One cap, not one cap per account — and compensation rules
+
+ The most expensive misunderstanding is simple: $7,500 is not $7,500 in a traditional IRA plus another $7,500 in a Roth IRA. It is one combined ceiling across every traditional and Roth IRA you own, at every firm. Put $4,000 into a Roth IRA under 50 and $3,500 of room remains for a traditional IRA. Custodians do not police your combined total across firms; that job is yours, and the penalty for getting it wrong is below.
+
+ Your limit is also capped by taxable compensation for the year. Wages, salary, tips, commissions and net self-employment earnings can support a contribution; interest, dividends, rent, pension income and Social Security benefits generally cannot on their own. A student with $4,800 of summer wages can contribute at most $4,800 for that year, even if a parent gifts the cash — the source of the dollars and the earnings that justify them are separate questions. There is no upper age limit on regular IRA contributions if you have qualifying compensation, which matters for people easing into retirement rather than stopping work in one step; if you are also collecting benefits early, the separate  Social Security earnings limit for 2027  governs withholding, and IRA contributions do not reduce earnings for that test.
+
+ Married couples filing jointly get a spousal rule: a spouse with little or no compensation can still contribute based on the couple's combined taxable compensation, up to each spouse's own limit. Two spouses under 50 can contribute $15,000 between their separate IRAs if combined compensation covers it; one spouse 50 or older raises that to $16,100, and both 50 or older to $17,200. IRAs are individual accounts — there is no joint IRA — so each contribution goes into the account of the spouse it belongs to. Employer contributions to SEP or SIMPLE plans follow their own limits and do not consume this personal IRA cap, although workplace coverage still affects deductibility.
+
+ Monthly and per-paycheck maths to reach the cap
+
+ Spread evenly, $7,500 over twelve months is $625 a month. At 50 or older, $8,600 over twelve months is $716.67 a month, so $717 for eleven months and a smaller final payment avoids overshooting. On a biweekly payroll cycle the equivalents are $288.46 and $330.77 per paycheck; weekly, $144.23 and $165.38. Those figures are permission, not a recommendation: how much to save depends on debts, emergency savings, any employer match and other goals, including the  HSA contribution limit for 2027  if you have a qualifying high-deductible health plan.
+
+ Timing creates a two-year overlap every January. Contributions for 2026 can generally be made until the April 2027 tax-filing deadline — Wednesday 15 April 2027 for most people, per the IRS Form 8606 instructions — while 2027 contributions can begin on 1 January 2027. A deposit made in February 2027 must be designated for the correct year with the custodian. Getting that label wrong creates an apparent excess in one year and unused room in the other, even though the money never moved. Keep the confirmation showing the year designation; it is dull paperwork right up to the moment it saves you reconstructing deposits from bank statements.
+
+ Roth IRA income limits 2027: the door widened
+
+ Anyone with qualifying compensation can contribute to a traditional IRA, but direct Roth IRA contributions phase out at higher MAGI. For 2027, single filers and heads of household can generally contribute in full below $158,000, a reduced amount between $158,000 and $173,000, and nothing directly at or above $173,000. Married couples filing jointly phase out between $250,000 and $260,000. Married filing separately keeps the harsh $0–$10,000 range, which is not inflation-adjusted and makes direct Roth contributions impractical for most separate filers who lived with their spouse.
+
+ Midpoint maths shows how partial limits work. A single filer with MAGI of $165,500 sits halfway through the $15,000 phase-out band, so the direct Roth limit is roughly half of $7,500 — about $3,750, subject to IRS rounding and minimum-amount rules in Publication 590-A. A joint couple at $255,000 is halfway through their $10,000 band, with the same roughly-half result per spouse. People above the direct limits sometimes ask about contributing to a traditional IRA and converting it to Roth. That route has its own tax traps, especially the pro-rata rule when other pre-tax IRA money exists; it is not a loophole to improvise from a headline. Model the tax first, using the  2027 tax brackets and standard deduction  to place any conversion income.
+
+ Traditional IRA deductions depend on workplace coverage
+
+ Contributing and deducting are different acts. If neither you nor your spouse is covered by a retirement plan at work, a traditional IRA contribution is generally deductible regardless of income, up to the contribution limit. If you are covered at work, the deduction phases out: for 2027, between $83,000 and $93,000 for single filers, and between $133,000 and $153,000 for joint filers where the contributing spouse is covered. A single covered worker at $88,000 of MAGI is halfway through the band, so roughly half of a $7,500 contribution — about $3,750 — would be deductible, subject to IRS rounding. The non-deductible part creates basis that must be tracked, usually on Form 8606, so it is not taxed again on withdrawal.
+
+ The spouse rule catches couples out. If you are not covered at work but your spouse is, and you file jointly, your deduction phases out between $250,000 and $260,000 in 2027 — far higher than the covered spouse's range. Two spouses can therefore get completely different deduction answers on the same joint return. Before assuming a contribution is deductible, identify who is covered, how you file, and which MAGI definition applies. Where a deduction is available, its value depends on your marginal bracket: a fully deductible $7,500 contribution saves about $900 of federal income tax at a 12% marginal rate and about $1,650 at 22%, before state tax. One related change is easy to misread: the Saver's Credit income limits in the IRS release — $41,500 for single filers, $62,250 for heads of household and $83,000 for joint filers — apply for 2027 to contributions to ABLE accounts, because the Saver's Match replaces the Saver's Credit for retirement-plan and IRA contributions from 2027. Do not budget for the old credit on an IRA contribution without checking the new match rules.
+
+ Deadlines and the excess-contribution trap
+
+ For 2027 contributions, the window runs from 1 January 2027 until the unextended tax-filing deadline in April 2028. A filing extension does not extend the IRA contribution deadline. The exact April 2028 date depends on weekends and holidays in that year's IRS calendar, so confirm it nearer the time rather than relying on memory — this article deliberately does not print a specific 2028 date the IRS has not yet published in its 2027 guidance. Households balancing several January figures should also check  Medicare premiums for 2027  and the  Social Security COLA for 2027  if retirement income is part of the same budget, and hourly workers can see how pay floors move in our  minimum wage by state 2027 table .
+
+ Excess contributions carry a 6% excise tax for each year they remain uncorrected. Contribute $8,000 under 50 with no catch-up eligibility and the excess is $500; 6% of $500 is $30 for each year it stays. The dollars look small until earnings, multiple years and reporting corrections join in. Removing an excess properly generally means withdrawing it with attributable earnings by the relevant deadline and reporting it correctly — not simply spending the money. The same discipline applies if a bonus pushes your MAGI over the Roth limit after you have already contributed: recharacterisation and removal routes exist, but they have deadlines and paperwork, so estimate income early in the year.
+
+ Confirmed vs not confirmed
+
+ Confirmed by the IRS on 12 November 2026: the $7,500 limit, the $1,100 catch-up at 50 and over, every Roth and traditional deduction phase-out range in the table, and the Saver's Credit income limits for ABLE-account contributions. Confirmed in longstanding IRS guidance: the combined traditional-plus-Roth cap, the taxable-compensation requirement, the spousal rule and the 6% excess-contribution tax. Not settled by the announcement: your personal MAGI for 2027, whether you or your spouse counts as covered by a workplace plan, the exact April 2028 contribution deadline date, and the 2028 limits. Anyone quoting a 2028 IRA limit today is estimating.
+
+  This article is general information about published IRS limits, not financial, tax or investment advice. Contribution and conversion decisions depend on your circumstances; consider speaking to a qualified adviser. 
+
+ Frequently asked questions
+
+ What is the IRA contribution limit for 2027?
+
+ $7,500 across traditional and Roth IRAs combined, or $8,600 if you are 50 or older by the end of 2027, provided you have at least that much taxable compensation. Both figures are unchanged from 2026, per IRS Notice 2026-66.
+
+ Can I put $7,500 in a traditional IRA and $7,500 in a Roth IRA?
+
+ No. The limit is combined across all your traditional and Roth IRAs, wherever held. Every dollar contributed to one type reduces the room available for the other in the same year.
+
+ What are the Roth IRA income limits for 2027?
+
+ Direct contributions phase out between $158,000 and $173,000 of modified adjusted gross income for single filers and heads of household, and between $250,000 and $260,000 for married couples filing jointly. Below the range you can generally contribute in full.
+
+ How much per month maxes out an IRA in 2027?
+
+ $625 a month reaches $7,500 over twelve months. At 50 or older, about $716.67 a month reaches $8,600. Biweekly equivalents are $288.46 and $330.77 per paycheck.
+
+ When is the deadline for 2027 IRA contributions?
+
+ The unextended tax-filing deadline in April 2028; a filing extension does not extend it. Confirm the exact date in the IRS calendar for 2028, and designate the contribution year with your custodian for deposits made in early 2028.
+
+ References
+
+ 
+ Internal Revenue Service, "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500", IR-2026-136, 12 November 2026.  irs.gov 
+
+ Internal Revenue Service, Notice 2026-66, 2027 amounts relating to retirement plans and IRAs.  irs.gov 
+
+ Internal Revenue Service, "Retirement topics — IRA contribution limits" (compensation, spousal IRAs, excess contributions).  irs.gov 
+
+ Internal Revenue Service, Instructions for Form 8606 (contribution due dates, combined limit).  irs.gov 
+
+ Internal Revenue Service, "IRS releases tax inflation adjustments for tax year 2027", IR-2026-133, 5 November 2026.  irs.gov 
+
+ 
+
+  General information only, checked 20 December 2026 against IRS sources. Confirm your compensation, coverage and MAGI before contributing.
+
+
+---
+
+# HSA Contribution Limit 2027: $4,500 and $9,000 Caps
+
+URL: https://blog.kluzar.com/hsa-contribution-limit-2027/
+Category: Money & 2027
+Published: 2026-12-20
+Author: Zain Naveed
+
+The HSA contribution limit for 2027 is $4,500 with self-only high-deductible health plan coverage and $9,000 with family coverage, the IRS confirmed in Revenue Procedure 2026-24. That is up $100 and $250 from 2026. People aged 55 or older can add a further $1,000 catch-up contribution to their own account.
+
+ The cap is only half the story. Health savings account contributions require an HSA-eligible high-deductible health plan, counted month by month, and the limit covers every dollar going in — yours, your employer's and anyone else's. A generous employer seed contribution, a mid-year job change, a spouse's flexible spending account or a Medicare enrolment date can each shrink what you may add, sometimes to zero. This guide covers the confirmed 2027 figures, the plan requirements behind them, per-paycheck and pro-rated maths, and the two timing traps — the last-month rule and retroactive Medicare — that turn ordinary contributions into excess ones.
+
+ HSA contribution limit 2027: the confirmed IRS table
+
+ Revenue Procedure 2026-24 sets the 2027 inflation-adjusted amounts under section 223 of the Internal Revenue Code. The annual limitation is $4,500 for an individual with self-only coverage under a high deductible health plan (HDHP) and $9,000 for family coverage. The same procedure defines a qualifying HDHP for 2027: an annual deductible of at least $1,750 for self-only coverage or $3,500 for family coverage, with annual out-of-pocket expenses — deductibles, copayments and other amounts, but not premiums — capped at $8,700 self-only or $17,400 family.
+
+  
+   2027 item (IRS Rev. Proc. 2026-24)  Self-only coverage  Family coverage  2026 comparison 
+ 
+ 
+  HSA contribution limit  $4,500  $9,000  $4,400 / $8,750 
+
+  Extra catch-up at 55 or older  +$1,000 (own HSA)  +$1,000 per eligible spouse (own HSA each)  Unchanged, set by statute 
+
+  HDHP minimum annual deductible  $1,750  $3,500  $1,700 / $3,400 
+
+  HDHP out-of-pocket maximum (not premiums)  $8,700  $17,400  $8,500 / $17,000 
+
+  Monthly equivalent of the cap  $375.00  $750.00  — 
+
+  Biweekly equivalent (26 paychecks)  $173.08  $346.15  — 
+
+ 
+  
+
+ Read the deductible rows carefully. A plan with a $2,000 deductible is not automatically HSA-eligible: it must be structured as a qualifying HDHP, and most non-preventive care must be subject to the deductible. Conversely, the out-of-pocket maximum is a ceiling on what the plan can make you pay, not a savings target — the family contribution limit of $9,000 is roughly half the $17,400 out-of-pocket cap, which is worth knowing before treating the HSA as full insurance against a bad year. The contribution limit is also about 2.6 times the minimum deductible at both coverage levels, so a fully funded HSA can cover the minimum deductible with room to spare. Households weighing the HSA against other accounts should compare the  IRA contribution limit for 2027  and the  401(k) contribution limit for 2027  in the same budget conversation.
+
+ Who can contribute: eligibility is monthly
+
+ To contribute for a month, you must be an eligible individual on the first day of that month: covered by a qualifying HDHP, with no other disqualifying health coverage, not enrolled in Medicare, and not claimable as someone else's dependent. Anyone — you, your employer, a family member — can put money into your HSA, but every contribution counts toward your limit, and having two HSAs does not double it. Employer contributions, including salary-reduction contributions through a cafeteria plan, reduce the amount you can add yourself. If your employer seeds $1,000 into a self-only HSA, your remaining room for 2027 is $3,500, not $4,500; with family coverage and a $1,500 employer contribution, your room is $7,500.
+
+ Other coverage is the silent disqualifier. A general-purpose health flexible spending account or health reimbursement arrangement — including a spouse's, if it can reimburse your expenses — generally makes you ineligible, while limited-purpose arrangements restricted to dental and vision are typically permitted. The 2027 health FSA salary-reduction limit of $3,500 is a separate figure for a separate account with use-it-or-lose-it features; do not confuse it with the HSA cap. Revenue Procedure 2026-24 also confirms a newer boundary: a direct primary care service arrangement does not count as disqualifying health coverage for 2027 if aggregate monthly fees stay at or below $150 for one person or $300 for an arrangement covering more than one individual. The same procedure sets the excepted-benefit HRA maximum at $2,250 for plan years beginning in 2027 — again, a different account, not extra HSA room. If Medicaid coverage is part of your household picture, the  Medicaid work requirements from January 2027  change eligibility rules in the same month these limits take effect.
+
+ Pro-rating: part-year coverage, part-year limit
+
+ Eligibility is figured month by month, so part-year HDHP coverage means a part-year limit: one-twelfth of the annual cap for each eligible month. Six eligible months with self-only coverage gives a $2,250 limit; nine months with family coverage gives $6,750. The $1,000 catch-up at 55 or older is pro-rated the same way: six eligible months with self-only coverage at 55 or older gives ($4,500 + $1,000) × 6 ÷ 12 = $2,750. Changing between self-only and family coverage mid-year blends the two rates month by month, which is where payroll elections set in January quietly become wrong by July.
+
+  
+   Eligible months in 2027  Self-only limit  Family limit  Self-only at 55+ 
+ 
+ 
+  3 months  $1,125  $2,250  $1,375 
+
+  6 months  $2,250  $4,500  $2,750 
+
+  9 months  $3,375  $6,750  $4,125 
+
+  12 months  $4,500  $9,000  $5,500 
+
+ 
+  
+
+ Married couples get one family limit between them when either spouse has family coverage, and they can split it as they agree — but catch-ups are personal. If both spouses are 55 or older and both are eligible individuals, each can add $1,000 to their own HSA, taking the household total to $11,000; there is no joint HSA, so the second catch-up cannot go into the first spouse's account. Contributions for 2027 can be made until the unextended tax-filing deadline in April 2028 and must be designated for 2027 if made in early 2028, the same labelling discipline as the IRA overlap. Report HSA activity on Form 8889 even if only your employer contributed, and reconcile against Form 5498-SA from the trustee and the W-2 code W amount for employer contributions.
+
+ The last-month rule — and its testing period
+
+ One exception lets part-year eligibility produce a full-year limit. Under the last-month rule, if you are an eligible individual on 1 December 2027, you are treated as eligible for the entire year and can contribute the full $4,500 or $9,000. The catch is the testing period: you must remain an eligible individual from December 2027 through 31 December 2028. Fail that test for a reason other than death or disability, and the contributions that were only allowed because of the rule are included in your income, with a 10% additional tax on that amount.
+
+ Example: you start an HDHP job in November 2027, are eligible on 1 December, and contribute the full $4,500. If you leave the job in mid-2028 and lose HDHP coverage, the portion of the contribution beyond your month-by-month limit comes back as taxable income plus the 10% additional tax. The rule is valuable for people confident of keeping qualifying coverage, and expensive for people guessing. The same caution applies in reverse at retirement: the month Medicare enrolment begins, your contribution limit for that month and beyond is zero, which interacts with the  Medicare premiums for 2027  and the  Social Security COLA for 2027  in a first retirement-year budget.
+
+ Medicare, excess contributions and the 6% tax
+
+ Medicare is the hardest stop. Beginning with the first month you are enrolled in Medicare, your HSA contribution limit is zero — and that includes retroactive coverage. People who delay Medicare past 65 and later enrol can have Part A backdated up to six months; contributions made for those backdated months become excess contributions, with no exception for having acted in good faith. Anyone planning to work past 65 with an HDHP should stop HSA contributions well before applying for Social Security or Medicare, and take advice on the exact month, because the  Social Security earnings limit for 2027  and HSA eligibility end on different triggers.
+
+ Excess contributions generally attract a 6% excise tax for each year they remain, reported on Form 5329. An excess of $1,000 left uncorrected costs $60 a year until it is fixed. The clean fix is withdrawing the excess with attributable earnings by the tax-return due date, including extensions; employer-made excess amounts are also included in income. Prevention is cheaper: subtract employer seed money before setting your payroll election, revisit the election after any coverage or job change, and remember that a spouse's general-purpose FSA election in November can disqualify your HSA contributions for the following year. Unused HSA money, by contrast, rolls over year to year and stays yours when you change jobs — there is no use-it-or-lose-it deadline — and the account's tax treatment is why the contribution limit matters: contributions are deductible or pre-tax, growth is tax-free, and withdrawals for qualified medical expenses are tax-free. At a 22% marginal bracket under the  2027 tax brackets , a deductible $4,500 contribution is worth about $990 of federal income tax, and salary-reduction contributions through an employer plan can also avoid payroll tax, worth up to a further $344 at 7.65% — illustrative figures that depend on your bracket and wage level.
+
+ Confirmed vs not confirmed
+
+ Confirmed by the IRS in Revenue Procedure 2026-24: the $4,500 and $9,000 contribution limits, the $1,750 and $3,500 HDHP minimum deductibles, the $8,700 and $17,400 out-of-pocket maximums, the $150 and $300 direct primary care fee caps, and the $2,250 excepted-benefit HRA maximum. Confirmed in longstanding IRS guidance (Publication 969): the $1,000 catch-up at 55 or older, monthly pro-rating, the last-month rule and testing period, employer money counting toward the cap, and the 6% excess-contribution tax. Not settled by the announcement: whether your specific plan is HSA-qualified, whether other coverage in your household disqualifies you, your Medicare enrolment month, and the 2028 limits. Anyone quoting a 2028 HSA limit today is estimating.
+
+  This article is general information about published IRS figures, not tax, financial or health-coverage advice. Confirm your plan's HSA eligibility with your employer or insurer before contributing. 
+
+ Frequently asked questions
+
+ What is the HSA contribution limit for 2027?
+
+ $4,500 with self-only HDHP coverage and $9,000 with family coverage, up from $4,400 and $8,750 in 2026, per IRS Revenue Procedure 2026-24. The limit includes employer and family-member contributions, not just your own.
+
+ How much extra can I contribute at 55 or older?
+
+ An additional $1,000 to your own HSA, for $5,500 with self-only coverage. With family coverage, each eligible spouse aged 55 or older can add $1,000 to their own account, taking a couple's total to $11,000. The catch-up is pro-rated for part-year eligibility.
+
+ What deductible must my plan have to qualify in 2027?
+
+ At least $1,750 for self-only coverage or $3,500 for family coverage, with out-of-pocket expenses capped at $8,700 or $17,400. The plan must also be structured as a qualifying HDHP; a high deductible alone does not guarantee HSA eligibility.
+
+ What if I only have HDHP coverage for part of 2027?
+
+ Your limit is pro-rated at one-twelfth of the annual cap per eligible month — $2,250 for six months of self-only coverage. The last-month rule can allow the full limit if you are eligible on 1 December 2027, but you must then stay eligible through 31 December 2028.
+
+ Can I keep contributing to an HSA on Medicare?
+
+ No. From the first month of Medicare enrolment your contribution limit is zero, including months covered by retroactive Part A enrolment, which can be backdated up to six months. Excess contributions generally face a 6% excise tax per year until corrected.
+
+ References
+
+ 
+ Internal Revenue Service, Revenue Procedure 2026-24 (2027 HSA, HDHP, direct primary care and excepted-benefit HRA amounts).  irs.gov 
+
+ Internal Revenue Service, Publication 969, Health Savings Accounts and Other Tax-Favored Health Plans (eligibility, pro-rating, last-month rule, Medicare, excess contributions).  irs.gov 
+
+ Internal Revenue Service, Instructions for Form 8889, Health Savings Accounts.  irs.gov 
+
+ Internal Revenue Service, Information Letter 2016-0082 (retroactive Medicare coverage and HSA excess contributions).  irs.gov 
+
+ Internal Revenue Service, "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500", IR-2026-136, 12 November 2026.  irs.gov 
+
+ 
+
+  General information only, checked 20 December 2026 against IRS sources. Your own limit depends on your coverage months and other household coverage.
+
+
+---
+
 # Claude Free Plan Limits: The 5-Hour and Weekly Caps
 
 URL: https://blog.kluzar.com/claude-free-plan-limits/
