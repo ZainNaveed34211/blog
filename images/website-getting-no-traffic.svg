@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="t d">
+<title id="t">Why most websites get no traffic, in three measured numbers</title>
+<desc id="d">Bar chart: 96.55 percent of pages get zero Google traffic, about 97 percent of clicks land in the top 10 results, and 68 percent of US searches end without a click.</desc>
+<rect width="1200" height="750" fill="#f0fdfa"/>
+<rect x="0" y="0" width="1200" height="14" fill="#0f766e"/>
+<text x="80" y="110" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="700" fill="#0b1220">Zero traffic is the default</text>
+<text x="80" y="158" font-family="Inter, Arial, sans-serif" font-size="26" fill="#475569">Three measured numbers behind a quiet website</text>
+<g font-family="Inter, Arial, sans-serif">
+<text x="80" y="248" font-size="25" font-weight="600" fill="#0b1220">Pages getting zero Google traffic</text>
+<rect x="80" y="266" width="880" height="52" rx="10" fill="#e2e8f0"/>
+<rect x="80" y="266" width="850" height="52" rx="10" fill="#0f766e"/>
+<text x="975" y="304" font-size="34" font-weight="700" fill="#115e59">96.55%</text>
+<text x="80" y="392" font-size="25" font-weight="600" fill="#0b1220">Search clicks landing in the top 10 results</text>
+<rect x="80" y="410" width="880" height="52" rx="10" fill="#e2e8f0"/>
+<rect x="80" y="410" width="854" height="52" rx="10" fill="#14b8a6"/>
+<text x="975" y="448" font-size="34" font-weight="700" fill="#115e59">~97%</text>
+<text x="80" y="536" font-size="25" font-weight="600" fill="#0b1220">US searches ending with no click at all</text>
+<rect x="80" y="554" width="880" height="52" rx="10" fill="#e2e8f0"/>
+<rect x="80" y="554" width="598" height="52" rx="10" fill="#5eead4"/>
+<text x="975" y="592" font-size="34" font-weight="700" fill="#115e59">68.01%</text>
+</g>
+<text x="80" y="688" font-family="Inter, Arial, sans-serif" font-size="21" fill="#64748b">Sources: Ahrefs (Dec 2023; Oct 2025) · SparkToro / Similarweb (Jan–Apr 2026) · Kluzar Blog</text>
+</svg>

@@ -7,6 +7,197 @@ Author: Zain Naveed, founder of Kluzar. Author page: https://blog.kluzar.com/aut
 
 ---
 
+# Why Is My Website Not Getting Traffic? 5 Causes
+
+URL: https://blog.kluzar.com/website-getting-no-traffic/
+Category: Tech Tools
+Published: 2026-12-21
+Author: Zain Naveed
+
+Quick answer If you are asking why is my website not getting traffic, start here: zero traffic is the measured default, not a malfunction. Ahrefs found 96.55% of pages get no Google traffic at all. Your site is stuck at one of five gates — discovery, ranking, clicks, the map pack, or enquiries — and each gate has a different fix.
+
+ You type your business name into Google. There it is, first result, logo and all. Then you type what you actually sell, plus your town, and you are nowhere. The site has been live for months. The phone is not ringing any more than it did before you paid for it.
+
+ That gap — findable by name, invisible to strangers — is the most common traffic problem there is, and it is usually misdiagnosed. Owners rewrite pages, buy plugins, or pay for a redesign before anyone has checked which gate is actually closed. The checks below are free, they take an afternoon, and they start from your own numbers rather than from advice written for somebody else's website.
+
+ First, find your gate: the five-minute diagnosis
+
+ Open Google Search Console and look at the Performance report for the last 28 days. Google defines the four numbers plainly: clicks are visits from search results, impressions are how often your site appeared, CTR is clicks divided by impressions, and average position is the average spot of your topmost result ( Google Search Console Help ). One warning before you read anything into them: an impression counts when your link is on the results page a visitor loaded, whether or not they scrolled to it. It means "potentially seen", not seen ( Google Search Console Help ).
+
+ What Search Console shows What it usually means First check 
+
+ No impressions at all Google is not discovering or indexing your pages Correct property, sitemap submitted, key pages indexed 
+
+ Impressions only beyond position 10 A ranking problem: demand, intent or authority Do people search these words? What page type ranks? Who links to rivals? 
+
+ Good positions, few clicks A click problem, or searches ending with no click to anyone Split by device, then branded vs non-branded 
+
+ Demand exists, rivals get the calls The map pack is intercepting local searches Google Business Profile, categories, recent reviews 
+
+ Clicks arrive, enquiries do not Volume too small, calls uncounted, or a trust leak Divide enquiries by visits before redesigning anything 
+
+ Work down that table in order. Fixing a later gate while an earlier one is closed is the most expensive mistake in this whole subject, because the work looks busy and changes nothing.
+
+ The uncomfortable baseline: zero is normal
+
+ Ahrefs studied around 14 billion pages in its Content Explorer database and found 96.55% of them get zero traffic from Google, with a further 1.94% getting between one and ten visits a month. Only about 3.45% of pages get any meaningful search traffic ( Ahrefs, December 2023 ). Ahrefs is honest about the limits: the sample leans towards the quality side of the web, and traffic is estimated from a keyword database, so pages living off very obscure searches may be counted as zero. Neither caveat changes the direction. Publishing a page earns it a place in a very large queue, not an audience.
+
+ The queue is large because the web is. Netcraft's November 2026 survey received responses from 1,546,204,128 sites, of which about 235 million count as active sites by Netcraft's content-based definition — a figure derived from its active-sites table rather than printed as a headline total ( Netcraft, November 2026 ). Your service page is not competing with the three rivals you know by name. It is competing for attention inside that.
+
+ Even being shown is not being visited. Ahrefs analysed billions of Search Console clicks and impressions and found that in August 2025, 96.98% of US desktop clicks and 97.56% of mobile clicks landed in the top 10 results; everything beyond position 20 took roughly 1% combined ( Ahrefs, October 2025 ). "We rank on page two" sounds close. In traffic terms it is almost indistinguishable from not ranking. The same study found 28.93% of desktop impressions sat beyond position 30 while producing 0.7% of clicks, and Ahrefs suspects much of that deep-impression volume is bots and scrapers — so an impressions graph with no clicks does not prove real people are seeing you.
+
+ And a growing share of searches send nobody anywhere. SparkToro's analysis of Similarweb clickstream data found 68.01% of US Google searches ended without a click to any website in January to April 2026, up from 60.45% in its 2024 comparison, though the panel changed between years so the exact rise is approximate. Of 1,000 US searches, only about 231 clicks reached the open web ( Search Engine Land, June 2026 ). The panel covers desktop and mobile web, not the Google app, where zero-click is expected to be higher. None of this means traffic is impossible. It means traffic is the exception that has to be earned at each gate, which is exactly why diagnosing your gate beats copying someone else's fix.
+
+ Gate one: no impressions means Google cannot find you
+
+ If Search Console shows no impressions after a month, stop thinking about content quality. This is a discovery problem. Confirm you are looking at the correct property — the exact domain and protocol your site actually uses — then check that your sitemap is submitted and that your key service pages are indexed. Google is blunt that meeting its technical requirements does not guarantee it will crawl, index or serve a page ( Google Search Essentials ), so "the site is live" and "the site is in Google's index" are two different claims.
+
+ Then check the unglamorous blockers: a robots.txt rule accidentally disallowing the whole site, a noindex tag left over from development, or service pages that nothing on your own site links to. If you need to rebuild a clean robots file, our free robots.txt builder generates one you can review line by line, and our guide to what a robots.txt generator should and should not block explains the traps. For the full indexing walkthrough, start with why your website is not showing up on Google — that is gate one, step by step.
+
+ Gate two: page two is a ranking problem with three causes
+
+ Impressions at deep average positions mean Google knows you exist and is choosing other pages. Ahrefs' research reduces this, for indexed pages, to three root causes: no search demand, no backlinks, or a search-intent mismatch ( Ahrefs, December 2023 ). Test each one before spending anything.
+
+ Maybe nobody searches in your words
+
+ Search demand is a cliff, not a curve. In Ahrefs' US keyword database, just under 18,000 keywords get more than 100,000 searches a month, while 2.3 billion keywords — roughly 93% of the database — get fewer than 10 ( Ahrefs ). A local service's realistic queries live in the few-to-few-hundred band. That is not a defect in your business; it is where almost all queries live.
+
+ Two traps follow. First, the volume numbers owners check are estimates. Ahrefs compared Google Keyword Planner volumes against real Search Console impressions across 72,635 keywords and found Planner overstated the count for 91.45% of terms, while its own estimates were roughly accurate about 60% of the time — a vendor grading a rival and itself, in 2021, on mid-volume terms, so treat it as direction rather than gospel ( Ahrefs, November 2021 ). Planner also merges close variants, rounds into buckets, and its "competition" column counts advertisers bidding, not how hard ranking is. That column is the most misread number in local marketing.
+
+ Second, one page wins a topic, not a phrase. Ahrefs found the average page ranking first for a keyword also ranks in the top 10 for nearly 1,000 other relevant keywords, with a median around 400 ( Ahrefs ). Owners who check one exact phrase, see 90 searches, and abandon the topic are undercounting by design. Free checks that genuinely prove demand: type your service into Google logged out and watch autocomplete, which reflects real searches; look at which queries already earn you impressions in Search Console, remembering Google hides rare "anonymised queries" from the rows while still counting them in totals; and use Google Trends only to compare phrasings, since it shows relative popularity, never absolute volume.
+
+ Maybe Google wants a different kind of page
+
+ Search the query you want to win and look at what is actually ranking. If the top results are directories, marketplaces, map packs and guides, Google has decided that is what searchers want, and a service page of the wrong type will not rank even with more backlinks than the pages above it. Ahrefs' own example is stark: replacing a product landing page with a free tool that matched intent took one page from roughly 14,000 to roughly 200,000 monthly organic visits ( Ahrefs, December 2023 ). The fix is rarely "write more". It is "publish the kind of page this search rewards, then link it to the page that sells".
+
+ Maybe nobody vouches for you yet
+
+ Links still matter, and the honest numbers are more useful than the hype. Ahrefs' January 2025 study of the top 1,000,000 US keywords found referring domains correlated with ranking position at 0.255 — a weak correlation, because hundreds of signals are in play, and correlation is not causation. But for local queries the figure was 0.33, higher than the overall number, plausibly because local service pages look so similar that links become the differentiator showing which business is actually known ( Ahrefs, January 2025 ). Domain Rating, incidentally, is Ahrefs' own score, not a Google ranking factor; a seller quoting it as if Google reads it is selling a proxy as the thing itself.
+
+ Almost no page earns links at all. Ahrefs' 2020 study of about 1 billion pages found 66.31% had no backlinks and 26.29% had links from fewer than three websites — a dated measurement, but the shape has held in every sample since. That is good news for a business starting from zero: a handful of real links already puts you ahead of most of the web. The first ones come from relationships that already exist — chamber of commerce and trade association directories, suppliers who list stockists and installers, sponsorships of teams and events, local press covering something you actually did, and asking sites that already mention your name to link it.
+
+ Do not buy the shortcut. Google's spam policies define link spam by intent: buying or selling links primarily to manipulate rankings is a violation, while a genuine sponsorship link marked rel="sponsored" or rel="nofollow" is explicitly acceptable ( Google Search spam policies ). The honest framing is wasted money at best, since Google's systems aim to neutralise unnatural links, and a manual action at worst.
+
+ Before any of that, use the free lever: internal links. Google says every page you care about should be linked from at least one other page on your site, with descriptive anchor text and real clickable links rather than script-driven menus ( Google Search Central ). Controlled split tests by SearchPilot have shown internal-linking changes causing organic traffic gains — plus 25% in one grocery category test — though those are large sites and the percentages will not transfer to a ten-page business site. The direction and mechanism do: clearer paths for visitors and crawlers alike.
+
+ Gate three: ranking but not clicked
+
+ Impressions at good positions with few clicks hides three different problems, and the order you check them matters.
+
+ Split by device first. SE Ranking analysed Search Console data from 33,553 websites and found median position-one CTR fell 44%, from 15.9% in early 2025 to 9.0% in mid-2026 — but desktop collapsed 88% while mobile barely moved ( Search Engine Land, November 2026 ). A behaviour change does not spare mobile and annihilate desktop; a counting change does. Links inside an AI Overview are assigned the Overview's position, usually position one, even when the page's own listing sits far lower, so the position-one bucket fills with citation impressions that rarely earn clicks. There is a second ruler problem: Google's Search Console impressions reporting error ran from 13 May 2025 to 27 April 2026, so comparisons across that window partly compare two different measurements. A desktop-only CTR collapse points at AI counting. A fall on both devices at a stable position is a genuine click problem.
+
+ AI Overviews do remove real clicks, not just miscount them. A preregistered randomised experiment by Agarwal and Sen hid AI Overviews for half of roughly 1,065 US desktop users in early 2026; when an Overview showed, external organic clicks per search fell about 38% and zero-click searches rose from 54% to 72%. It is a working paper, not yet peer-reviewed, but randomisation makes it the only design here that isolates cause. Pew Research Center's browsing data from 900 US adults points the same way: with an AI summary present, users clicked a traditional result in 8% of visits versus 15% without ( Pew Research Center, July 2025 ). Google counters that total organic click volume is relatively stable year over year, without publishing numbers. Both can be true: totals held up by query growth and branded clicks while informational, non-branded clicks fall. Being cited inside the Overview is worth something, but it does not replace the click it displaces — our guide on how to show up in AI search results covers that side properly.
+
+ Then split branded from non-branded. Clicks from people searching your name are not discovery; they already knew you. Search Console's branded-queries filter now separates the two in one click. An owner whose traffic is mostly name searches does not have a traffic engine yet, whatever the total says.
+
+ Only then look at the audition you control: the title and snippet Google actually shows, which is often not the one in your CMS. Google says the title link helps people decide which result to click, and the snippet is generated mainly from page content, with your meta description used only when Google judges it better ( Google Search Central ). Rewrite studies suggest titles of 51 to 60 characters are rewritten least, while very long ones are almost always changed — dated samples, so treat them as orders of magnitude. The testable method: pick pages at positions 3 to 10 with real impressions and CTR clearly below same-position peers, change the title only, verify what Google displays, and compare at least 28 days either side. And fix titles to earn real clicks, not to signal the algorithm; manufactured clicks are exactly the noise Google says it filters.
+
+ Gate four: the map pack took the click before your site could
+
+ For local searches, the surface that intercepts demand is usually not AI. Whitespark manually ran 540 queries across three US cities and six industries in May 2025 and found local-intent queries showed a local pack 93% of the time and an AI Overview only 15%, while informational queries reversed it. Small, manual and dated — the durable part is the intent split. When someone searches a service plus a place, the map pack answers first, and the call or directions request never reaches any website.
+
+ That makes this a channel problem, not a content problem. Google states there is no way to request or pay for a better local ranking; local results rest mainly on relevance, distance and prominence, where prominence is based partly on how many websites link to the business and how many reviews it has ( Google Business Profile Help ). So complete the profile properly — category, services, photos, hours — and earn recent reviews. BrightLocal's 2026 consumer survey of 1,227 US consumers who had searched for a local business found 61% started on Google Search or Maps and 73% started on a phone. Self-reported and US-only, but the shape is clear: your website's job in local search is often to be the validation step after the profile and reviews, and it should be judged that way. Measure profile calls and direction requests alongside sessions, or you will keep calling a working channel a traffic failure.
+
+ Gate five: clicks arrive, enquiries do not
+
+ Before redesigning anything, do the division. Conversion benchmarks disagree because their denominators differ, but the range is consistent enough to use: an all-industry median around 2.35% of sessions, with vendor data putting qualified leads per session near 5% across industries. Using that 2.35% to 5% range as a worked example, not a promise:
+
+ Visits a month Enquiries a month at normal conversion 
+
+ 20 Roughly 0.5 to 1 
+
+ 100 Roughly 2 to 5 
+
+ 200 Roughly 5 to 10 
+
+ 500 Roughly 12 to 25 
+
+ A site with a trickle of traffic and no enquiries may be converting perfectly normally. The traffic is simply too small for enquiries to appear weekly, and no redesign fixes arithmetic.
+
+ Next, count the enquiries you are missing. Search Console counts clicks on Google's side; Analytics counts sessions only when its tag runs in the visitor's browser with consent, so the two numbers are not supposed to match — the signal is a sudden change in the gap, not the gap itself. The bigger blind spot is the phone. Ruler Analytics' benchmarks, from over 110 million sessions, found calls were 56.3% of legal conversions, 52.6% of professional services and 22.2% of construction and engineering. An owner counting only form submissions in a call-heavy trade is missing a fifth to over half of their enquiries and will diagnose a traffic problem that is actually a tracking problem.
+
+ If the rate really is low, the leaks are usually mundane. Reviews decide after the click, not just before it: BrightLocal's 2026 review survey of 1,002 US adults found 97% read reviews for local businesses, 68% will only use a business rated four stars or higher, and 47% will not use one with fewer than 20 reviews ( BrightLocal, February 2026 ). A site can win the visit and lose the enquiry to a thin, stale review profile checked in the next tab. Form friction compounds it: every extra field costs completions, so ask for name, contact and the job, and put tap-to-call beside the form — most local searches start on a phone, and a phone visitor's natural conversion is a call your form tracking never sees. Page speed belongs on the list too, checked with PageSpeed Insights field data rather than a lab score; the famous abandonment percentages are from 2016 and 2017, so trust the direction, not the decimals. Finally, check the query mix: informational visitors reading a guide rarely enquire on the same visit, while service-plus-place visitors do. A site whose clicks are mostly informational has a query-mix problem, not a broken contact page.
+
+ The fix order, starting Monday morning
+
+ Same day, free. Confirm the Search Console property and sitemap. Link every service page from somewhere a visitor can click. Put tap-to-call in the mobile header. Shorten the contact form. Read the title and snippet Google actually shows for your money queries. Claim and complete your Google Business Profile.
+
+ This week. Audit demand and intent for your five money queries: autocomplete, the page type ranking, and who links to the businesses above you. Ask recent happy customers for reviews. Turn unlinked mentions of your name into links. List the memberships, suppliers and sponsorships that could earn your first relationship links.
+
+ This month. Publish one citable page per real topic cluster, not per phrase, and link it to the service page it supports. Test titles on position 3 to 10 pages with impressions. Re-measure enquiries — calls plus forms plus profile actions — against the arithmetic, not sessions alone. If you would rather hand the whole diagnosis to someone, that is the work Kluzar does for businesses: a managed website, kept current, with the gates checked in order.
+
+ Never. Bought links, fake reviews, bought or bot traffic, or CTR manipulation. And never a redesign before the branch is identified — that is paying to repaint a house whose problem is the road.
+
+ When low traffic is not the problem
+
+ Sometimes the honest answer is that the site is doing its job. If work arrives by referral, repeat customers and the map pack, the website's function is validation: BrightLocal found 54% of consumers visit a business's website after positive reviews. Judge that site by whether a referred visitor can verify services, area, reviews and contact details in under a minute, not by organic sessions.
+
+ Small ponds also have small ceilings. A genuinely local, niche service may have total addressable demand of a few hundred searches a month across every phrasing. Winning most of it still looks like low traffic next to national benchmarks — and can still fill a diary, per the arithmetic above. Chasing volume outside your area or trade dilutes intent and produces visits that never enquire.
+
+ Be equally sceptical of published "expected traffic" benchmarks. Vendor pages quote first-year progressions with no named dataset, and other roundups contradict them by an order of magnitude. The measured base rates in this article are the honest expectation-setters: 96.55% of pages get zero Google traffic, roughly 93% of keywords get under 10 searches a month, and 68% of US searches end without a click. Against those numbers, a few hundred relevant monthly visits is not failure. It is a working site.
+
+ Frequently asked questions
+
+ Why is my website getting no traffic even though it is on Google?
+
+ Being indexed is the entry ticket, not the audience: 96.55% of pages get zero Google traffic in Ahrefs' study of around 14 billion pages. Traffic needs demand for the topic, a page type matching what searchers want, and enough authority to reach the top 10, where about 97% of clicks land. Use the five-gate table above to find which one is closed.
+
+ How much traffic should a new business website get?
+
+ There is no honest universal number. Most keywords get under 10 searches a month and 68% of US searches end without a click, so a few hundred relevant monthly visits can be a working site — at normal conversion rates that is roughly 5 to 25 enquiries a month. Judge by enquiries counted properly, calls included, not by sessions alone.
+
+ My impressions are up but clicks are flat. Is something broken?
+
+ Not necessarily. Impressions count "potentially seen", deep-position impressions are often bots, AI Overview citation links are assigned position one, and Search Console misreported impressions from 13 May 2025 to 27 April 2026. Split by device and by branded versus non-branded before changing anything.
+
+ Do backlinks still matter for a local business?
+
+ Yes, measurably more for local queries: Ahrefs found a 0.33 correlation for local searches versus 0.255 overall in January 2025, because local pages look alike and links show which business is known. Earn them from memberships, suppliers, sponsorships and mentions. Buying ranking links violates Google's written spam policy.
+
+ Should I pay someone who guarantees traffic?
+
+ No one can guarantee rankings or clicks on a surface where most searches end without a click. Bought links and bot traffic risk manual actions and poison your own measurements. Pay instead for identified-gate fixes with before-and-after enquiry counts.
+
+ How long until traffic comes?
+
+ Indexing and first impressions can arrive in weeks; meaningful non-branded clicks typically take months, and only for topics with real demand. Time alone fixes none of the five gates. Our guide on how long SEO takes sets out honest timelines by website age and competition.
+
+ Your website is probably not broken. It is standing at a closed gate, and now you know how to find which one. Open that gate first, measure enquiries rather than applause, and let the other four wait their turn.
+
+ References
+
+ Ahrefs — Search traffic study: 96.55% of pages get no traffic from Google (December 2023) 
+
+ Ahrefs — Almost all clicks happen in the top 10 results (October 2025) 
+
+ Ahrefs — Long-tail keywords and search demand distribution 
+
+ Ahrefs — Also-rank-for study: one page, hundreds of keywords 
+
+ Ahrefs — Keyword Planner vs Search Console search volume study (November 2021) 
+
+ Ahrefs — Links matter less, but still matter (January 2025) 
+
+ Search Engine Land — SparkToro zero-click searches 2026 study (June 2026) 
+
+ Search Engine Land — SE Ranking position-one CTR study (November 2026) 
+
+ Pew Research Center — Google users and AI summaries (July 2025) 
+
+ BrightLocal — Local Consumer Review Survey 2026 (February 2026) 
+
+ Netcraft — November 2026 Web Server Survey 
+
+ Google Search Console Help — Performance report metrics 
+
+ Google Search Central — Spam policies for Google web search 
+
+ Google Search Central — Crawlable links 
+
+ Google Business Profile Help — How local ranking works
+
+---
+
 # Subdomain Finder: Find Every Subdomain of a Domain
 
 URL: https://blog.kluzar.com/subdomain-finder/

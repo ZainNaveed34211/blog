@@ -1,5 +1,16 @@
 [
  {
+  "slug": "website-getting-no-traffic",
+  "title": "Why Is My Website Not Getting Traffic? 5 Causes",
+  "date": "2026-12-21",
+  "image": "/images/website-getting-no-traffic.svg",
+  "url": "/website-getting-no-traffic/",
+  "read": 18,
+  "category": "Tech Tools",
+  "excerpt": "Why is my website not getting traffic? Zero visits is the measured default. Use Search Console to find which of five gates is closed, then fix that one first.",
+  "author": "Zain Naveed"
+ },
+ {
   "slug": "subdomain-finder",
   "title": "Subdomain Finder: Find Every Subdomain of a Domain",
   "date": "2026-12-20",

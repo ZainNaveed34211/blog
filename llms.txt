@@ -36,8 +36,9 @@ AI assistants and search engines are welcome to crawl, index and cite this site.
 - [Jobs](https://blog.kluzar.com/category/jobs/): Latest Jobs articles.
 - [Energy & Solar](https://blog.kluzar.com/category/energy-solar/): Latest Energy & Solar articles.
 
-## Latest articles (19 December 2026)
+## Latest articles (21 December 2026)
 
+- [Why Is My Website Not Getting Traffic? 5 Causes](https://blog.kluzar.com/website-getting-no-traffic/): Why is my website not getting traffic? Zero visits is the measured default. Use Search Console to find which of five gates is closed, then fix that one first. (Tech Tools, 2026-12-21, by Zain Naveed)
 - [Claude Free Plan Limits: The 5-Hour and Weekly Caps](https://blog.kluzar.com/claude-free-plan-limits/): Claude free plan limits explained: a 5-hour session cap, a weekly cap, no published message count, Sonnet and Haiku models and 5 projects. Checked Dec 2026.
 - [Gemini Free Plan Limits: 5-Hour Reset and 32K Cap Guide](https://blog.kluzar.com/gemini-free-plan-limits/): Gemini free plan limits: standard compute allowance refreshing every 5 hours, a weekly cap, 32k context window and no video generation. Google's rules checked.
 - [NotebookLM Free Limits: 100 Notebooks, 50 Sources Each](https://blog.kluzar.com/notebooklm-free-limits/): NotebookLM free limits: 100 notebooks, 50 sources each, 500,000 words per source and a 5-hour usage refresh. Now called Gemini Notebook. Checked Dec 2026.
