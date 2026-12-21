@@ -1,5 +1,170 @@
 [
  {
+  "slug": "geek-squad-renewal-scam-email",
+  "title": "Geek Squad Renewal Scam Email: Were You Really Charged?",
+  "date": "2026-12-21",
+  "image": "/images/geek-squad-renewal-scam-email.webp",
+  "url": "/geek-squad-renewal-scam-email/",
+  "read": 10,
+  "category": "Cyber Security",
+  "excerpt": "Got a Geek Squad renewal scam email claiming a $399 charge? You were not billed. The FTC says the phone number is the trap. Check safely before you call anyone.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "paypal-invoice-scam",
+  "title": "PayPal Invoice Scam: That Bill Is Not a Real Charge",
+  "date": "2026-12-21",
+  "image": "/images/paypal-invoice-scam.webp",
+  "url": "/paypal-invoice-scam/",
+  "read": 10,
+  "category": "Cyber Security",
+  "excerpt": "A PayPal invoice scam bill for something you never bought is not a charge. PayPal says do not pay or call the number. Here is how to report it and stay safe.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "apple-id-locked-text-scam",
+  "title": "Apple ID Locked Text Scam: Never Tap That Unlock Link",
+  "date": "2026-12-21",
+  "image": "/images/apple-id-locked-text-scam.webp",
+  "url": "/apple-id-locked-text-scam/",
+  "read": 9,
+  "category": "Cyber Security",
+  "excerpt": "An Apple ID locked text with a link to unlock your account is a scam. Apple never asks for your password or codes. Check Settings yourself instead, safely.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "bank-fraud-alert-text-scam",
+  "title": "Bank Fraud Alert Text Scam: Why Replying NO Is the Trap",
+  "date": "2026-12-21",
+  "image": "/images/bank-fraud-alert-text-scam.webp",
+  "url": "/bank-fraud-alert-text-scam/",
+  "read": 10,
+  "category": "Cyber Security",
+  "excerpt": "A bank fraud alert text asking you to reply YES or NO can connect you to a fake fraud team. Never share codes or move money. Call the number on your card.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "dmv-text-scam-unpaid-ticket",
+  "title": "DMV Text Scam Unpaid Ticket: Is Your License at Risk?",
+  "date": "2026-12-21",
+  "image": "/images/dmv-text-scam-unpaid-ticket.webp",
+  "url": "/dmv-text-scam-unpaid-ticket/",
+  "read": 9,
+  "category": "Cyber Security",
+  "excerpt": "A DMV text scam about an unpaid ticket threatens your license and a 35% fee. The FTC says it is fake. Do not tap the link; check with your real DMV instead.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "suno-free-plan-limits",
+  "title": "Suno Free Plan Limits: 50 Credits, No Downloads Yet",
+  "date": "2026-12-21",
+  "image": "/images/suno-free-plan-limits.webp",
+  "url": "/suno-free-plan-limits/",
+  "read": 10,
+  "category": "Free AI",
+  "excerpt": "Suno free plan limits explained: 50 credits a day for about 10 songs, no monthly downloads, no commercial rights, and what Pro adds for $10 a month in 2026.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "leonardo-ai-free-tokens",
+  "title": "Leonardo AI Free Tokens: 150 a Day, and Who Owns Them",
+  "date": "2026-12-21",
+  "image": "/images/leonardo-ai-free-tokens.webp",
+  "url": "/leonardo-ai-free-tokens/",
+  "read": 11,
+  "category": "Free AI",
+  "excerpt": "Leonardo AI free tokens explained: 150 fast tokens a day that expire at reset, Auto model only, public creations, and the commercial license you still get.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "runway-free-plan-credits",
+  "title": "Runway Free Plan Credits: 125 Once, Then the Wall Hits",
+  "date": "2026-12-21",
+  "image": "/images/runway-free-plan-credits.webp",
+  "url": "/runway-free-plan-credits/",
+  "read": 10,
+  "category": "Free AI",
+  "excerpt": "Runway free plan credits explained: 125 credits once that never refill, a watermark on every free video, 5GB storage, and what Standard adds for $15 today.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "adobe-firefly-free-credits",
+  "title": "Adobe Firefly Free Credits: The Number Adobe Hides",
+  "date": "2026-12-21",
+  "image": "/images/adobe-firefly-free-credits.webp",
+  "url": "/adobe-firefly-free-credits/",
+  "read": 10,
+  "category": "Free AI",
+  "excerpt": "Adobe Firefly free credits explained: limited daily generations with no published number, one at a time, and what Standard adds for $9.99 a month in 2026.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "gamma-ai-free-credits",
+  "title": "Gamma AI Free Credits: 400 Once, and They Never Refill",
+  "date": "2026-12-21",
+  "image": "/images/gamma-ai-free-credits.webp",
+  "url": "/gamma-ai-free-credits/",
+  "read": 10,
+  "category": "Free AI",
+  "excerpt": "Gamma AI free credits explained: 400 credits at sign-up that never refresh, 10 slides per prompt, Gamma branding on exports, and what Plus adds for $12.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "social-security-wage-base-2027",
+  "title": "Social Security Wage Base 2027: $192,300 Tax Cap Guide",
+  "date": "2026-12-21",
+  "image": "/images/social-security-wage-base-2027.webp",
+  "url": "/social-security-wage-base-2027/",
+  "read": 11,
+  "category": "Money & 2027",
+  "excerpt": "Social Security wage base 2027 rises to $192,300, capping employee tax at $11,922.60. See paycheck examples, Medicare's extra 0.9% and the two-job refund rule.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "ssi-payment-amounts-2027",
+  "title": "SSI Payment Amounts 2027: $1,029 and $1,544 Maximums",
+  "date": "2026-12-21",
+  "image": "/images/ssi-payment-amounts-2027.webp",
+  "url": "/ssi-payment-amounts-2027/",
+  "read": 11,
+  "category": "Money & 2027",
+  "excerpt": "SSI payment amounts 2027 rise 3.6% to $1,029 for an individual and $1,544 for a couple. See countable income math, resource limits and the Dec. 31 payment date.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "va-disability-rates-2027",
+  "title": "VA Disability Rates 2027: Full 3.6% COLA Pay Chart",
+  "date": "2026-12-21",
+  "image": "/images/va-disability-rates-2027.webp",
+  "url": "/va-disability-rates-2027/",
+  "read": 9,
+  "category": "Money & 2027",
+  "excerpt": "VA disability rates 2027 rise 3.6% from Dec. 1, 2026: $186.92 at 10% to $4,080.37 at 100% alone. Full chart with spouse, child and parent amounts inside now.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "snap-maximum-allotment-2027",
+  "title": "SNAP Maximum Allotment 2027: $1,023 for a Family of 4",
+  "date": "2026-12-21",
+  "image": "/images/snap-maximum-allotment-2027.webp",
+  "url": "/snap-maximum-allotment-2027/",
+  "read": 10,
+  "category": "Money & 2027",
+  "excerpt": "SNAP maximum allotment 2027 is $306 for one person and $1,023 for four in the 48 states and DC. See income limits, deductions and worked benefit examples here.",
+  "author": "Zain Naveed"
+ },
+ {
+  "slug": "child-tax-credit-2027",
+  "title": "Child Tax Credit 2027: $2,300 and $1,800 Refundable",
+  "date": "2026-12-21",
+  "image": "/images/child-tax-credit-2027.webp",
+  "url": "/child-tax-credit-2027/",
+  "read": 11,
+  "category": "Money & 2027",
+  "excerpt": "Child tax credit 2027 rises to $2,300 per qualifying child, with $1,800 refundable. See income phaseouts, SSN rules, earned-income math and filing timing.",
+  "author": "Zain Naveed"
+ },
+ {
   "slug": "website-getting-no-traffic",
   "title": "Why Is My Website Not Getting Traffic? 5 Causes",
   "date": "2026-12-21",
@@ -413,7 +578,7 @@
   "image": "/images/federal-holidays-2027-long-weekends-pto.webp",
   "url": "/federal-holidays-2027-long-weekends-pto/",
   "read": 8,
-  "category": "Money 2027",
+  "category": "Money & 2027",
   "excerpt": "Federal holidays 2027: all 11 OPM dates with observed days, nine long weekends, PTO bridges for 10 days off, and bank, mail and stock-market closures explained.",
   "author": "Zain Naveed"
  },
@@ -468,7 +633,7 @@
   "image": "/images/minimum-wage-increase-2027-states-january-1.webp",
   "url": "/minimum-wage-increase-2027-states-january-1/",
   "read": 8,
-  "category": "Money 2027",
+  "category": "Money & 2027",
   "excerpt": "Minimum wage by state 2027: 16 states raise pay on January 1, from Michigan to $15.00 to Washington at $17.73. Full table, weekly gains and states not rising.",
   "author": "Zain Naveed"
  },
@@ -490,7 +655,7 @@
   "image": "/images/social-security-cola-2027-3-6-percent-january-check.webp",
   "url": "/social-security-cola-2027-3-6-percent-january-check/",
   "read": 9,
-  "category": "Money 2027",
+  "category": "Money & 2027",
   "excerpt": "Social Security COLA 2027 is 3.6%. See worked net-check examples after the $209.40 Part B premium, January payment dates, SSI amounts and scam warnings.",
   "author": "Zain Naveed"
  },
@@ -523,7 +688,7 @@
   "image": "/images/medicaid-work-requirements-january-2027-80-hours.webp",
   "url": "/medicaid-work-requirements-january-2027-80-hours/",
   "read": 8,
-  "category": "Money 2027",
+  "category": "Money & 2027",
   "excerpt": "Medicaid work requirements start 1 January 2027: 80 hours a month, who is exempt, how states differ, and the proof to keep so your coverage does not lapse.",
   "author": "Zain Naveed"
  },
@@ -622,7 +787,7 @@
   "image": "/images/government-shutdown-2026-what-happens-next.webp",
   "url": "/government-shutdown-2026-what-happens-next/",
   "read": 5,
-  "category": "Money 2027",
+  "category": "Money & 2027",
   "excerpt": "Is the US government shut down in December 2026? Funding runs to 19 March 2027. What a shutdown would stop, what keeps running, and the next deadline.",
   "author": "Zain Naveed"
  },

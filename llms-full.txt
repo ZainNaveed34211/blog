@@ -7,6 +7,1930 @@ Author: Zain Naveed, founder of Kluzar. Author page: https://blog.kluzar.com/aut
 
 ---
 
+# Geek Squad Renewal Scam Email: Were You Really Charged?
+
+URL: https://blog.kluzar.com/geek-squad-renewal-scam-email/
+Category: Cyber Security
+Published: 2026-12-21
+Author: Zain Naveed
+
+A Geek Squad renewal scam email claiming a charge of hundreds of dollars is fake, and your card was almost certainly not billed. The FTC describes this exact message: call within 24 hours to dispute a renewal you never agreed to. Do not call that number.
+
+ Picture the moment it lands. It is December, your inbox is full of real receipts, and between a shipping notice and a gift-card confirmation sits a tidy invoice: Geek Squad Total Tech Support, $399.99, auto-renewed, non-refundable after 24 hours. You do not remember buying it — but you also bought a laptop two years ago, and maybe something was bundled. That flicker of doubt, multiplied by a deadline, is what the sender is counting on. The question worth asking is not "how do I cancel?" but "why does cancelling require a phone call at all?"
+
+ This guide walks through what happens if you do call, how to prove in two minutes that no charge exists, and what to do if the call already happened. The short version never changes: the email steals nothing by itself. The conversation it starts is where the money goes.
+
+ What happens if you call the number?
+
+ The person who answers sounds like a billing department, because sounding like one is the job. They will confirm the charge is real, apologize for the confusion, and offer to process your refund right away. Then comes the turn the FTC warns about: to "process" the refund, they ask for remote access to your computer, or direct you to a spoofed website that looks real and tell you to enter your bank or card details.
+
+ Once they are inside your screen, the script splits. In one version, they install spyware, watch you log into online banking, steal the credentials and drain the account later. In the other, they fake a refund transaction, make it look as though they accidentally sent you too much — $3,999 instead of $399 — and insist you repay the difference immediately by gift card, wire transfer, bank transfer, cryptocurrency or payment app. The FTC lays out both endings in its guide to  spotting tech support scams , and neither ending involves Geek Squad at all.
+
+  
+   What you see  Real Best Buy / Geek Squad  Fake renewal email 
+ 
+ 
+  Sender address  An official bestbuy.com domain  A Gmail, Outlook or look-alike address behind a familiar display name 
+
+  The charge  Visible in your Best Buy account and on your card statement  Exists only inside the email; no matching transaction anywhere 
+
+  How you cancel  In your account, on your own schedule  By calling one phone number within 24 hours, or the charge becomes "non-refundable" 
+
+  Greeting  Your name, your plan, your renewal date  "Dear Customer" and a plan name you may never have bought 
+
+  Attachment  Receipts live in your account  A PDF or image invoice, hiding the phone number from spam filters 
+
+ 
+  
+
+ Notice that every row points the same way. A real company that charged you can show you the charge in places you control — your account, your statement. The fake invoice can only show you itself, which is why it works so hard to keep you inside the message: call this number, before this deadline, do not check anywhere else first. The same architecture drives the  home warranty final-notice letter  and the  unpaid toll text  — a familiar name, a problem, a deadline, and exactly one door they built for you.
+
+ Confirmed facts vs what is only reported
+
+  Confirmed:  the FTC has warned about fake Geek Squad renewal messages directly, describing the hundreds-of-dollars claim, the 24-hour call deadline, the remote-access request and the accidental-overpayment refund trick. The agency's standing advice, checked 21 December 2026, is unchanged: contact the company using a number you know is real, never the number in the message, and check your card or bank account for an unauthorized transaction — if there is none, the message was a scam. The FTC also notes scammers run the identical script under McAfee and Norton names, so the brand on the invoice matters less than the shape of the ask.
+
+  Reported, not confirmed:  the exact amounts in this month's wave. Current guides describe invoices from roughly $299 to $599, and those figures come from messages people have shared, not from any official count — the FTC does not publish a live tally of this week's invoice amounts, and neither does Best Buy. Treat any specific dollar figure, including the one in your inbox, as set dressing. What is documented is the mechanism, and the mechanism does not depend on whether the number is $349 or $549.
+
+ One more confirmed point protects people who feel embarrassed about nearly calling. December is when this works best, precisely because real renewal notices, order confirmations and refund emails are genuinely flooding inboxes. Falling for the costume in a busy month is not carelessness; it is the condition the scam was designed for. The defense is a habit, not vigilance: verify through a door you open yourself.
+
+ How do you prove the charge is fake in two minutes?
+
+ 
+  Open your bank or card app yourself  — not from any link in the email — and search recent and pending transactions for Best Buy or Geek Squad. No charge means no renewal, whatever the invoice says.
+
+  Type bestbuy.com into your browser  and sign in. A real Geek Squad or Total Tech plan appears under your memberships and subscriptions, with its real renewal date and price.
+
+  Expand the sender address.  Ignore the display name and logo; read the actual domain after the @. Anything that is not an official Best Buy domain ends the investigation.
+
+  Still unsure? Call Best Buy on the number published on its own website.  Ask whether you have a plan and whether it renewed. That call reaches the company; the number in the email reaches the scammer.
+
+  Report and delete.  Forward the email to Best Buy's abuse address if you can, report the impersonation at ReportFraud.ftc.gov, then delete it so nobody else in the household calls the number later.
+
+ 
+
+ While you are in checking mode, run the same two minutes over the other December look-alikes. A  USPS package-on-hold text  and a  fake job text message  both collapse the moment you verify through the real account instead of the message. Our rundown of  how to spot a scam text message  covers the four signs they all share.
+
+ What if you already called, clicked or paid?
+
+ Act today, and match the response to how far it went. Speed matters most where money or access changed hands.
+
+  
+   What happened  Do this first  Then 
+ 
+ 
+  You only read the email  Delete it; nothing was taken  Report at ReportFraud.ftc.gov if you have a minute 
+
+  You called but gave nothing  Hang up on callbacks; expect repeat attempts  Warn anyone who shares the inbox or computer 
+
+  You installed remote-access software  Disconnect from Wi-Fi or unplug the network cable immediately  Uninstall the app, run a security scan, change banking passwords from a clean device 
+
+  You entered bank or card details  Call your bank on the number on the back of the card; ask to block and reissue  Change the password anywhere you reused it, using a  strong unique password  per account 
+
+  You sent gift cards, a wire or crypto  Contact the gift-card company or your bank immediately and report fraud  File at ic3.gov and ReportFraud.ftc.gov; keep every receipt and code 
+
+ 
+  
+
+ Be blunt with your bank about how it happened, including the fake invoice and the overpayment story. This script is well documented, and the detail that feels most embarrassing — "they showed me a refund that was too big" — is the detail that identifies the fraud pattern for the person handling your dispute. If remote access was granted, assume anything typed on that computer since, including passwords, may have been seen; the  strong password guide  explains how to rebuild each login properly rather than tweaking the old one.
+
+ Then expect the sequel. People who called once are worth calling again, sometimes weeks later, sometimes wearing a different costume — a Norton renewal, a bank fraud team, even a fake recovery agent offering to retrieve what you lost. That last one has its own warning: the  IC3 recovery scam , where impersonators of the FBI's Internet Crime Complaint Center charge a second fee to "release" money that was never recovered.
+
+ Why does the Geek Squad name work so well?
+
+ Because millions of people have genuinely had a Geek Squad plan at some point, bundled with a laptop, a TV or a protection package they barely remember. The scammer does not need you to be a current subscriber. They need a half-memory — "didn't I have something like that?" — plus a plausible amount and a deadline. A charge for a service you are certain you never bought gets deleted; a charge for one you might have bought gets a phone call.
+
+ That is also why the amounts sit in the hundreds rather than the thousands. A $399 mistake is large enough to fight over and small enough to believe. And it is why the email so often arrives as a clean invoice or PDF with no links at all: there is nothing for a spam filter to flag, and nothing for you to hover over. The only interactive element is the phone number, and a phone call puts a trained voice between you and your better judgment.
+
+ The counter-habit generalizes. Any message whose only path forward is a phone number inside the message — renewal, refund, fraud alert, delivery problem — deserves the same response: stop, open the real account yourself, and let the absence of a charge settle it. Legitimate companies survive that check easily. It is the one test this entire category cannot pass.
+
+ Frequently asked questions
+
+ Was I actually charged if the email shows an invoice number?
+
+ Almost certainly not. An invoice number is just text the sender typed; it proves nothing. Check your bank or card app and your Best Buy account yourself — if no matching charge or plan appears, the FTC's position is that the message was a scam.
+
+ Is it safe to just delete a Geek Squad renewal email?
+
+ Yes, if you have not called the number, clicked links or opened attachments. Reading the email alone does not compromise your computer. Reporting it at ReportFraud.ftc.gov first helps build the pattern regulators act on, then delete it.
+
+ What if I really do have a Geek Squad plan?
+
+ Then it is listed in your Best Buy account with its true renewal date and price, and you manage or cancel it there. A real renewal never requires calling a number in an email within 24 hours to avoid a non-refundable charge.
+
+ They said they refunded me too much. Do I owe the difference?
+
+ No. The overpayment is staged — the FTC describes scammers faking a transaction to make it look like an accidental over-refund, then demanding repayment by gift card, wire or crypto. Hang up, and check your real balance in your bank app.
+
+ Why do these emails have no links to click?
+
+ Because the phone call is the payload. Removing links helps the message slip past spam filters and removes anything you could inspect. Callback phishing relies on you dialing a convincing voice, so the safest move is never to dial.
+
+ References
+
+ 
+ Federal Trade Commission —  How To Spot, Avoid, and Report Tech Support Scams  (fake invoice and renewal section, checked 21 Dec 2026)
+
+ Federal Trade Commission —  Never move your money to "protect it." That's a scam  (5 Mar 2024)
+
+ Federal Trade Commission —  New FTC Data Show Top Text Message Scams of 2024  (Apr 2025)
+
+
+---
+
+# PayPal Invoice Scam: That Bill Is Not a Real Charge
+
+URL: https://blog.kluzar.com/paypal-invoice-scam/
+Category: Cyber Security
+Published: 2026-12-21
+Author: Zain Naveed
+
+A PayPal invoice scam bill for something you never bought is not a charge, and no money leaves your account unless you pay it. PayPal warns scammers send such invoices with an alarmist note telling you to call a fake support number. Do not pay, and do not call.
+
+ The scene is engineered to feel different from ordinary phishing. The email has PayPal's real branding because, in many cases, PayPal's own system delivered it. The item might be bitcoin, a firearm accessory or an expensive gadget — something alarming enough that "I didn't buy this" turns instantly into "someone is using my account." A note in the invoice supplies the next step: call this number immediately to cancel the transaction. Every part of that urgency is doing a job, and the job is getting you on the phone before you think.
+
+ Here is the fact that breaks the spell: an invoice is a request, not a payment. Anyone with a PayPal account can send one to any email address. Until you approve and pay it, it has exactly as much power over your money as a stranger's handwritten bill slipped under your door. This guide explains the three forms the scam takes, how to check your real account safely, and how to report the invoice so PayPal can shut the sender down.
+
+ Why does a fake PayPal invoice look so real?
+
+ Because the delivery mechanism often is real. Scammers open their own PayPal accounts, sometimes under a business name chosen to look like a support department, and use the invoicing tool exactly as designed. PayPal sends the notification, so the sender address, logos and layout are genuine. What is fake is the claim inside: that you owe money, that a charge is pending, that a phone call can stop it.
+
+ PayPal's help page on  invoice and money request scams  separates the three versions clearly. First, an invoice or money request arrives through PayPal for something you never ordered. Second, the same invoice carries an alarmist note urging you to call a fake customer service number, hoping you will hand over personal or financial details by phone. Third, a look-alike email imitates PayPal without coming from PayPal at all. The defense is identical for all three, which is convenient: never pay, never call the number in the note, never open suspicious links.
+
+  
+   What landed in your inbox  What it actually is  Your move 
+ 
+ 
+  A real PayPal invoice for an item you never ordered  A payment request from a stranger's account; no charge has occurred  Do not pay. Report it inside your PayPal account 
+
+  An invoice with a note: "Call to cancel this charge"  Callback phishing; the number reaches a fake support line  Never call. PayPal says alarmist notes are the tell 
+
+  An email that looks like PayPal but is not in your account  A forged look-alike designed to harvest logins or card details  Forward to phishing@paypal.com, then delete 
+
+  An invoice asking you to pay a crypto wallet  A payment route with no reversal and no buyer protection  Refuse outright; PayPal warns against this specifically 
+
+  A money request from someone you do not recognize  The friendlier cousin of the invoice scam  Ignore and report; unexpected requests are a red flag 
+
+ 
+  
+
+ The phone call deserves a closer look, because it is where the real theft happens. The fake agent confirms your account was compromised, offers to reverse the charge, and asks for remote access to your computer or walks you through "securing" your money. From there the script merges with every other callback scam: a staged over-refund you must repay, a verification code you must read aloud, a transfer to a safe account. It is the same ending as the  home warranty letter  call and the fake renewal invoice — the costume changes, the destination does not.
+
+ Confirmed facts vs what nobody can confirm
+
+  Confirmed:  PayPal publishes the three scam forms above, instructs users never to pay suspicious invoices or call numbers in invoice notes, and warns never to send money to a cryptocurrency wallet named in an invoice or money request. PayPal also states it will never call you from its real support number to ask for personal or account information, and that suspicious emails should be forwarded to phishing@paypal.com and deleted. All of this was checked against PayPal's own help pages on 21 December 2026.
+
+  Reported, not confirmed:  how many of these invoices are circulating this month, and the exact amounts. Current guides describe bills commonly in the $300 to $800 range, chosen to sting without triggering disbelief, but those figures come from shared examples, not a PayPal or FTC tally. Likewise, nobody outside PayPal can tell you whether the account that invoiced you has been shut down yet. What you can confirm yourself, in under a minute, is the only fact that matters: whether any payment actually left your account.
+
+ That distinction — request versus charge — is the whole article in one line. Scammers blur it deliberately, writing notes that say "your account has been charged" or "this transaction will be processed within 24 hours." PayPal's system does not work that way. An invoice you ignore does not auto-pay, does not accrue late fees in your account, and does not become a debt. It sits there, inert, until it expires or you report it.
+
+ How do you check your account without falling for it?
+
+ 
+  Ignore everything inside the message.  No links, no phone number, no reply. The message is the trap; nothing in it is a tool.
+
+  Open PayPal yourself.  Use the app, or type paypal.com into your browser. PayPal's own advice is to always log in through the website or app to verify whether any action is needed.
+
+  Look at Activity.  Find the invoice or money request if it exists there. Confirm there is no matching payment you did not make. An unpaid request plus no outgoing payment means your money never moved.
+
+  Report it in the account.  Select the invoice or request and use the report option PayPal provides. Reporting is what gets sender accounts investigated and closed.
+
+  Forward and delete the email.  Send it to phishing@paypal.com, then delete it, so nobody else in the household acts on it later.
+
+ 
+
+ Run the same discipline over the rest of the December inbox. The  USPS package-on-hold text , the  unpaid toll text  and the  fake job text  all depend on you acting inside the message instead of checking the real account. Our guide to  spotting scam messages  names the four signs; the PayPal invoice simply wears the most convincing costume of the set.
+
+ What if you already called, clicked or paid?
+
+ Match the response to what left your hands, and start today. The earlier steps are about containment, not blame.
+
+  
+   What happened  Do this first  Then 
+ 
+ 
+  You paid the invoice  Open a dispute in PayPal's Resolution Center immediately and report the transaction as unauthorized or fraudulent  Also alert the bank or card issuer funding PayPal, and report at ReportFraud.ftc.gov 
+
+  You shared your PayPal password  Change it now from the real site or app, and turn on two-step verification  Change it everywhere you reused it, with a  strong unique password  per account 
+
+  You read out a verification code  Assume the account is compromised; change the password and review recent activity and linked devices  Remove anything you do not recognize and contact PayPal through the Help Center 
+
+  You installed remote-access software  Disconnect the device from the internet and uninstall the software  Run a security scan and change banking passwords from a clean device 
+
+  You sent crypto or gift cards  Report to the platform and your bank at once; speed is the only lever left  File at ic3.gov, and beware follow-up  recovery scams  promising to retrieve it for a fee 
+
+ 
+  
+
+ One caution about disputes: PayPal's Purchase Protection covers eligible goods-and-services payments where something went wrong, which is a different situation from being talked into paying a fraudulent invoice. File anyway, describe exactly how the alarmist note and phone call worked, and let PayPal classify it — but do not let anyone, including a helpful-sounding caller, promise the outcome. And if a second message arrives offering to recover the money for an upfront fee, you are looking at the sequel, not the solution.
+
+ How do you make the next one bounce off?
+
+ 
+  Turn on two-step verification  for PayPal, so a stolen password alone cannot open the account.
+
+  Use a password you use nowhere else.  The  strong password guide  shows how to generate and store one properly.
+
+  Know PayPal's real greeting.  Genuine PayPal emails address you by the full name on your account; generic greetings deserve suspicion, though the invoice scam can still arrive through real channels.
+
+  Agree the household rule:  nobody calls a number inside an unexpected bill, invoice or alert. Verification always starts from the app or a typed address.
+
+  Talk it over before acting.  The FTC's simplest advice — check with someone you trust — breaks the urgency these notes are built on.
+
+ 
+
+ None of this requires distrusting PayPal itself. The platform is being used as a delivery van by people who opened accounts for exactly that purpose, and PayPal's reporting tools exist because the company wants those accounts found. Your part is small and decisive: treat every unexpected invoice as a request you are free to refuse, because that is precisely what it is.
+
+ Frequently asked questions
+
+ Can a PayPal invoice charge me automatically if I ignore it?
+
+ No. An invoice or money request is a request for payment, not a charge. Money moves only if you approve and pay it. Ignoring a suspicious invoice does not create a debt, late fee or automatic payment in your account.
+
+ The email came from a real PayPal address. Is it still a scam?
+
+ It can be. Scammers hold their own PayPal accounts and send invoices through PayPal's system, so delivery and branding may be genuine while the claim is fake. Judge the contents: an item you never ordered plus a note telling you to call means scam.
+
+ How do I report a fake PayPal invoice?
+
+ Log in through the PayPal app or by typing paypal.com yourself, open Activity, select the invoice or money request and use the report option. Forward the email to phishing@paypal.com, then delete it. You can also report at ReportFraud.ftc.gov.
+
+ PayPal support called me about the invoice. Was that real?
+
+ Almost certainly not. PayPal states it will never call you from its support number to ask for personal or account information, and it tells users not to call numbers in invoice notes. Reach PayPal only through the Help Center in the app or website.
+
+ I paid the invoice. Can I get the money back?
+
+ Act immediately: dispute the transaction in PayPal's Resolution Center, alert the bank or card issuer behind your PayPal account, and report at ReportFraud.ftc.gov. Recovery depends on how the payment was funded and how fast you move, so do not wait.
+
+ References
+
+ 
+ PayPal —  What are invoice scams and money request scams on PayPal?  (checked 21 Dec 2026)
+
+ PayPal —  What are common scams and how do I spot them?  (checked 21 Dec 2026)
+
+ PayPal —  Personal Fraud Prevention: Tips to Stay Safe  (checked 21 Dec 2026)
+
+ Federal Trade Commission —  How To Spot, Avoid, and Report Tech Support Scams  (callback and over-refund script)
+
+
+---
+
+# Apple ID Locked Text Scam: Never Tap That Unlock Link
+
+URL: https://blog.kluzar.com/apple-id-locked-text-scam/
+Category: Cyber Security
+Published: 2026-12-21
+Author: Zain Naveed
+
+An Apple ID locked text scam message, claiming your account is locked and giving you a link to fix it, is phishing, not an Apple alert. Apple never asks you to log in to a website or share your password or codes. Do not tap the link.
+
+ The text arrives at the worst possible moment, which is any moment: your phone is your wallet, your photo archive and your house key, and the message claims all of it locks within 24 hours. The link contains the word "apple" somewhere in it. The page it opens has the right logo, the right fonts, the right grey background. Everything your eyes check says Apple. The one thing that is not Apple is the address bar, and by the time you are typing your password, nobody is reading the address bar.
+
+ This guide separates what Apple genuinely sends from what it never sends, shows the one-minute check on your own phone that proves whether anything is actually locked, and walks through recovery if you already tapped, signed in or shared a code. The rule underneath all of it fits in one sentence: never use the message to check the message.
+
+ What does Apple never send you?
+
+ Apple's support guidance on  recognizing social engineering and phishing  is unusually absolute, which makes it a gift for spotting fakes. Apple says to presume an unexpected message asking for personal information is a scam and contact the company directly instead. It says never share passwords or security codes, and never enter them into a webpage someone directs you to. And it states plainly that Apple never asks for your Apple Account password or verification codes to provide support.
+
+  
+   The message claims  What Apple actually does  Verdict 
+ 
+ 
+  "Your Apple ID is locked, verify within 24 hours" with a link  Real lockouts appear on your device when you try to sign in; recovery runs through iforgot.apple.com, typed by you  Scam 
+
+  "iCloud storage full, photos deleted today" with an upgrade link  Storage warnings appear in Settings on your device; payment details are updated only in Settings  Scam 
+
+  "Apple Support" asks you to reply with the 6-digit code  Apple never asks for verification codes to provide support  Scam 
+
+  A sign-in prompt appears that you did not trigger  Two-factor prompts appear when someone signs in — possibly someone else  Tap Don't Allow, then change your password 
+
+  An email receipt for a purchase you did not make  Genuine receipts include your current billing address; check purchase history in your account  Verify in account, never via the email link 
+
+ 
+  
+
+ Note the pattern in the middle column: real Apple communication happens inside surfaces you already control — Settings, your trusted devices, an address you type. Fake Apple communication always tries to move you somewhere new: a link, a reply, a phone number. That is the same skeleton as the  scam texts  we track across brands, and December makes it worse, because new phones and gift cards make Apple-flavored messages feel routine. The  USPS hold text  and the  toll text  exploit the same holiday blur.
+
+ Confirmed facts vs what is only reported
+
+  Confirmed:  Apple's published rules above, checked 21 December 2026, including where to report: screenshot suspicious texts to reportphishing@apple.com, forward suspicious email to the same address, and use Report Spam or Report Junk in Messages. Apple also confirms that real account lockouts exist — after too many wrong password attempts, your account can be locked for security reasons — but the alert appears on your device when you attempt to sign in, and the fix is resetting your password or starting recovery at iforgot.apple.com. The existence of real lockouts is precisely what the fake text impersonates.
+
+  Reported, not confirmed:  the volume of this month's wave and any specific loss figure attached to Apple-branded texts. The FTC's Data Spotlight found people reported $470 million in losses to text scams overall in 2024, more than five times the 2020 figure, and notes most fraud goes unreported — but that is all text scams combined, not this one. Any guide quoting an exact December 2026 Apple-text loss total is estimating. What is solid is the mechanism and Apple's own never-list.
+
+ One naming detail helps you read the text itself. Apple renamed Apple ID to Apple Account, and current Apple communication uses the new name, while scam texts freely use either. So the name alone proves nothing either way — a text saying "Apple Account suspended" is not more legitimate than one saying "Apple ID locked." Judge by what it asks you to do, never by how current its vocabulary sounds.
+
+ How do you check in 60 seconds without tapping anything?
+
+ 
+  Leave the text alone.  Do not tap the link, reply, or call any number in it. Replying confirms your number is live and responsive.
+
+  Open Settings and tap your name.  If your account loads normally and nothing asks you to sign in again, your account is not locked. That single screen settles the question the text raised.
+
+  Check Sign-In & Security  under your name for anything unfamiliar, and review the devices list for hardware you do not recognize.
+
+  Prefer the web? Type account.apple.com yourself.  Never arrive there through a message link; the typed address is the trustworthy one.
+
+  Report and delete.  Use Report Spam in Messages, screenshot the text to reportphishing@apple.com if you want Apple to see it, forward it to 7726 (SPAM) for your carrier, then delete.
+
+ 
+
+ If the check does surface a real problem — a device you do not recognize, a password that no longer works, a two-factor code you never requested — treat it as a possible compromise and move to the recovery steps below. Apple lists exactly those signs on its  compromised account page , and the sequence there starts with changing your password. Notice that even the genuine emergency never routes you through the text that alarmed you.
+
+ What if you already tapped, signed in or shared a code?
+
+  
+   What happened  Do this first  Then 
+ 
+ 
+  You tapped the link but entered nothing  Close the page; do not download anything it offers  Report and delete the text; watch for follow-up messages 
+
+  You entered your Apple Account password  Change it immediately in Settings or at account.apple.com, typed by you  Confirm two-factor authentication is on; review and remove unknown devices 
+
+  You shared a verification code  Change your password now; assume someone signed in as you  Check account details, email addresses and phone numbers for changes you did not make 
+
+  You entered card details  Call your card issuer on the number on the back of the card; ask to block and reissue  Review App Store purchase history for charges you do not recognize 
+
+  You cannot sign in at all  Start account recovery at iforgot.apple.com, typed by you  Expect a waiting period; beware anyone offering to speed it up for a fee 
+
+ 
+  
+
+ When you change the password, make the new one genuinely new. A tweaked version of the old password is guessable by whoever just harvested the original, and if you reused that password elsewhere, every one of those accounts needs its own replacement too. Generate each one with a  strong password generator  and store them in a password manager; our  strong password guide  walks through the setup. Apple also offers Security Keys for people who want protection beyond two-factor codes.
+
+ Finally, warn the people who would believe the same text. This scam targets anyone with an iPhone, which in most families includes someone who will tap first and ask later. A thirty-second conversation — "Apple never texts you a link to unlock anything; check Settings or call me" — is worth more than any filter. The same conversation covers the  fake job text  and every other message that manufactures a deadline.
+
+ Why does this text keep working?
+
+ Because it threatens the one account that feels like identity itself. A locked bank card is an inconvenience; a locked Apple Account sounds like losing every photo, message and purchase at once, and the 24-hour deadline converts that dread into speed. Speed is the vulnerability. Nobody who takes the sixty-second Settings check falls for this text, because the check always comes back clean — which is why the message works so hard to make sure you never take it.
+
+ The economics help the sender too. Texts cost almost nothing to send at scale, the fake sign-in page is a copy of a page Apple already designed, and a harvested Apple Account password is valuable far beyond one phone: it can unlock iCloud backups, payment methods and password-reset routes into other accounts. Even a tiny response rate pays. Your defense costs one habit: when a message claims an account emergency, go to the account, never to the message.
+
+ Frequently asked questions
+
+ Does Apple ever text you that your account is locked?
+
+ Not with a link to fix it. Apple says it never asks you to log in to a website or share your password, passcode or verification codes. Real lockout alerts appear on your device when you try to sign in, and recovery starts at iforgot.apple.com, typed by you.
+
+ How can I tell if my Apple Account is really locked?
+
+ Open Settings and tap your name. If your account loads normally, it is not locked. You can also type account.apple.com into your browser yourself. Never judge by the text — judge by the account surface you opened on your own.
+
+ I got a two-factor code I never requested. What does that mean?
+
+ It can mean someone else is trying to sign in to your account. Do not share the code with anyone, tap Don't Allow on any sign-in prompt you did not trigger, and change your Apple Account password from Settings as a precaution.
+
+ Where do I report an Apple phishing text?
+
+ Use Report Spam or Report Junk in Messages, screenshot the text and email it to reportphishing@apple.com, and forward it to 7726 (SPAM) so your carrier can block the sender. Then delete it and report at ReportFraud.ftc.gov if you wish.
+
+ Is "Apple Account" versus "Apple ID" a clue?
+
+ Not a reliable one. Apple renamed Apple ID to Apple Account, but scammers use both names freely. A current-sounding name proves nothing; what matters is whether the message asks you to tap a link, sign in, or share a code — Apple never does.
+
+ References
+
+ 
+ Apple Support —  Recognize and avoid social engineering schemes including phishing messages  (checked 21 Dec 2026)
+
+ Apple Support —  Identify legitimate emails from the App Store or iTunes Store  (checked 21 Dec 2026)
+
+ Apple Support —  If you think your Apple Account has been compromised  (checked 21 Dec 2026)
+
+ Federal Trade Commission —  Top Text Message Scams of 2024; losses hit $470 million  (Apr 2025)
+
+
+---
+
+# Bank Fraud Alert Text Scam: Why Replying NO Is the Trap
+
+URL: https://blog.kluzar.com/bank-fraud-alert-text-scam/
+Category: Cyber Security
+Published: 2026-12-21
+Author: Zain Naveed
+
+A bank fraud alert text scam asks about a large purchase you did not make: reply YES or NO, or call a number. The FTC ranks fake fraud alerts among 2024's top text scams — replying connects you to a fake fraud department. Do not reply.
+
+ It is the most reasonable-looking scam text ever written. No link to tap, no attachment, no spelling errors — just a calm question about a $1,249 electronics purchase, the kind of alert your real bank genuinely sends. Answering NO feels like the responsible move, the digital equivalent of shaking your head at a teller. But the reply is the product. It tells the sender your number is live, you bank where they guessed, and you are worried enough to engage. Within minutes, your phone rings, and a helpful fraud specialist is ready to walk you through securing your account — straight into their hands.
+
+ This guide explains how the call unfolds, why the sender number cannot save you, and the two rules that end every version of this scam. Both rules come from the FTC, both are absolute, and neither requires you to decide whether any particular text is real.
+
+ How does the fake fraud department call go?
+
+ The caller already knows your name and your bank — you confirmed both by replying. They describe an elaborate story: your identity is being used, multiple charges are queued, possibly an insider at the bank is involved, which conveniently explains why you must not visit a branch or tell the teller the truth. Then the requests begin, each one framed as protection.
+
+ First, a verification code. A real code genuinely arrives by text, because the scammer is logging into your account as you and the bank is challenging them. They ask you to read it back "to confirm your identity" or "to block the charge." The FTC's warning on this point could not be blunter: banks use these codes to prove you are really you, so sharing one lets the scammer prove they are you, and no caller — especially from a bank's fraud department — will ever ask for it. Second, the rescue: your money must move, right now, to a safe account, a new account they opened for you, or out by wire, payment app, gift card or crypto. The FTC's rule covers every variant: never move your money to protect it, because moving it is how you lose it.
+
+  
+   What the message or caller does  Real bank  Fake fraud alert 
+ 
+ 
+  Asks if you made a charge  Yes — genuine alerts do this, usually from a short code  Also yes; this alone proves nothing either way 
+
+  Sender number  A short code your bank publishes  Can be spoofed to match, or a random 10-digit number 
+
+  Asks you to read back a verification code  Never  Almost always — it is how they log in as you 
+
+  Tells you to move money to a safe account  Never  The entire point of the call 
+
+  Insists on secrecy from branch staff or family  Never  Standard script, to remove anyone who might interrupt 
+
+  Number to call  The one on your card or statement  A number inside the text that reaches the scammers 
+
+ 
+  
+
+ Read the table by columns and the lesson lands: the opening text is deliberately indistinguishable, because it copies a real thing. The scam reveals itself only in what it asks next. That is why "was that text real?" is the wrong question, and "what is it asking me to do?" is the right one. The same logic defeats the  scam texts  across every brand, from the  USPS hold message  to the  unpaid toll text .
+
+ Confirmed facts vs what is only reported
+
+  Confirmed:  the FTC's April 2025 Data Spotlight ranks fake fraud alerts third among the top text scams of 2024, describes the YES-or-NO reply connecting victims to a fake fraud department, and puts reported text-scam losses at $470 million for 2024 — more than five times the 2020 figure, with most fraud never reported. The FTC's March 2024 alert, checked 21 December 2026, states the two rules verbatim in substance: never move or transfer money to protect it, and never share a verification code with any caller. Banks themselves publish the short codes their alerts come from and warn those numbers can be faked.
+
+  Reported, not confirmed:  the exact purchase amounts and bank names in this month's messages, which come from examples people share rather than any official tally. December examples cluster around four-figure electronics and travel purchases, which fits holiday spending, but no regulator publishes a live feed of this week's texts. Treat the amount in your message as set dressing. The confirmed mechanism — reply, call, code, transfer — is what your response should be built on.
+
+ One honest complication: real banks really do send fraud alerts, and ignoring a genuine one can leave a fraudulent charge unchallenged for longer. The answer is not to engage with the text; it is to check through a channel you control. Open your bank's app yourself, or call the number on the back of your card. If the charge is real, the bank can see it and act. If it is not, you have lost nothing but two minutes — the cheapest insurance in this entire category.
+
+ What is the safe response, step by step?
+
+ 
+  Do not reply, tap or call from the message.  Not YES, not NO, not STOP. Every response confirms a live, worried target.
+
+  Open your bank's app yourself  and look for the charge. No matching transaction means the alert was fabricated.
+
+  Still unsure? Call the number on the back of your card  or on your statement — a fresh call you initiate, never a callback to the number that texted you. Ask whether the bank flagged anything.
+
+  If a "fraud department" calls you,  hang up and make that same card-number call. Caller ID can display your bank's real name and number; it proves nothing.
+
+  Report and delete.  Forward the text to 7726 (SPAM), use your messaging app's report option, and report at ReportFraud.ftc.gov.
+
+ 
+
+ Teach this one to relatives explicitly, because the script is built to isolate. The secrecy instruction — do not tell the teller, do not tell your family, an insider is involved — exists to remove the one person who would say "hang up." A household rule agreed in calm times ("we never move money because a caller said so, and we always call the number on the card") holds up in frightened ones. It also covers the  shoebox scam  and every other borrowed-authority call.
+
+ What if you already replied, shared a code or moved money?
+
+  
+   What happened  Do this first  Then 
+ 
+ 
+  You replied YES or NO, nothing more  Do not answer the follow-up call; block the number  Check your account in the app and report the text to 7726 
+
+  You shared a verification code  Call your bank on the card number immediately; assume someone logged in as you  Change your password from a clean device with a  strong unique password  and review recent activity 
+
+  You moved money to a "safe" account  Call your bank at once and report fraud; ask about a recall — minutes matter  File at ic3.gov and ReportFraud.ftc.gov; keep every record of the call 
+
+  You sent gift cards, crypto or cash  Contact the gift-card company or platform immediately and report fraud  Beware follow-up  recovery scams  charging a fee to retrieve it 
+
+  You gave your Social Security number  Start a recovery plan at IdentityTheft.gov  Consider free credit freezes with Equifax, Experian and TransUnion 
+
+ 
+  
+
+ Be direct with the bank about the full script, including anything you were told to say or hide. Banks see this pattern constantly, and the details that feel most embarrassing — reading out the code, lying to the teller as instructed — are the details that identify the fraud and support a recall attempt. Shame delays the call, and delay is the one thing that reliably makes the outcome worse. If the person affected is 60 or older, the Justice Department's National Elder Fraud Hotline at 833-372-8311 can help navigate the next steps.
+
+ Afterward, rebuild the logins the scammers touched. Any password shared, typed during a guided session, or reused from a compromised account should be replaced with a unique one; the  strong password guide  covers generating and storing them. Then expect a second approach under a new costume — people who engaged once are proven reachable, and the  fake job text  and delivery messages target the same phone.
+
+ Why does replying NO work so well for them?
+
+ Because it feels like the safe, decisive action. The message offers you a binary choice that mimics your bank's real process, and choosing feels like resolving. But from the sender's side, both answers are identical: a confirmed number, a confirmed bank, a person anxious about fraud and willing to follow instructions by text. The scammer does not need you to believe the charge is real. They need you to believe the conversation is real, and your reply starts it.
+
+ The economics are the same as every text scam: near-zero sending cost, a script refined over thousands of calls, and a payoff that can empty an account in one transfer. What has changed is the costume quality — no links, no typos, a question your bank truly asks. Defenses built on spotting fakes fail against a copy this clean. Defenses built on rules do not: never share a code, never move money to protect it, always verify through the number on your card. The text can be perfect and still lose.
+
+ Frequently asked questions
+
+ Can a real bank fraud alert text ask me to reply YES or NO?
+
+ Yes, genuine alerts can look exactly like that, which is why appearance cannot settle it. Do not reply either way; open your bank's app yourself or call the number on your card. If the charge is real, the bank will see it and act.
+
+ Why should I never read a verification code to a caller?
+
+ Because the code proves identity to your bank. The FTC warns that sharing it lets the scammer prove they are you, and that no caller — especially from a bank's fraud department — will ever ask for it. A code request identifies the call as fraud.
+
+ The caller ID showed my bank's real number. Was it my bank?
+
+ Not necessarily. Caller ID can be spoofed to display a bank's genuine name and number. Hang up and call the number on the back of your card yourself; a real fraud team will still be reachable that way, and a fake one will not.
+
+ Will my bank ever ask me to move money to a safe account?
+
+ No. The FTC's rule is absolute: never move or transfer money to protect it, because your money is fine where it is and moving it means losing it. Anyone who instructs such a transfer, however official they sound, is a scammer.
+
+ I already moved the money. Is it gone?
+
+ Call your bank immediately and report fraud, asking about a recall; speed genuinely matters, especially for wires and bank transfers. Then file at ic3.gov and ReportFraud.ftc.gov. Beware anyone who later offers to recover it for an upfront fee — that is a second scam.
+
+ References
+
+ 
+ Federal Trade Commission —  New FTC Data Show Top Text Message Scams of 2024  (Apr 2025; fake fraud alerts ranked third)
+
+ Federal Trade Commission —  Never move your money to "protect it." That's a scam  (5 Mar 2024, checked 21 Dec 2026)
+
+ Federal Trade Commission —  Data Spotlight: Top Text Scams of 2024  (Apr 2025)
+
+
+---
+
+# DMV Text Scam Unpaid Ticket: Is Your License at Risk?
+
+URL: https://blog.kluzar.com/dmv-text-scam-unpaid-ticket/
+Category: Cyber Security
+Published: 2026-12-21
+Author: Zain Naveed
+
+A DMV text scam about an unpaid ticket is exactly that: a scam. The Federal Trade Commission warns that texts pretending to be your state DMV, demanding payment for an "overdue traffic ticket" and threatening to suspend your license and registration, are a ploy to steal your money and personal information. Do not tap the link, and do not reply.
+
+ The message is dressed like a court document that learned to text. "Final notice." A legal-sounding code section. A deadline a day or two away. Then the penalties, stacked like charges on a rap sheet: report to the "DMV violation database," suspension of registration, license and driving privileges, an additional 35% service fee, prosecution, a tanked credit score. You do not remember any ticket — but you drove through three states at Thanksgiving, a camera might have caught you somewhere, and the cost of being wrong feels like losing the right to drive to work. That uncertainty is the product being sold.
+
+ This guide decodes the threat list against what the FTC and state agencies actually say, shows how to check for a real ticket in a way no scammer can intercept, and covers recovery if you already paid. The headline fact never changes: DMVs do not collect ticket payments by text.
+
+ What is the threat list really telling you?
+
+ Read the penalties as a confession. Each one is chosen to close an escape route: the database makes it sound recorded, the suspension makes it personal, the 35% fee makes delay expensive, prosecution makes it criminal, and the credit-score threat makes it permanent. Real ticket notices do the opposite — they identify the court, the citation number, the date, the location and the exact amount, because a real system expects you to verify and possibly contest it. The scam text withholds every verifiable detail and replaces it with consequences.
+
+  
+   What the text says  What officials say  What it reveals 
+ 
+ 
+  "Report to the DMV violation database"  The FTC quotes this phrase as part of a message it calls a scam; no agency describes such a database  Invented authority, meant to sound recorded and irreversible 
+
+  "License and registration suspended" by a near deadline  State agencies say they do not threaten suspension by text  A deadline measured in hours is a sales tactic, not due process 
+
+  "Additional 35% service fee"  The FTC lists the fee among the fake threats  Precision borrowed to make the total feel calculated and real 
+
+  "Prosecution and credit-score damage"  The FTC says these threats are part of the ploy  Escalation beyond any single ticket's actual consequences 
+
+  A link or QR code to pay  California DMV: it does not send text messages with links to make payments  The payment page is the harvest — card and identity details 
+
+ 
+  
+
+ The FTC's alert,  That text about an overdue traffic ticket is probably a scam , describes scammers pretending to be DMVs "from states all over the country" — the same script with the state name swapped. A newer variant arrives as an image of a formal traffic-hearing notice with a QR code, a state seal, a fake case number and a hearing date; the FTC's advice is identical: do not scan, and check with the court directly. Both versions are cousins of the  unpaid toll text , which pioneered the road-debt-by-text format.
+
+ Confirmed facts vs what is only reported
+
+  Confirmed:  the FTC published its overdue-ticket warning on 21 July 2025, quoting the violation-database, suspension, 35% fee, prosecution and credit-score threats, and advising people not to click or respond, to contact their DMV through a number or website they know is real, and to report and delete the text via 7726 (SPAM). State agencies have said the same on the record: California's DMV states it does not send texts with payment links and will not ask for payment or personal information by text; North Carolina's attorney general warned in May 2026 that state agencies will never text and demand payment; Florida, Maryland, Wisconsin, Idaho and others issued matching warnings through 2026. All checked 21 December 2026.
+
+  Reported, not confirmed:  the specific look-alike domains in this month's wave and how many drivers received the text. December 2026 reporting names rotating addresses that change every few days, which is itself the point — chasing individual domains is pointless when the format is the tell. No official body publishes a live count of these texts, and any exact figure attached to December should be treated as an estimate. What is documented, repeatedly and across states, is that the agencies being impersonated do not operate this way.
+
+ One nuance keeps the advice honest: some DMVs do send texts you signed up for, such as appointment or renewal reminders. The distinction is not "the DMV never texts." It is that no DMV texts you an unsolicited payment demand with a link and a suspension threat. A reminder you requested, pointing you to the official site you already know, is a different species from a final notice demanding card details by tonight.
+
+ How do you check for a real ticket safely?
+
+ 
+  Do not tap, scan or reply.  Not even STOP. The link leads to a look-alike payment page built to collect your card number and personal details.
+
+  Type your state DMV's address yourself.  Real state motor-vehicle sites end in .gov — read the part immediately before the first slash, because look-alikes bury the real domain deeper in the address.
+
+  Or call the DMV or the court  using a number from the official site or your license paperwork. Ask directly whether any citation is outstanding under your name.
+
+  Remember how real tickets arrive:  on paper, by mail, or in person, with a citation number, court and date you can verify and contest. A ticket you cannot look up through official channels is a ticket that does not exist.
+
+  Report and delete.  Forward the text to 7726 (SPAM), use Report Junk, report at ReportFraud.ftc.gov, then delete it.
+
+ 
+
+ Apply the same check to the rest of the road-themed inbox. The  USPS package text  and the  scam-text signs  guide cover the delivery and general versions, while the  fake job text  shows how quickly a plausible story becomes a payment request. In every case, the official channel you open yourself settles the question the message raised.
+
+ What if you already paid or entered your details?
+
+  
+   What happened  Do this first  Then 
+ 
+ 
+  You tapped the link but entered nothing  Close the page; download nothing it offers  Report to 7726 and delete the text; watch for follow-ups 
+
+  You entered card details or paid  Call your card issuer or bank on the number on the back of the card; report fraud and ask about reversal  Ask for a replacement card number; report at ReportFraud.ftc.gov 
+
+  You paid by Zelle, wire or payment app  Report to your bank or the app immediately and ask about reversal  File at ic3.gov; speed is the main lever you have 
+
+  You gave your license number or Social Security number  Start a recovery plan at IdentityTheft.gov  Consider free credit freezes; change reused passwords with a  strong unique password  per account 
+
+  Someone now offers to "clear" the ticket for a fee  Refuse; that is the sequel scam  Remember the  IC3 recovery scam  pattern — no agency charges to release or erase anything 
+
+ 
+  
+
+ Describe the text exactly when you talk to your bank, including the suspension threat and the 35% fee. This script is documented by the FTC and dozens of state agencies, and naming it helps the bank classify the charge as fraud rather than a disputed purchase. Keep a screenshot of the message before deleting it; the sender number, wording and link are evidence for the bank, the FTC report and, if identity details were shared, your recovery plan.
+
+ Why does this text work on careful drivers?
+
+ Because driving is the one licensed activity almost every adult does daily, under rules enforced by cameras they never see. A ticket you do not remember is genuinely possible in a way that, say, a debt you do not remember is not — and the scammers know it. Add a deadline, a suspension threat aimed at your livelihood, and a payment page that mimics a government site, and the careful person's instinct to "just check" gets routed through the one link that must never be tapped.
+
+ The defense is the same habit that defeats the whole text-scam family: the message never gets to be the verification channel. Real obligations survive independent checking; invented ones evaporate. Your license was never at risk from a text message, and the two minutes spent on your real DMV's .gov site will prove it every time.
+
+ Frequently asked questions
+
+ Does the DMV ever text you about an unpaid ticket?
+
+ Not to demand payment. The FTC and multiple state DMVs state that agencies do not send unsolicited texts with payment links or suspension threats. Some DMVs send appointment or renewal reminders you signed up for, which is a different thing entirely.
+
+ What is the "DMV violation database" in the text?
+
+ An invention. The FTC quotes the phrase as part of a message it identifies as a scam, and no DMV describes a database by that name. It exists to make the threat sound recorded and official; treat its presence as proof the text is fake.
+
+ How can I check whether I really have a ticket?
+
+ Type your state DMV's .gov address yourself, or call the DMV or court on a number from the official site or your paperwork, and ask whether any citation is outstanding. Never use the link, QR code or number inside the text.
+
+ I paid through the link. Can I get the money back?
+
+ Call your card issuer or bank immediately on the number on the back of the card, report fraud and ask about reversal and a replacement card. Report at ReportFraud.ftc.gov and keep a screenshot of the text as evidence. Speed improves the odds.
+
+ The text named my actual state. Does that make it real?
+
+ No. The FTC says scammers impersonate DMVs from states all over the country using the same script with the state name swapped. A correct state name is trivial to insert; what matters is the payment link and suspension threat, which real DMVs do not send.
+
+ References
+
+ 
+ Federal Trade Commission —  That text about an overdue traffic ticket is probably a scam  (21 Jul 2025, checked 21 Dec 2026)
+
+ Federal Trade Commission —  Yes, going to the DMV is the only way to avoid a REAL ID scam  (Jun 2025)
+
+ Federal Trade Commission —  New FTC Data Show Top Text Message Scams of 2024  (Apr 2025)
+
+
+---
+
+# Suno Free Plan Limits: 50 Credits, No Downloads Yet
+
+URL: https://blog.kluzar.com/suno-free-plan-limits/
+Category: Free AI
+Published: 2026-12-21
+Author: Zain Naveed
+
+The chorus finally lands, you reach for download, and Suno says no. Suno free plan limits give you 50 song credits a day, about 10 songs, but no monthly song downloads and no commercial rights — so the song you love most is the one you cannot take with you.
+
+ That moment is the whole free plan in miniature. Generating is cheap and daily; owning, downloading and earning are paid. Most people search for the credit number and stop there, then discover the harder limits only after they have made something they want to release. Read the three limits separately and the plan makes sense. Mix them up and it feels like a trap.
+
+ Every figure below comes from Suno's own  pricing page  and help center, checked on 21 December 2026. Where Suno does not publish a number — and it leaves a few unpublished — this page says so instead of guessing one for you.
+
+ What are the Suno free plan limits?
+
+     Feature  Free ($0)  Pro ($10/month, $8 billed yearly)  Premier ($30/month, $24 billed yearly) 
+  
+  Song credits  50 per day  2,500 per month  10,000 per month 
+
+  Songs that makes  About 10 a day  Up to about 500 a month  Up to about 2,000 a month 
+
+  Model  v6-mini, the free model  v6 and v6-wild  v6 and v6-wild, plus Suno Studio 
+
+  Song downloads  None per month; occasional trial downloads only  20 per month  60 per month 
+
+  Commercial rights  No — personal, non-commercial use only  Yes, for songs made while subscribed  Yes, for songs made while subscribed 
+
+  Who owns the songs  Suno  You, for songs made while subscribed  You, for songs made while subscribed 
+
+  Queue  Shared queue, up to 4 at once  Priority queue, up to 10 at once  Priority queue, up to 10 at once 
+
+  Audio uploads  Up to 8 minutes  Up to 30 minutes  Up to 30 minutes 
+
+  Add-on credits  Cannot buy  Can buy; top-ups do not expire  Can buy; top-ups do not expire 
+
+   
+ There is also a Platinum tier at $120 a month, or $100 billed yearly, with 15,000 song credits, 20,000 visual credits and 120 downloads a month. It changes nothing about the free question, so the table keeps to the three plans most people actually choose between. The pattern to notice is that credits scale by the thousand while downloads scale by the dozen. Suno is happy for you to generate. It rations what leaves the building.
+
+ How far do 50 credits a day really go?
+
+ Each generation makes two songs for 10 credits, so one song effectively costs 5 credits and 50 credits is five generations — about 10 songs a day. That is a genuinely usable daily allowance, not a teaser. You can test five different prompts, or five versions of one idea, every single day without paying anything.
+
+ The refill happens once a day on UTC time, and unused credits do not carry over. Use 10 credits today and tomorrow still starts at 50, not 90. That makes Suno Free a daily habit rather than a bank: it rewards showing up often and punishes saving up for one big weekend session, because there is nothing to save.
+
+ Free users also cannot buy add-on song credits to break through a good day. Top-up credits require an active subscription, even though purchased top-ups themselves do not expire. So on the day a prompt finally works and you want twenty more variations, the free plan offers exactly one route: wait for tomorrow, or subscribe.
+
+ Why can you make 10 songs but download none?
+
+ Because downloads became a separate, metered allowance in September 2026. The free plan includes no monthly song downloads at all. Accounts created before 3 September 2026 received up to 7 trial downloads; newer free accounts may occasionally receive trial downloads, and free users can buy individual downloads. Suno does not publish how often those occasional trial downloads arrive, so do not plan a release around one.
+
+ Trial downloads come with a string attached: they are not eligible for commercial use. Even the file you do manage to get out of a free account is a personal keepsake, not a product. That is the detail most quick guides skip, and it is the one that matters if your plan was to post the song anywhere money might follow.
+
+ Paid downloads are capped too, which surprises people who assume paying removes every ceiling. Pro includes 20 downloads a month and Premier 60, unused downloads do not roll over, and one song counts as one download whatever formats you take. Generate 500 songs on Pro if you like; only 20 of them leave each month inside the allowance.
+
+ Can you sell or monetize a free Suno song?
+
+ No. Songs made on the free plan are for personal, non-commercial use only, and Suno retains ownership of them. You can share a link and enjoy the song; you cannot put it on a monetized video, a streaming service, an ad or a client project. The pricing page states it in three words: no commercial rights.
+
+ The follow-up mistake is assuming a later subscription fixes earlier songs. It does not, at least not automatically. Commercial rights attach to songs made while you are subscribed to a paid plan, and Suno's help center warns that subscribing afterward does not reliably grant rights to songs created on Free. If a free song is the one you want to release, the safe route is to recreate it while subscribed, not to pay and hope the paperwork follows.
+
+ Your own lyrics are a separate case: words you wrote yourself remain yours on any plan. It is the generated recording and composition from the free tier that Suno owns. That split matters for songwriters using Suno as a demo machine — the lyric sheet is yours, the free recording of it is not a commercial master.
+
+ Compare that bargain with the other free tiers we have mapped.  ChatGPT's free plan limits  ration the best model,  Claude's free plan limits  ration total usage, and  Perplexity's free plan limits  ration deep searches to 3 a day. Suno is unusual because the ration that bites is not generation at all — it is ownership.
+
+ How do you stretch a free day without wasting it?
+
+ 
+  Write the prompt before you spend.  Five generations a day is plenty if each one is deliberate, and nothing if you burn three finding out what you meant. Draft lyrics and style notes first; a  text analyzer  helps you count and trim a lyric before it costs credits.
+
+  Change one variable at a time.  Two songs per generation already gives you a comparison. Changing genre, tempo and lyrics at once teaches you nothing about which change worked.
+
+  Use remix tools on keepers.  Extend, cover and speed adjustments are included on Free, so a promising 40 seconds can be developed inside the same daily allowance.
+
+  Upload your own audio.  Clips up to 8 minutes can be uploaded on Free, which is the fastest way to hear your own melody or voice note arranged as a full song.
+
+  Keep a shortlist, not a library.  With no monthly downloads, your free catalog lives inside Suno. Note the titles worth recreating if you ever subscribe, because those are the ones worth paying to own.
+
+ 
+ If your need is a chatbot rather than a song, our guide to a  free AI chatbot with no sign-up  covers the no-account options, and  NotebookLM's free limits  show a different trade: generous analysis, but only of sources you supply.
+
+ When is Pro worth $10 a month?
+
+ Pro costs $10 a month, or $8 a month billed yearly at $96, before tax. It buys 2,500 credits a month, the v6 and v6-wild models instead of v6-mini, 20 downloads a month, commercial rights for songs made while subscribed, stem separation, a priority queue of 10, uploads up to 30 minutes and the ability to buy top-up credits.
+
+ The decision rule is not how much you generate; it is whether anything needs to leave. If you make songs for your own listening and share links with friends, Free is not a trial — it is the right plan, and 10 songs a day is a lot of listening. The moment you want a file for a video, a release, a client or a store, Pro stops being an upgrade and becomes the product itself.
+
+ One warning before you subscribe for a single song: rights cover songs made while subscribed and downloaded within your allowance. Subscribing, downloading a back catalog of free songs and cancelling does not convert those free songs into commercial assets. Make the release versions during the paid month, download them inside the 20, and the rights in those songs stay yours after you cancel.
+
+ What changes for free Suno users in 2027?
+
+ Confirmed: Suno has published no 2027 end date for the free plan and no announced cut to the 50 daily credits. The pricing page checked for this guide still describes Free as a standing $0 plan beside Pro, Premier and Platinum. The last big change ran the other way — download limits arrived in September 2026 — which shows where Suno tightens when it tightens: output, not generation.
+
+ Expected, but not confirmed: expect the free model to keep trailing the paid models by one generation, and expect downloads to stay metered, because that meter is now the business model. Treat any headline promising unlimited free downloads in 2027 as speculation until Suno prints it on its own pricing page.
+
+ For the wider picture, see  Gemini's free plan limits  and  Microsoft Copilot free plan limits , where the cap is capacity rather than credits. Students should also check  Google AI Pro free for students  before paying for any assistant, and publishers will want  how to show up in AI search results  before releasing anything.
+
+ Frequently asked questions
+
+ How many songs can you make free on Suno each day?
+
+ About 10. The free plan refills to 50 song credits once a day on UTC time, and each generation makes two songs for 10 credits, so five generations fit in a day. Unused credits do not carry over, and free users cannot buy add-on credits, so 10 songs is a hard daily ceiling rather than an average.
+
+ Does Suno Free include downloads?
+
+ Not as a monthly allowance. The free plan lists no monthly song downloads. Accounts opened before 3 September 2026 received up to 7 trial downloads, newer free accounts may occasionally receive trial downloads, and individual downloads can be bought. Trial downloads are personal-use only and carry no commercial rights, whatever account they came from.
+
+ Who owns songs made on Suno's free plan?
+
+ Suno does. On the free tier Suno retains ownership of generated songs and allows personal, non-commercial use. On Pro, Premier and Platinum, songs made while subscribed are yours with commercial rights, and those rights remain after cancellation. Lyrics you wrote yourself stay yours on every plan, including Free.
+
+ What model do free Suno users get?
+
+ The free model, v6-mini. Paid plans unlock v6 and v6-wild, and Premier adds Suno Studio. Free still includes standard creation tools, remix options such as extend and cover, audio uploads up to 8 minutes and a shared queue of up to 4 generations at once, per Suno's pricing page checked on 21 December 2026.
+
+ What is the cheapest paid Suno plan?
+
+ Pro, at $10 a month or $8 a month billed yearly ($96). It includes 2,500 song credits a month, 20 song downloads a month, commercial rights for songs made while subscribed, stem separation and a priority queue. Premier is $30 a month and Platinum $120 a month at the same US list prices.
+
+ References
+
+ 
+  Suno pricing page  (checked 21 December 2026)
+
+  Suno Help Center — credits, downloads and commercial use  (checked 21 December 2026)
+
+
+---
+
+# Leonardo AI Free Tokens: 150 a Day, and Who Owns Them
+
+URL: https://blog.kluzar.com/leonardo-ai-free-tokens/
+Category: Free AI
+Published: 2026-12-21
+Author: Zain Naveed
+
+You spend the morning perfecting one image, queue a short video, and the balance hits zero before lunch. Leonardo AI free tokens are 150 fast tokens a day, resetting every 24 hours with no rollover — generous for images, gone in a blink once video enters the plan.
+
+ That split personality is the free plan. For still images, 150 daily tokens is one of the most generous free allowances in AI: enough to explore ideas every day, forever, without a card. For video, upscaling and heavy editing, the same 150 can disappear in a handful of clicks. Whether Free feels abundant or stingy depends entirely on which of those you came for.
+
+ Every figure below comes from Leonardo's own  pricing page , checked on 21 December 2026, including its ownership and token FAQs printed on that page. Where Leonardo does not publish a fixed cost — and token costs vary by model and size — this page says so instead of inventing a price list.
+
+ What do Leonardo AI free tokens include?
+
+     Feature  Free ($0)  Essential ($12/month)  Premium ($30/month) 
+  
+  Fast tokens  150 per day  8,500 per month  25,000 per month 
+
+  Unused tokens  Expire at the daily reset  Roll into a bank of up to 25,500  Roll into a bank of up to 75,000 
+
+  Model access  Auto only — Leonardo picks  80+ models  80+ models 
+
+  Creations access  Public  Private  Private 
+
+  Quality settings  Basic  Enhanced  Enhanced 
+
+  Personal collections  1  Unlimited  Unlimited 
+
+  Personal AI models  None  10  20 
+
+  Unlimited relaxed generation  No  No  Yes, on selected image models 
+
+  Who owns generations  Leonardo, licensed back to you  You  You 
+
+   
+ Ultimate sits above Premium at $60 a month with 60,000 monthly tokens, a 180,000 token bank and unlimited relaxed generation on selected image and video models. Prices exclude tax, and yearly billing lowers the paid tiers. Notice the shape of the table: Free is not a smaller version of Essential. It is a different rhythm — daily and expiring, where paid is monthly and bankable.
+
+ What do 150 tokens actually buy?
+
+ Tokens pay for almost everything: generating images and video, upscaling, background removal and other post-processing. Leonardo does not publish one flat price per image, because cost moves with the model, image size, number of images and reference images. The cost appears on the generate button before you commit, which is the number to trust — not any table on a blog, including this one.
+
+ The practical consequence is a wide range. Simple images at modest sizes cost very little, so a day of exploring stills can run to dozens of generations. Video models cost far more because they require much more GPU power, and Leonardo says so plainly on its pricing page. One ambitious clip can consume what a whole afternoon of images would have cost, which is why the balance seems to vanish the first time you try motion.
+
+ Budget backwards from the button. Decide the one generation that matters today, read its token cost before clicking, and spend the rest of the 150 on variations around it. People who generate first and check the balance later are the ones who meet the wall mid-project; the meter is visible the whole time, if you look at it.
+
+ Why can't you save free tokens for a big day?
+
+ Because they expire. Free tokens reset every 24 hours and unused tokens do not accumulate: spend 40 today and the other 110 are gone at the reset, and tomorrow starts again at 150. There is no token bank on Free, so a quiet week buys you nothing for a busy Friday.
+
+ Paid plans work the opposite way. Unused monthly tokens roll into a Rollover Bank capped at three months of allowance — 25,500 on Essential, 75,000 on Premium, 180,000 on Ultimate — and the bank is spent only after the month's tokens run out. That difference, more than the headline numbers, is what paying really buys: the ability to have an uneven month.
+
+ There is one bridge between the two worlds. Anyone can buy token top-up packs, Free included, and top-up tokens do not expire while your account is open and are used after your other tokens. So a free user facing one big job can buy tokens without subscribing — but note what that purchase does to ownership, below, before you treat it as a casual top-up.
+
+ What does Auto only, and public, really mean?
+
+ Free users cannot choose a named model. Model access is Auto only, meaning Leonardo picks the model for your generation, and the 80+ models on paid plans — Leonardo's own and third-party models together — stay locked. If your workflow depends on a specific model's look, consistency across a series, or a named video model, Free cannot promise it, because the choice is not yours to make.
+
+ Creations access on Free is listed as Public in the pricing table, while paid plans list Private. Public content can be seen and used by other users, can appear in search engines, and may be used to improve Leonardo's services, including training AI models. Leonardo's pricing FAQ also says every user, Free included, can switch on Private Mode before generating so other users cannot see the result and it will not be used for training without consent. Those two statements sit awkwardly together, so the safe habit is simple: check the Private Mode toggle before generating anything sensitive, and treat free generations as public until you have confirmed otherwise in your account.
+
+ Free also sets basic quality settings and one personal collection. None of that stops you making good work; it stops you organizing a large body of work, training personal models, or fine-tuning quality controls. Compare the philosophy with  Gemini's free plan limits , which ration advanced features, and  ChatGPT's free plan limits , which ration the flagship model. Leonardo rations control and privacy, and gives away volume.
+
+ Can you use free Leonardo images commercially?
+
+ Yes — and this is where Leonardo differs from most free tiers. If you make something using only free daily tokens without a paid subscription, Leonardo owns the generation, but you receive a perpetual, worldwide, royalty-free license to use, reproduce, modify and distribute it, including for commercial purposes. Commercial use is allowed on every plan, Free included, subject to Leonardo's terms and the law.
+
+ Ownership flips the moment paid tokens touch a generation. If a generation uses any paid tokens — subscription, top-up, promotional or referral — or you make it while holding an active paid subscription, you own it as between you and Leonardo. That makes a small top-up pack more significant than it looks: it is also the cheapest route from licensed-back images to owned images.
+
+ Two cautions belong beside that good news. A license is not exclusivity: because free creations are public by default in the plan table, other users may see and use public content too. And Leonardo states you are solely responsible for evaluating the legality of generated content before relying on it. For a client logo or a trademark-sensitive campaign, owned and private beats licensed and public, even when both are technically commercial.
+
+ That is a friendlier bargain than the music and chatbot tiers we have covered.  Claude's free plan limits  ration conversation volume,  Grok's free plan limits  publish no cap at all, and  Microsoft Copilot free plan limits  move with capacity. Leonardo at least prints its number: 150, every day, in the open.
+
+ How do you stretch 150 tokens across a day?
+
+ 
+  Spend on images first, video last.  Stills are cheap and teach you what the Auto model does with your prompt. One video generation can cost more than the whole image session that should have come before it.
+
+  Read the generate button.  The token cost is shown before you commit. If a variation costs more than the idea is worth, change size or settings instead of clicking and hoping.
+
+  Write the prompt fully before generating.  Vague prompts burn tokens on discovery. A  text analyzer  helps you trim a rambling prompt into subject, style, lighting and composition before it costs anything.
+
+  Use the daily rhythm.  Since tokens expire, a little generation most days beats a monthly binge. Keep a running list of ideas so no day's 150 goes unspent by accident.
+
+  Check Private Mode before sensitive work.  The plan table says public; the FAQ says a toggle exists. Verify it in your account before generating client or personal material.
+
+ 
+ For source-bound work instead of image generation,  NotebookLM's free limits  offer a different trade, and our  free AI chatbot with no sign-up  guide covers assistants that need no account at all.
+
+ When is Essential worth $12 a month?
+
+ Essential costs $12 a month before tax, less on yearly billing. It buys 8,500 fast tokens a month with a 25,500 rollover bank, access to 80+ named models, private creations, enhanced quality settings, unlimited collections and 10 personal AI models. In daily terms that is roughly 280 tokens a day if spread evenly — but the bank means you never have to spread evenly.
+
+ Pay when any one of three walls keeps hitting: you need a named model for a consistent look, you need generations private by plan rather than by toggle, or your work arrives in batches that daily expiring tokens cannot serve. Stay free when you generate images most days, Auto's choices please you, and public-by-default does not matter. Plenty of creators live happily on 150 a day; the plan is a standing offer, not a countdown.
+
+ Premium at $30 a month earns its price only when unlimited relaxed generation on selected image models matters — the mode that keeps creating after fast tokens run out, at lower priority. If you regularly exhaust Essential and wait for the reset, that is the signal. If you rarely finish a free day's 150, no paid tier will fix a problem you do not have.
+
+ What changes for free Leonardo users in 2027?
+
+ Confirmed: Leonardo has published no 2027 end date for the free plan and no announced change to the 150 daily tokens. The pricing page checked for this guide lists Free as a standing $0 tier beside Essential, Premium and Ultimate, with commercial use included. Nothing on that page puts a trial clock behind the daily allowance.
+
+ Expected, but not confirmed: the pressure point is video. As video models improve and cost more GPU time, a fixed 150 tokens buys less motion each year even if the number never changes. Watch the generate-button cost of the video you actually make; that, not the headline 150, is your real free allowance in 2027.
+
+ Students comparing free tiers should also see  Google AI Pro free for students  before paying anyone, and anyone publishing the images should read  how to show up in AI search results  and  Perplexity's free plan limits  to understand where cited answers send their traffic.
+
+ Frequently asked questions
+
+ How many free tokens does Leonardo AI give per day?
+
+ 150 fast tokens a day on the Free plan, per Leonardo's pricing page checked on 21 December 2026. They reset every 24 hours, unused tokens expire instead of accumulating, and there is no rollover bank on Free. Paid plans switch to monthly allowances — 8,500 tokens on Essential — with rollover banks capped at three months of tokens.
+
+ Do Leonardo free tokens roll over?
+
+ No. Free daily tokens expire at each reset, so a quiet day cannot fund a busy one. Rollover is a paid feature: unused monthly tokens move into a bank of up to 25,500 on Essential, 75,000 on Premium and 180,000 on Ultimate. Top-up tokens anyone can buy are the exception; they do not expire while the account stays open.
+
+ Can free users choose which Leonardo model generates?
+
+ No. Free model access is Auto only, so Leonardo selects the model, and the 80+ named models are a paid feature. Free also gets basic quality settings and one personal collection. If a consistent named-model look matters for a series or a client, that requirement alone justifies Essential at $12 a month before tax.
+
+ Who owns images made with free Leonardo tokens?
+
+ Leonardo does, but you receive a perpetual, worldwide, royalty-free license to use, reproduce, modify and distribute them, including commercially. Generations made with any paid tokens, or while subscribed, belong to you instead. Free creations are listed as public in the plan table, so check the Private Mode toggle before generating sensitive work.
+
+ What is the cheapest paid Leonardo plan?
+
+ Essential, at $12 a month before tax, with yearly billing lower. It includes 8,500 fast tokens a month, a 25,500 token rollover bank, 80+ models, private creations, enhanced quality settings and 10 personal AI models. Premium is $30 a month and Ultimate $60 a month at the same list prices.
+
+ References
+
+ 
+  Leonardo.Ai pricing page, including token, ownership and privacy FAQs  (checked 21 December 2026)
+
+
+---
+
+# Runway Free Plan Credits: 125 Once, Then the Wall Hits
+
+URL: https://blog.kluzar.com/runway-free-plan-credits/
+Category: Free AI
+Published: 2026-12-21
+Author: Zain Naveed
+
+Your second clip renders beautifully, watermark and all, and the balance reads 5. Runway free plan credits are 125 credits deposited once — they never expire, but they never refill either, and at 12 credits a second for Gen-4.5 that is about 10 seconds of flagship video, total.
+
+ That is the sentence every Runway beginner needs before the first generation, not after the second. The free plan is a demo with a fixed purse, not a monthly allowance. Spend it exploring and it teaches you a lot. Spend it assuming tomorrow brings more, and it teaches you one expensive lesson instead.
+
+ Every figure below comes from Runway's own  Free plan details  and  credits help pages , plus its pricing page, all checked on 21 December 2026. Where Runway does not publish a list — the exact free model selection is one — this page says so.
+
+ What do Runway free plan credits include?
+
+     Feature  Free ($0)  Standard ($15/month, $12 billed yearly)  Pro ($35/month, $28 billed yearly) 
+  
+  Credits  125, one time  625 per month  2,250 per month 
+
+  Credit refill  Never  Monthly, on billing date  Monthly, on billing date 
+
+  Unused credits  Do not expire  Expire on billing date  Expire on billing date 
+
+  Buy more credits  No  Yes, minimum 1,000  Yes, minimum 1,000 
+
+  Models  Limited set, changes over time  All AI image and video models  All AI image and video models 
+
+  Watermark  On every free video  None  None 
+
+  Asset storage  5GB  20GB  100GB 
+
+   
+ Max sits above Pro at $95 a month, or $76 billed yearly, with 9,500 credits a month and up to one month of rollover — the only individual tier where unused monthly credits survive. Read the free column again and notice what is missing: there is no per-month row because there is no month. Free is a single deposit, and everything else in this guide follows from that.
+
+ What do 125 credits actually buy?
+
+ Runway prices generation per second, and its own example is Gen-4.5 at 12 credits per second: a 5-second clip costs 60 credits and a 10-second clip costs 120. Against a 125-credit purse, that arithmetic is brutal. Two 5-second Gen-4.5 clips cost 120 and leave 5 credits — not enough for a third clip of any length on that model.
+
+ Cheaper models stretch the purse further, which is why the free model selection matters more than the credit count. A model at 5 credits a second turns 125 credits into 25 seconds of video; still images cost far less per generation than video, so the same purse buys a real image exploration session. Runway does not publish a fixed list of which models the free plan includes — it says the selection is limited, changes often, and to log in to see current availability. Any guide printing a definitive free model list is printing a snapshot.
+
+ The planning rule follows: decide your shots before you generate any of them. Write the prompt, choose the duration, check the credit cost, and only then click. On a monthly plan a wasted generation is a rounding error. On Free, one wasted 10-second clip is 96 percent of everything you will ever get.
+
+ Why does every free video carry a watermark?
+
+ Because Runway puts one there, on purpose, and says so in its help center: all videos generated on a Free plan feature a Runway watermark, and generating without one requires Standard or above. There is no setting, export trick or resolution choice that removes it inside the rules.
+
+ That single fact decides what free output is for. A watermarked clip can prove a concept to yourself, test whether a prompt works, or show a collaborator the direction of an idea. It cannot be the finished asset in a client video, an ad, or a monetized upload you want to look professional. Treat free generations as rehearsals and the watermark stops being an insult; treat them as deliverables and it ruins the one clip you loved.
+
+ It also means the honest free workflow is backwards from instinct. Do not spend 120 credits perfecting a final shot you cannot use clean. Spend small amounts learning how models respond to your prompts, keep notes on what worked, and save the serious generation for a paid month when the output is clean and the credits refill.
+
+ What happens when the 125 credits run out?
+
+ Nothing refills, and you cannot buy your way out inside the free plan. Credits cannot be purchased on Free; buying more requires Standard or above, where the minimum purchase is 1,000 credits and purchased credits do not expire. So the free account at zero is not a smaller plan — it is a viewer with 5GB of storage and an upgrade prompt.
+
+ One more quiet condition deserves daylight: the free credits are not guaranteed to every account. Runway states that if an account or network has been associated with fraudulent activity, the free credits will not be issued, and that user must subscribe to generate anything. If a brand-new free account shows no credits, that policy — not a bug you can argue with — is the documented explanation.
+
+ Compare the shape with other free tiers we have mapped.  Perplexity's free plan limits  refill daily,  Gemini's free plan limits  ration advanced features, and  ChatGPT's free plan limits  ration the flagship model. Runway is the only one of the group whose free allowance is spent once and gone, which makes it a trial in everything but name.
+
+ How do you spend 125 credits like they matter?
+
+ 
+  Start with images, not video.  Still generations cost a fraction of video seconds and teach you how Runway reads your prompts before the expensive meter starts.
+
+  Prefer 5-second clips.  At 12 credits a second, one 10-second Gen-4.5 clip nearly empties the purse. Two 5-second tests teach you twice as much for the same spend.
+
+  Write prompts offline first.  Draft and trim the exact wording before opening the generator; a  text analyzer  helps you cut a rambling prompt down to subject, motion, camera and light.
+
+  Change one variable per generation.  With perhaps two flagship clips total, each one must answer a question. Random variation is a paid-plan luxury.
+
+  Keep notes outside Runway.  The prompt that worked is worth more than the watermarked clip. Record model, duration, cost and result so a future paid month starts from knowledge, not memory.
+
+ 
+ If a no-account assistant is the real need, our  free AI chatbot with no sign-up  guide fits better, and  NotebookLM's free limits  suit source-bound research. For text and image work,  Claude's free plan limits  and  Microsoft Copilot free plan limits  refill in ways Runway Free never will.
+
+ When is Standard worth $15 a month?
+
+ Standard costs $15 a month, or $12 a month billed yearly. It buys 625 credits every month — about 52 seconds of Gen-4.5, or roughly ten 5-second clips — access to all AI image and video models, no watermark, 20GB of storage and the right to buy top-up credits. Unused monthly credits expire on the billing date, so Standard is a use-it-or-lose-it rhythm, unlike the free deposit that never expires.
+
+ Pay when you have a project with a deadline and shots you can list in advance. One focused paid month, with prompts written before you subscribe, beats three drifting months of generating whatever occurs to you. Pro at $35 a month, with 2,250 credits, suits weekly creators; Max at $95 suits daily generation and is the first tier with rollover. If you are still deciding whether AI video fits your work at all, the free 125 — spent carefully — is exactly enough to decide.
+
+ Before connecting accounts or reusing passwords anywhere, generate a fresh one with a  password generator . A Runway account holding paid credits and client assets is worth protecting properly, and the top-up balance never expires, which makes it a small wallet as well as a workspace.
+
+ What changes for Runway Free in 2027?
+
+ Confirmed: Runway has published no 2027 end date for the free plan and no announced increase to the 125 one-time credits. Its help pages checked for this guide still describe the same deposit, the same watermark and the same ban on free top-ups. The free model selection, by Runway's own wording, can change at any time — that is the one part of the deal explicitly not promised.
+
+ Expected, but not confirmed: as flagship models get more expensive per second, a fixed 125 credits buys fewer seconds each year even if the number never moves. The free plan's real value in 2027 will be set by the cheapest decent model in the free selection, not by the credit count. Check that selection in your account before planning around any guide, including this one.
+
+ Students should also check  Google AI Pro free for students  before paying for any AI tool, and anyone publishing video should read  how to show up in AI search results . For an assistant with no published cap at all, see  Grok's free plan limits .
+
+ Frequently asked questions
+
+ How many free credits does Runway give?
+
+ 125 credits, deposited once on the Free plan. They do not expire, but they do not renew or refresh once spent, and free users cannot buy more. At Gen-4.5's published rate of 12 credits per second, 125 credits is about 10 seconds of video — two 5-second clips with 5 credits left over.
+
+ Do Runway free credits refill every month?
+
+ No. The free deposit is one-time. Monthly credit allowances start at Standard, with 625 credits a month, then 2,250 on Pro and 9,500 on Max. Standard and Pro monthly credits expire on the billing date, Max allows up to one month of rollover, and purchased top-up credits do not expire.
+
+ Can you remove the watermark on Runway Free?
+
+ No. Runway states that all videos generated on a Free plan feature a Runway watermark, and generating without one requires the Standard plan or above. Free clips are best treated as concept tests and prompt rehearsals, not finished assets for client work, ads or monetized uploads.
+
+ Which models are included in Runway Free?
+
+ A limited set that changes over time. Runway does not publish a fixed free model list; it tells users to log in to see current availability, and any model showing an upgrade prompt is not currently included. Standard and above unlock all AI image and video models, per Runway's help pages checked on 21 December 2026.
+
+ What is the cheapest paid Runway plan?
+
+ Standard, at $15 a month or $12 a month billed yearly. It includes 625 credits a month, all models, no watermark, 20GB of storage and credit top-ups from a 1,000-credit minimum. Pro is $35 a month with 2,250 credits and Max $95 a month with 9,500 credits and one month of rollover.
+
+ References
+
+ 
+  Runway Help Center — Free plan details  (checked 21 December 2026)
+
+  Runway Help Center — How do credits work?  (checked 21 December 2026)
+
+  Runway pricing page  (checked 21 December 2026)
+
+
+---
+
+# Adobe Firefly Free Credits: The Number Adobe Hides
+
+URL: https://blog.kluzar.com/adobe-firefly-free-credits/
+Category: Free AI
+Published: 2026-12-21
+Author: Zain Naveed
+
+The image is almost right, you ask for one more variation, and Firefly tells you to come back tomorrow. Adobe Firefly free credits are not a number at all: free users get a limited number of daily generations, refreshed each day, and Adobe does not publish how many.
+
+ That missing number is the story. Search for it and you will find confident figures — 25 credits a month is the most repeated — carried over from older plan structures. Adobe's current plans page and credits FAQ, checked for this guide, print no free credit allowance. They print the word "Limited", a daily refresh, and a warning that the number, features and models are subject to change.
+
+ Every figure below comes from Adobe's own  Firefly plans page  and its  generative credits FAQ , checked on 21 December 2026. Where Adobe does not publish a number, this page says so instead of recycling an old one.
+
+ What are the Adobe Firefly free credits?
+
+     Feature  Firefly Free ($0)  Firefly Standard ($9.99/month)  Firefly Pro ($19.99/month) 
+  
+  Generative credits  Limited — no number published  2,000 per month  4,000 per month 
+
+  Refresh  Daily generations refresh each day  Monthly, on billing date; no rollover  Monthly, on billing date; no rollover 
+
+  Standard image generations  Inside the daily limit  Unlimited standard features  Unlimited standard features 
+
+  Five-second videos  Limited  Up to 20  Up to 40 
+
+  Concurrent generations  1  2  4 
+
+  Model access  Curated set, limited partner access  Broader model access  Broader, plus Express Premium and Photoshop web 
+
+  Credit add-ons  Subscribe to continue  Available, from 2,000 credits  Available, from 2,000 credits 
+
+   
+ Pro Plus sits above Pro at $49.99 a month with 10,000 credits, up to 100 five-second videos and 6 concurrent generations. Notice the asymmetry in the table: every paid cell is a number, and every free cell is an adjective. That is not this guide being coy. It is Adobe's own presentation, and planning around it means planning around an allowance that can move without an announcement.
+
+ Why is free daily when paid is monthly?
+
+ Because Adobe meters the two differently on purpose. Paid Firefly plans include a monthly allocation of generative credits that resets each billing cycle and does not roll over. Free users instead receive a limited number of free daily generations across all generative AI features, on a curated set of models, and those limits refresh each day so you can keep exploring.
+
+ The daily rhythm cuts both ways. You never wait a month for a reset, so a free account is useful every single day for testing prompts, styles and models. But you also cannot save a quiet week toward a busy deadline, and one generation at a time means no batching your way through a storyboard. Free Firefly is a daily tasting menu, not a pantry.
+
+ Adobe also reserves the right to move the goalposts in writing: the number of generations, features and models are subject to change. A curated model set today can be a different curated set next month. If a tutorial promises a specific free model or a specific daily count, it is describing the day it was written, not a contract you hold.
+
+ What does one generative credit actually buy?
+
+ On paid plans, credits are spent mainly on premium features, because standard generations are unlimited. Most standard features, like Generative Fill with Firefly models in Photoshop, would use 1 credit per generation if metered. Premium features cost more by design: Adobe's FAQ lists Firefly video at 20 credits per second at 540p, 50 at 720p and 100 at 1080p, translation at 5 credits per second, sound effects at 10 credits per generation, and newer image models at 10 to 20 credits per generation.
+
+ Run that arithmetic against Standard's 2,000 credits and the plan's shape appears. Two thousand credits is up to 400 images or 20 five-second videos in Adobe's own framing — but a single 5-second 1080p video at 100 credits a second costs 500 credits, a quarter of the month. Resolution is the silent budget line: the same clip at 540p costs 100 credits total. People who feel cheated by Firefly pricing usually generated at 1080p without doing this sum first.
+
+ Free users feel the same physics without the numbers. A daily allowance spent on video evaporates; spent on images, it lasts the day. Since Adobe does not publish the free count or a free per-feature price list, the only honest strategy is to spend free generations on the cheap end — images, vectors, fills — and treat free video as an occasional test, not a workflow.
+
+ Can you use free Firefly output commercially?
+
+ Adobe's FAQ draws the line by feature label, not by plan. For features without the beta label, you can use Firefly-generated outputs in commercial projects. For beta features, you can also use outputs commercially unless the product states otherwise, though beta outputs are not indemnified for eligible teams and enterprise customers. That wording covers free generations; Adobe does not print a separate personal-use-only rule for the free tier.
+
+ Two cautions still belong in bold. First, indemnification — Adobe standing behind you if output is challenged — is an eligible teams and enterprise feature, not something an individual free or Standard account carries. Second, partner models are premium features with their own terms; Adobe's commercial framing is strongest for its own Firefly models, and output from partner models deserves its own check before client use. Commercially allowed is not the same as commercially insured.
+
+ That is still a friendlier free bargain than most. Compare  ChatGPT's free plan limits ,  Claude's free plan limits  and  Gemini's free plan limits , where the free tier rations the model itself. Firefly rations the count and the queue, then lets the output work for a living.
+
+ How do you stretch a daily allowance you cannot see?
+
+ 
+  Spend free generations on images.  Video is the most expensive thing Firefly makes per second. Learn prompts and styles on stills, where a day's allowance goes furthest.
+
+  Write the prompt before you generate.  With an unpublished daily count, every vague prompt is a coin flip. A  text analyzer  helps you trim subject, style, lighting and composition into one deliberate prompt.
+
+  Queue nothing, plan everything.  One concurrent generation means free Firefly rewards a list made in advance: today's three images, in order, before you open the tab.
+
+  Note when the wall appears.  Adobe will not tell you the number, but your own log — date, feature, generations before the limit — reveals your practical allowance within a week.
+
+  Keep partner models for paid days.  Limited curated access on Free is for tasting. Work that depends on a specific partner model belongs on a plan where access is printed, not curated.
+
+ 
+ For a chatbot rather than a generator, our  free AI chatbot with no sign-up  guide fits better, and  NotebookLM's free limits  suit document work.  Perplexity's free plan limits  show the opposite transparency choice: 3 Pro Searches a day, printed in an official table.
+
+ When is Standard worth $9.99 a month?
+
+ Standard costs $9.99 a month and buys certainty: 2,000 generative credits a month, unlimited standard image and vector generations, up to 20 five-second videos, 2 concurrent generations and access to credit add-ons starting at 2,000 credits. Credits reset on your billing date and do not roll over, and Adobe will not charge for extra credits unless you choose to buy them.
+
+ Pay when the daily wall interrupts real work more than a couple of times a week, or when video at usable resolution enters the plan — remember, one 5-second 1080p clip is 500 credits, so Standard holds about four of those if you spend on nothing else. Pro at $19.99 doubles credits to 4,000 and adds Express Premium and Photoshop on web and mobile, which suits people already living in Adobe apps. Stay free when you generate a few images a day and tomorrow's refresh is soon enough.
+
+ One practical check before subscribing: look at what else you already pay Adobe for. Generative credits from multiple subscriptions aggregate into one balance usable across Firefly and Creative Cloud apps, so an existing plan may already hold credits you have not spent. Paying twice for the same pool is the most avoidable Firefly expense there is.
+
+ What changes for free Firefly users in 2027?
+
+ Confirmed: Adobe has published no 2027 end date for Firefly Free and no promised free credit number to plan around. The plans page checked for this guide still lists free daily generations beside Standard, Pro and Pro Plus, and the credits FAQ still reserves the right to change the number, features and models. The absence of a number is itself the confirmed position.
+
+ Expected, but not confirmed: expect the curated free model set to keep rotating toward newer models, because that rotation is how Adobe markets the paid tiers, and expect video to stay the expensive end of every allowance. If a specific free model matters to your work, screenshot the plan page when you rely on it; Adobe has told you in writing that it may change.
+
+ For the wider free-tier picture, see  Microsoft Copilot free plan limits , where the cap moves with capacity, and  Grok's free plan limits , where no cap is published at all. Students should check  Google AI Pro free for students , and publishers  how to show up in AI search results .
+
+ Frequently asked questions
+
+ How many free credits does Adobe Firefly give?
+
+ Adobe does not publish a number. Free users get a limited number of free daily generations across generative AI features, on a curated set of models, refreshed each day, with the number, features and models subject to change. Paid plans print exact monthly credits instead: 2,000 on Standard, 4,000 on Pro and 10,000 on Pro Plus.
+
+ Do Firefly free generations refresh?
+
+ Yes, daily. Adobe states the free limits refresh each day so you can continue to explore and create. Paid credits work differently: they renew monthly on your billing date and do not roll over, so unused paid credits are lost at reset while the free allowance simply returns tomorrow.
+
+ What does a Firefly credit buy on paid plans?
+
+ Most standard features would cost 1 credit per generation but are unlimited on paid Firefly plans, so credits go to premium features. Adobe lists video at 20 credits per second at 540p, 50 at 720p and 100 at 1080p, translation at 5 credits per second and sound effects at 10 credits per generation.
+
+ Can free Firefly images be used commercially?
+
+ Adobe's FAQ says outputs from features without the beta label can be used in commercial projects, and beta outputs can too unless stated otherwise, without a separate personal-use rule for Free. Indemnification is different: it belongs to eligible teams and enterprise plans, and partner-model output deserves its own terms check before client use.
+
+ What is the cheapest paid Firefly plan?
+
+ Standard, at $9.99 a month, with 2,000 generative credits a month, unlimited standard generations, up to 20 five-second videos and 2 concurrent generations. Pro is $19.99 with 4,000 credits and Pro Plus $49.99 with 10,000 credits at the US list prices checked on 21 December 2026.
+
+ References
+
+ 
+  Adobe Firefly plans page  (checked 21 December 2026)
+
+  Adobe Help — Generative credits FAQ  (checked 21 December 2026)
+
+
+---
+
+# Gamma AI Free Credits: 400 Once, and They Never Refill
+
+URL: https://blog.kluzar.com/gamma-ai-free-credits/
+Category: Free AI
+Published: 2026-12-21
+Author: Zain Naveed
+
+The pitch deck is due Friday, Gamma built the first one in minutes, and now the credit counter sits near zero. Gamma AI free credits are 400 credits at sign-up that never refresh — once they are spent, only referrals or a paid plan bring more.
+
+ That one-way design catches people who assume every free plan refills monthly. Gamma's does not. The 400 credits are a starter purse for learning the tool and making your first decks, and every AI action — generating slides, agent edits, new layouts, AI images — draws from the same purse. Editing by hand, mercifully, is free.
+
+ Every figure below comes from Gamma's own  pricing page  and its  credits help article , checked on 21 December 2026. Gamma does not publish a fixed price list per action, and where that leaves a gap, this page says so instead of guessing.
+
+ What do Gamma AI free credits include?
+
+     Feature  Free ($0, no card)  Plus ($12/month, $9 billed yearly)  Pro ($25/month, $18 billed yearly) 
+  
+  AI credits  400 at sign-up, never refresh  1,500 per month  4,000 per month 
+
+  Unused credits  Nothing to roll over  Roll over up to double, 3,000  Roll over up to double, 8,000 
+
+  Slides per prompt  Up to 10  Up to 100  Up to 100 
+
+  Gamma branding  On shared decks and exports  Removed  Removed, custom branding 
+
+  Exports  PDF, PPTX, PNG, Google Slides  Included  Included 
+
+  Buy more credits  No — referrals only  Yes  Yes 
+
+  Referral credits  200 per friend, hold up to 2,000  —  — 
+
+   
+ Ultra sits above Pro at $100 a month, or $90 billed yearly, with 20,000 credits a month. Prices are US list prices before tax. Read the free column as a shape, not a smaller Plus: a fixed purse, a 10-slide ceiling per prompt, and Gamma's name on what you export. Each of those three limits bites at a different moment, and the credit purse is usually the first.
+
+ How far do 400 credits actually go?
+
+ Gamma meters AI generation per slide and per image, and other AI actions — agent edits, adding cards with AI, trying new layouts — also use credits. The exact cost varies with the action, the model and the length of the generation, and Gamma does not publish a complete per-action price list in its help article. Image generation shows its credit cost before you generate; slide generation is harder to price in advance.
+
+ In practice, 400 credits is a few short decks, not a month of presentation work. A 10-slide deck with AI images costs materially more than a text-only one, and every round of "make it punchier" through the agent draws from the same purse. The failure mode is familiar: the first deck is free and delightful, the revisions eat the balance, and the deck you actually needed arrives after the credits leave.
+
+ Two protections soften the meter. Gamma does not charge credits when an AI action fails, shows an error or stops to ask a clarifying question. And everything you do by hand — typing, moving cards, choosing themes and fonts — costs nothing. The purse only drains when the AI makes or changes something, which makes manual editing the free plan's best friend.
+
+ Why don't free credits come back?
+
+ Because Gamma designed Free as the trial, not as a tier. Its help center states it without decoration: on the Free plan, all AI actions use credits, and credits do not refresh. Once the initial 400 are used, you must earn more through referrals or upgrade. There is no monthly reset to wait for, and no credit purchase available to free users — buying extra credits is a paid-plan feature.
+
+ Referrals are the one free refill. Each friend who signs up with your link earns 200 credits, a free account can hold up to 2,000 credits at once, and as you spend, you can keep earning — Gamma puts no limit on how much you can earn overall. That makes a well-shared link worth half your starting purse per friend, which is generous if your audience actually needs decks and useless if it does not.
+
+ Paid credits behave like a normal allowance: they refresh monthly on your billing date rather than the 1st, and unused plan credits roll over up to double the plan size. The contrast is the point. Free teaches you the tool once; paid is where a recurring presentation habit lives.
+
+ What else does Free hold back?
+
+ Two limits outlast the credits. A single prompt can build up to 10 slides on Free, against up to 100 on Plus and above — enough for a pitch outline, tight for a full board deck, though you can add slides by hand afterward without spending credits. And free decks carry Gamma branding on shared links and exports, including the PDF and PowerPoint files you send a client.
+
+ Exports themselves are genuinely included: PDF, PPTX, PNG and Google Slides all work on Free, which is more generous than tools that lock the file behind payment. Imports from PDF and PPTX are included too, so an existing deck can be brought in and restyled. The badge is the price of the file, not the file itself.
+
+ Judge that badge by audience. For an internal draft, a class project or a first client conversation, "Made with Gamma" costs you nothing. For a paid deliverable, a fundraising deck or anything with your own brand on the cover, it announces that the presentation was made on a free plan. Compare the trade with  ChatGPT's free plan limits  and  Claude's free plan limits , where output carries no badge but the model or volume is rationed instead.
+
+ How do you stretch 400 credits across real work?
+
+ 
+  Outline before you generate.  A prompt that already knows its 10 slides wastes no credits on structure discovery. Draft the outline first; a  text analyzer  helps you trim each slide's text before Gamma charges you to lay it out.
+
+  Edit by hand, not by agent.  Typing, moving cards and changing themes are free. Reserve agent edits for changes you genuinely cannot make yourself.
+
+  Be stingy with AI images.  Images are metered per generation and premium models cost more. One strong image per deck beats ten decorative ones, in credits and in design.
+
+  Generate once, duplicate after.  A good deck duplicated and edited by hand costs no credits. Regenerating from scratch for every audience is how the purse dies.
+
+  Share the referral link where decks are needed.  Two hundred credits per sign-up, up to 2,000 held at once, is the only free refill Gamma offers — spend it on people who will actually use the tool.
+
+ 
+ For research feeding the deck,  Perplexity's free plan limits  give cited answers with 3 Pro Searches a day, and  NotebookLM's free limits  suit analyzing your own sources. Our  free AI chatbot with no sign-up  guide covers drafting help that needs no account.
+
+ When is Plus worth $12 a month?
+
+ Plus costs $12 a month, or $9 a month billed yearly. It buys 1,500 credits every month with rollover up to 3,000, up to 100 slides per prompt, removal of Gamma branding, advanced image models and the ability to buy extra credits. That combination — refill, length and no badge — is exactly the three walls Free builds, removed in one step.
+
+ Pay when decks are recurring work: client presentations, weekly reports, a job hunt with tailored decks, or any export that carries your name. Pro at $25 a month adds 4,000 credits, premium image models, custom branding, detailed analytics and custom domains, which suits people publishing Gamma sites as well as decks. Stay free when you make a deck a few times a year; 400 credits plus a referral or two covers that honestly, badge and all.
+
+ One timing trick is worth knowing. Because free credits never refresh, there is no penalty for spending them slowly while you learn, and no benefit to hoarding them for a perfect project. Use the purse to find out whether Gamma's style suits your material. If it does, the paid decision makes itself; if it does not, you have spent nothing but an afternoon.
+
+ What changes for Gamma Free in 2027?
+
+ Confirmed: Gamma has published no 2027 end date for the free plan and no announced change to the 400 sign-up credits. Its pricing page checked for this guide still lists Free at $0 with no credit card beside Plus, Pro and Ultra, and the credits help article, updated in December 2026, still states that free credits do not refresh.
+
+ Expected, but not confirmed: expect the purse to stay one-time, because it is the trial mechanism, and expect credit costs per action to keep shifting as models change — Gamma already warns that consumption rates are subject to change. The number to watch in 2027 is not the 400; it is what a 10-slide deck with images costs against it.
+
+ For the wider picture, see  Gemini's free plan limits  and  Microsoft Copilot free plan limits . Students should check  Google AI Pro free for students  before paying anyone, and anyone publishing decks should read  how to show up in AI search results  and  Grok's free plan limits .
+
+ Frequently asked questions
+
+ How many free credits does Gamma give?
+
+ 400 credits at sign-up on the Free plan, with no credit card required. They are spent by AI actions such as generating slides and images, agent edits and new layouts, metered per slide and per image. Editing by hand costs nothing, and failed AI actions or clarifying questions are not charged.
+
+ Do Gamma free credits refresh every month?
+
+ No. Gamma's help center states that on the Free plan credits do not refresh; once the initial 400 are used, you earn more through referrals or upgrade. Paid plan credits refresh monthly on the billing date and roll over up to double the plan size, which is the rhythm Free deliberately does not have.
+
+ How do you get more Gamma credits without paying?
+
+ Referrals. Each friend who signs up with your link earns 200 credits, a free account can hold up to 2,000 credits at once, and Gamma sets no limit on total earnings as you spend and earn again. Free users cannot buy credits; purchasing extra credits is available only on paid plans.
+
+ What are Gamma Free's slide and export limits?
+
+ Up to 10 slides per prompt, against up to 100 on paid plans, though slides can be added by hand afterward for free. Exports to PDF, PPTX, PNG and Google Slides are included, and imports from PDF and PPTX work too, but shared decks and exports carry Gamma branding until you upgrade to Plus.
+
+ What is the cheapest paid Gamma plan?
+
+ Plus, at $12 a month or $9 a month billed yearly, with 1,500 credits a month, rollover up to 3,000, up to 100 slides per prompt and no Gamma branding. Pro is $25 a month with 4,000 credits and Ultra $100 a month with 20,000 credits at US list prices checked on 21 December 2026.
+
+ References
+
+ 
+  Gamma pricing page  (checked 21 December 2026)
+
+  Gamma Help Center — How do credits work in Gamma?  (updated 15 December 2026; checked 21 December 2026)
+
+
+---
+
+# Social Security Wage Base 2027: $192,300 Tax Cap Guide
+
+URL: https://blog.kluzar.com/social-security-wage-base-2027/
+Category: Money & 2027
+Published: 2026-12-21
+Author: Zain Naveed
+
+The Social Security wage base for 2027 is $192,300, the Social Security Administration (SSA) confirmed in October 2026. The 6.2% Social Security tax applies only to earnings up to that amount, so the most an employee pays in 2027 is $11,922.60. Medicare tax has no cap at all.
+
+ Picture the January paycheck of someone who stopped seeing Social Security tax last autumn because their 2026 pay had passed $184,500. On the first payday of 2027 the 6.2% line is back — and this year it runs for $7,800 of extra earnings before it switches off again. That is up to $483.60 more Social Security tax across the year for anyone earning at or above the new cap. But the wage base is only one of three payroll lines that change at different income levels, and the third one — an extra 0.9% Medicare tax — starts almost exactly where the first one stops. This guide explains who actually pays more in 2027, what counts toward the cap, and the two-job trap that makes some people overpay and wait a year for the refund.
+
+ Social Security wage base 2027: the confirmed figures
+
+ SSA calls the wage base the maximum taxable earnings, or taxable maximum; the IRS calls it the wage base limit. It rises from $184,500 in 2026 to $192,300 in 2027, an increase of $7,800, or about 4.2%. The tax rates themselves did not move: employees and employers each pay 6.2% for Social Security (OASDI) and 1.45% for Medicare (HI), a combined 7.65% each. Self-employed people pay both halves, 12.4% plus 2.9%, for a combined 15.3% before the adjustments explained below.
+
+  
+   Payroll tax item  2026  2027  Change 
+ 
+ 
+  Social Security wage base (taxable maximum)  $184,500  $192,300  +$7,800 
+
+  Employee Social Security rate  6.2%  6.2%  No change 
+
+  Maximum employee Social Security tax  $11,439.00  $11,922.60  +$483.60 
+
+  Maximum employer Social Security tax  $11,439.00  $11,922.60  +$483.60 
+
+  Maximum self-employment Social Security tax (12.4%)  $22,878.00  $23,845.20  +$967.20 
+
+  Medicare rate, employee and employer each  1.45%  1.45%  No change, no cap 
+
+  Additional Medicare Tax (employee only)  0.9% over threshold  0.9% over threshold  Thresholds not indexed 
+
+ 
+  
+
+ Source: SSA 2027 COLA fact sheet and IRS Topic No. 751, both checked 21 December 2026. The wage base is not the same number as the 3.6% cost-of-living adjustment that raises benefits in January — that increase is covered in our  Social Security COLA 2027 guide . The COLA follows consumer prices; the wage base follows average wages, which is why the two percentages differ. Nor is the wage base the earnings limit that can withhold benefits from early claimers who keep working — that separate figure is $25,560 in 2027, explained in our  Social Security earnings limit 2027 guide . Three Social Security numbers, three different jobs: one caps the tax, one raises the benefit, one tests early claimers' earnings.
+
+ Who actually pays more in 2027 — and who notices nothing?
+
+ If your 2027 earnings stay below $184,500, the higher wage base changes nothing: every dollar was already taxed at 6.2%, and still is. The increase only bites on earnings between the old cap and the new one. Earn $190,000 in 2027 and Social Security tax applies to the full $190,000, whereas in 2026 it stopped at $184,500 — that is 6.2% of an extra $5,500, or $341 more employee tax than the same salary cost in 2026. Earn $192,300 or more and you pay the full extra $483.60. Spread across 26 biweekly paychecks, the maximum increase is about $18.60 a paycheck; it rarely arrives that evenly, because the extra tax lands in the pay periods after your year-to-date pay passes the old cap.
+
+  
+   2027 earnings (one employer)  Taxed for Social Security  Employee tax at 6.2%  Extra vs same pay in 2026 
+ 
+ 
+  $100,000  $100,000  $6,200.00  $0 
+
+  $184,500  $184,500  $11,439.00  $0 
+
+  $190,000  $190,000  $11,780.00  $341.00 
+
+  $192,300  $192,300  $11,922.60  $483.60 
+
+  $250,000  $192,300  $11,922.60  $483.60 
+
+ 
+  
+
+ Timing matters as much as totals. Social Security tax follows the date wages are paid, not the period in which they were earned. A December 2026 pay period paid in early January 2027 falls under the 2027 wage base and restarts the 6.2% withholding; a bonus paid on 31 December 2026 stays in the 2026 calculation. High earners near the cap who can influence bonus timing should know which side of New Year the payment lands on, because it decides which year's cap absorbs it. The same January reset applies to retirement saving: the  401(k) contribution limit for 2027  is $25,500, and elective deferrals do not reduce Social Security wages — a point with real paycheck consequences, covered below.
+
+ What counts toward the cap — and what slips past it?
+
+ Most cash pay counts: salary, hourly wages, bonuses, commissions, overtime and taxable fringe benefits. Two common pre-tax deductions behave differently, and confusing them is expensive. Traditional 401(k) elective deferrals reduce income tax but not Social Security or Medicare wages, so deferring $25,500 does not pull a $210,000 salary below the wage base. Health savings account contributions made through an employer's cafeteria plan, by contrast, are generally exempt from both income tax and FICA tax, so they do reduce Social Security wages — one more reason the  HSA contribution limit for 2027  of $4,500 or $9,000 matters to high earners near the cap. Employer-paid health insurance premiums are likewise excluded from FICA wages.
+
+ Some income never enters the calculation at all. Investment income, rental income, pensions and retirement-account withdrawals are not wages and owe no Social Security tax, however large they are. That is why two households with identical total income can owe very different payroll tax: $250,000 of salary owes the full $11,922.60 employee tax, while $150,000 of salary plus $100,000 of capital gains owes Social Security tax only on the salary. The gains still face income tax under the  2027 tax brackets and standard deduction , but the wage base never sees them. For hourly workers, the more relevant January change is at the other end of the pay scale — see our  minimum wage by state 2027 table .
+
+ The Medicare line that starts where Social Security stops
+
+ Medicare tax ignores the wage base entirely: 1.45% from employee and employer on every dollar of covered wages, with no maximum. On top of that sits the Additional Medicare Tax, an extra 0.9% paid by the employee alone, with no employer match. It applies to Medicare wages above a filing-status threshold — $200,000 for single and head-of-household filers, $250,000 for married couples filing jointly, and $125,000 for married filing separately. Those thresholds are fixed in law and are not adjusted for inflation, so they stay put in 2027 even as the wage base climbs toward them.
+
+ The withholding rule is blunter than the tax itself. An employer must start withholding the extra 0.9% in the pay period in which it has paid you more than $200,000 in the calendar year, regardless of your filing status or your spouse's income, and keep withholding until year end. A married couple filing jointly where one spouse earns $230,000 will see the 0.9% withheld on $30,000, even though their joint threshold is $250,000 and they may owe none of it — the excess comes back through the tax return, reconciled on Form 8959. The reverse also happens: two jobs paying $150,000 each never trigger withholding, yet a single filer owes the 0.9% on $100,000 of wages. The IRS suggests covering that gap with extra income-tax withholding on Form W-4 or estimated payments. Notice the handover: for a single earner, Social Security tax switches off at $192,300 and the extra Medicare tax switches on at $200,000, so the combined marginal payroll rate dips briefly, then rises again — it never reaches zero.
+
+ Two jobs in 2027? The overpayment you must claim back
+
+ Each employer applies the wage base separately to the wages it pays you, without regard to any other job. Work two jobs in 2027 paying $120,000 and $100,000 and each employer withholds 6.2% on everything it pays: $7,440 plus $6,200, a total of $13,640. But the most Social Security tax you owe for the year is $11,922.60, so $1,717.40 was over-withheld. The IRS lets you claim that excess as a credit on your income tax return, where it is treated like income tax withheld — refundable, but only if you claim it. Nothing arrives automatically.
+
+ Job changers hit the same trap without ever holding two jobs at once. Leave a $150,000 job mid-year and start another that pays $80,000 by December, and the second employer starts withholding from dollar one, unaware the first already taxed $150,000. Combined wages of $230,000 produce withholding on all of it, and the excess over $11,922.60 waits for the return. One boundary matters: if a single employer withholds more than the maximum by mistake, you generally cannot claim that excess on your return. Ask the employer to correct it; if it will not, the claim goes on Form 843. On a joint return, each spouse figures any excess separately — the wage base is per person, never per couple. Households juggling several January figures should also check  Medicare premiums for 2027  if retirement income shares the same budget.
+
+ Self-employed? Both halves, with two adjustments
+
+ Self-employment tax combines both shares: 12.4% for Social Security on net earnings up to the $192,300 wage base, plus 2.9% for Medicare on all net earnings, with the 0.9% Additional Medicare Tax above the same filing-status thresholds. The maximum Social Security part for 2027 is therefore $23,845.20. Two adjustments soften the headline. First, only 92.35% of net self-employment earnings are subject to the tax, mimicking the employer share employees never see. Second, half of the self-employment tax is deductible for income tax, though not against the self-employment tax itself.
+
+ Wages and self-employment income share one cap. If you earn $150,000 in wages and $80,000 of net self-employment income in 2027, the wages consume $150,000 of the wage base first, leaving only $42,300 of self-employment earnings subject to the 12.4% — the rest owes Medicare tax only. Freelancers setting quarterly estimates should also remember the IRA side of the same budget: the  IRA contribution limit for 2027  stays $7,500, or $8,600 at 50 and over. And the wage base has a quiet second role: it is also the maximum earnings credited toward your future benefit calculation for the year, so earnings above $192,300 in 2027 neither owe Social Security tax nor raise a future benefit.
+
+ Confirmed vs not confirmed
+
+ Confirmed for 2027 by SSA and the IRS: the $192,300 wage base, the unchanged 6.2% and 1.45% rates, the $11,922.60 maximum employee Social Security tax, no cap on Medicare tax, and the unindexed $200,000 / $250,000 / $125,000 Additional Medicare Tax thresholds. Confirmed in longstanding IRS guidance: each employer applies the cap separately, excess withholding from two or more employers is claimed as a credit on the return, and employers must withhold the 0.9% once they have paid an employee over $200,000. Not settled by any announcement: your own 2027 earnings, whether a bonus lands in December or January, and the 2028 wage base, which SSA will set with the next COLA determination. Anyone quoting a 2028 wage base today is estimating.
+
+  This article is general information about published SSA and IRS figures, not tax or financial advice. For your own paycheck, check IRS.gov or speak to a qualified tax adviser. 
+
+ Frequently asked questions
+
+ What is the Social Security wage base for 2027?
+
+ $192,300, up from $184,500 in 2026, per SSA's 2027 COLA fact sheet. The 6.2% employee Social Security tax applies only to earnings up to that amount, so the maximum employee tax for 2027 is $11,922.60.
+
+ Who pays more Social Security tax in 2027?
+
+ Only people whose earnings pass the old $184,500 cap. Earning $190,000 costs $341 more employee tax than the same pay in 2026; earning $192,300 or more costs the full extra $483.60. Below $184,500, nothing changes.
+
+ Does the wage base cap Medicare tax too?
+
+ No. Medicare tax of 1.45% each for employee and employer applies to all covered wages with no maximum. An additional 0.9% employee-only tax applies above $200,000 single, $250,000 joint or $125,000 married filing separately.
+
+ What if two employers both withhold Social Security tax?
+
+ Each employer applies the $192,300 cap separately, so combined withholding can exceed the $11,922.60 maximum. Claim the excess as a credit on your income tax return. If one employer alone over-withheld, ask it to correct the error, or use Form 843.
+
+ Do 401(k) contributions reduce Social Security wages?
+
+ No. Traditional 401(k) deferrals reduce income tax but not Social Security or Medicare wages. HSA contributions through an employer cafeteria plan generally do reduce FICA wages, as do employer-paid health premiums.
+
+ References
+
+ 
+ Social Security Administration, "2027 Cost-of-Living Adjustment (COLA) Fact Sheet" (wage base $192,300, rates, COLA 3.6%).  ssa.gov 
+
+ Social Security Administration, "Social Security Announces 3.6 Percent Benefit Increase for 2027", 14 October 2026.  ssa.gov 
+
+ Internal Revenue Service, "Topic No. 751, Social Security and Medicare withholding rates" (2027 wage base, Additional Medicare Tax withholding).  irs.gov 
+
+ Social Security Administration, "Automatic Determinations in Recent Years" (contribution and benefit base history).  ssa.gov 
+
+ 
+
+  General information only, checked 21 December 2026 against SSA and IRS sources. Your own tax depends on your earnings, employers and filing status.
+
+
+---
+
+# SSI Payment Amounts 2027: $1,029 and $1,544 Maximums
+
+URL: https://blog.kluzar.com/ssi-payment-amounts-2027/
+Category: Money & 2027
+Published: 2026-12-21
+Author: Zain Naveed
+
+SSI payment amounts for 2027 rise 3.6% to a maximum federal payment of $1,029 a month for an eligible individual and $1,544 for an eligible couple, the Social Security Administration (SSA) has confirmed. The first payment at the new rate, for January 2027, arrives on 31 December 2026. Your own payment is that maximum minus your countable income.
+
+ That last sentence is where most confusion lives. Two neighbors can both be approved for Supplemental Security Income, read the same $1,029 headline, and receive checks hundreds of dollars apart — because one has a small Social Security benefit, the other works part-time, and SSA subtracts a different amount from each. The 3.6% cost-of-living adjustment raises the ceiling for everyone, but it does not raise every check by 3.6%, and it leaves the program's oldest numbers — a $20 exclusion, a $65 exclusion and a $2,000 savings limit — exactly where they have sat for decades. This guide covers the confirmed 2027 amounts, the subtraction step by step, and the point at which earnings or other income reduce federal SSI to zero.
+
+ SSI payment amounts 2027: the confirmed federal maximums
+
+ SSA published the 2027 amounts with the October 2026 COLA announcement. The maximum federal SSI payment — SSA also calls it the federal benefit rate — is $1,029 a month for an eligible individual, up $35 from $994 in 2026. For an eligible individual with an eligible spouse, the couple rate is $1,544, up $53 from $1,491. An essential person — someone living with and caring for an SSI recipient under older rules — has a maximum of $516, up $18 from $498. Across a full year, the individual maximum totals $12,348 and the couple maximum $18,528.
+
+  
+   Maximum federal SSI payment  2026 monthly  2027 monthly  Monthly rise  2027 yearly 
+ 
+ 
+  Eligible individual  $994  $1,029  +$35  $12,348 
+
+  Eligible couple  $1,491  $1,544  +$53  $18,528 
+
+  Essential person  $498  $516  +$18  $6,192 
+
+  Resource limit, individual  $2,000  $2,000  No change  — 
+
+  Resource limit, couple  $3,000  $3,000  No change  — 
+
+  Student earned income exclusion  $2,410/mo, $9,730/yr  $2,500/mo, $10,080/yr  +$90 / +$350  — 
+
+ 
+  
+
+ Source: SSA, "SSI Federal Payment Amounts for 2027" and the 2027 COLA fact sheet, checked 21 December 2026. Note the couple rate is not double the individual rate: $1,544 is exactly 1.5 times $1,029, reflecting shared household costs in the program's design. These are federal amounts only. Most states add a state supplementary payment on top, in amounts that vary by state and living arrangement, so two people with identical income in different states can receive different totals. The same 3.6% COLA raises regular Social Security benefits in January, covered in our  Social Security COLA 2027 guide  — but SSI recipients see the money first, on 31 December, because SSI is paid on the first of the month and 1 January 2027 is a federal holiday.
+
+ When does the higher payment actually arrive?
+
+ SSI is normally paid on the first day of each month. When the first falls on a weekend or federal holiday, payment moves to the last business day before it. That rule makes the 2027 calendar lumpy: January's payment arrives 31 December 2026, May's on 30 April 2027, August's on 30 July 2027, and January 2028's on 31 December 2027. The result is three months in 2027 with no SSI payment date — January, May and August — and three months with two. The total across the year is unchanged; only the spacing moves. Anyone budgeting rent against the first of the month should mark those early-payment months, because money that arrives on 30 April has to stretch to 1 June. Our  2027 federal holidays guide  shows which holidays drive the shifts.
+
+ Do not confuse SSI with Social Security retirement or disability benefits, even though SSA runs both and the same COLA percentage applies. SSI is a need-based program for people who are 65 or older, blind, or disabled, with limited income and resources; it is funded from general revenues, not payroll taxes. Social Security benefits are earned through work credits. Many people receive both — a small Social Security check plus SSI to top it up — and that combination is exactly where the countable-income subtraction below matters most. Benefits also continue during federal funding lapses, as explained in  what a government shutdown does and does not stop .
+
+ Why is your check smaller than $1,029? Countable income
+
+ SSA does not subtract your gross income from the maximum. It first removes income that does not count, then subtracts what remains — your countable income — dollar for dollar. Two exclusions do most of the work, and neither is adjusted for inflation. The first $20 of most income in a month does not count, applied to unearned income first. For earnings, the first $65 does not count, and only half of earnings above $65 count. Unearned income — Social Security benefits, pensions, unemployment, interest, cash from family — counts dollar for dollar after the $20 exclusion. Earned income is treated far more gently, which is deliberate: the program is built so that working always leaves you better off.
+
+  
+   Monthly situation (individual, 2027)  Countable income  Federal SSI payment 
+ 
+ 
+  No other income  $0  $1,029 
+
+  $400 Social Security benefit  $380 ($400 − $20)  $649 
+
+  $500 in wages, no other income  $207.50 (half of $500 − $85)  $821.50 
+
+  $400 Social Security + $500 wages  $597.50 ($380 + $217.50)  $431.50 
+
+  $1,000 in wages, no other income  $457.50 (half of $1,000 − $85)  $571.50 
+
+  $1,049 unearned income  $1,029  $0 
+
+  $2,143 in wages, no other income  $1,029  $0 
+
+ 
+  
+
+ Read the wage rows slowly, because they answer the question every working recipient asks. With no other income, the unused $20 exclusion joins the $65, so only half of wages above $85 count. Earn $500 and countable income is $207.50, leaving an $821.50 federal payment — total monthly income of $1,321.50, well above the $1,029 maximum. Each extra dollar of wages reduces SSI by only 50 cents. Federal SSI for an individual with wages alone reaches zero at $2,143 a month in 2027; with unearned income alone, it reaches zero at $1,049, because unearned income counts almost in full. That gap — $2,143 versus $1,049 — is the single most important pair of numbers in this article. It is also why the  Social Security earnings limit for 2027 , which governs retirement benefits, must never be applied to an SSI check: the two programs count work completely differently.
+
+ What does not count — and the shelter trap
+
+ Several things SSA does not count as income: the value of SNAP food benefits, income tax refunds, home energy assistance, loans you must repay, and need-based assistance from state or local government. Students under 22 who regularly attend school get the student earned income exclusion — up to $2,500 a month and $10,080 in 2027, applied before the $20 and $65 exclusions — which can make a student's part-time job almost invisible to the SSI calculation. Impairment-related work expenses and income set aside under an approved Plan to Achieve Self-Support can also be excluded. If Medicaid is part of your household picture, note the  Medicaid work requirements from January 2027  change eligibility rules in the same month these amounts take effect; in most states, SSI receipt still brings Medicaid with it.
+
+ The trap is shelter. Food or shelter you receive free or below fair market value — in-kind support and maintenance — counts as unearned income, though since 30 September 2024 food no longer counts, only shelter. Living in someone else's household and receiving both food and shelter can reduce the federal payment by up to one-third. The 2027 COLA raises that one-third reduction along with the rate: one-third of $1,029 is $343. A recipient who moves in with family to save rent can therefore lose up to $343 of SSI — sometimes more than the rent saved. Paying a fair share of household shelter costs, documented properly, is how recipients avoid the reduction; the details are fact-specific enough to confirm with SSA before moving, not after. Grocery help, by contrast, is now safe: a family member buying your food no longer reduces SSI at all.
+
+ The limit that did not move: $2,000 in resources
+
+ While the payment rose 3.6%, the resource limit stayed frozen: $2,000 for an individual and $3,000 for a couple in 2027, the same as 2026 and, in nominal terms, the same as decades ago. Countable resources include cash, bank accounts, stocks, savings bonds and most property that could be converted to cash, measured at the start of each month. The home you live in, one vehicle, household goods and personal effects generally do not count. Exceed the limit at the beginning of a month and no SSI is payable for that month, however small the excess.
+
+ This frozen limit interacts awkwardly with the COLA itself. A recipient who saves the $35 monthly increase, plus a state supplement, in a bank account can drift over $2,000 within a couple of years and lose a full month's payment worth far more than the savings. Back payments are excluded from resources for nine months, and ABLE accounts let eligible people with disabilities save above the limit without losing SSI — but the ordinary bank balance needs watching every month. The same discipline applies to other January figures: people who receive both SSI and Medicare should check  Medicare premiums for 2027 , since premiums deducted from a Social Security check change the unearned income in the SSI subtraction. And hourly workers balancing SSI against wages can see state pay floors in our  minimum wage by state 2027 table  — a wage rise that adds $100 of earnings costs only $50 of SSI, so it still pays.
+
+ Confirmed vs not confirmed
+
+ Confirmed by SSA for 2027: the $1,029 individual, $1,544 couple and $516 essential-person federal maximums; the 3.6% COLA; the first higher payment on 31 December 2026; the unchanged $2,000 and $3,000 resource limits; and the student exclusion of $2,500 a month up to $10,080 a year. Confirmed in longstanding SSA guidance: the $20 general exclusion, the $65-plus-half earned income exclusion, countable income subtracted dollar for dollar, and shelter — but no longer food — counting as in-kind support. Not settled by the announcement: your state supplementary payment, which varies by state and living arrangement; your countable income in any given month; and the 2028 amounts, which SSA will set with the next COLA. Anyone quoting a 2028 SSI amount today is estimating.
+
+  This article is general information about published SSA figures, not benefits or financial advice. For your own payment, check SSA.gov or speak to Social Security or a qualified adviser. 
+
+ Frequently asked questions
+
+ What is the maximum SSI payment in 2027?
+
+ $1,029 a month for an eligible individual and $1,544 for an eligible couple, up 3.6% from $994 and $1,491 in 2026. These are federal maximums before countable income is subtracted and before any state supplement is added.
+
+ When does the 2027 SSI increase arrive?
+
+ With the payment for January 2027, which is paid on 31 December 2026 because 1 January is a federal holiday. SSI is normally paid on the first of the month, moving earlier when the first is a weekend or holiday.
+
+ How much can I earn and still get SSI in 2027?
+
+ With wages alone, federal SSI for an individual reaches zero at $2,143 a month, because only half of earnings above $85 count. With unearned income alone, it reaches zero at $1,049, since unearned income counts after only the $20 exclusion.
+
+ Did the SSI resource limit increase for 2027?
+
+ No. It remains $2,000 for an individual and $3,000 for a couple, unchanged from 2026. Countable resources above the limit at the start of a month make SSI unpayable for that month; your home and one vehicle generally do not count.
+
+ Does free food or housing from family reduce SSI?
+
+ Food no longer counts as in-kind support since 30 September 2024. Free or reduced shelter still counts, and living in another person's household can reduce the federal payment by up to one-third — $343 a month at the 2027 individual rate.
+
+ References
+
+ 
+ Social Security Administration, "SSI Federal Payment Amounts for 2027" ($1,029, $1,544, $516).  ssa.gov 
+
+ Social Security Administration, "2027 Cost-of-Living Adjustment (COLA) Fact Sheet" (SSI standards, resource limits, student exclusion).  ssa.gov 
+
+ Social Security Administration, "SSI Income" (earned, unearned and in-kind income; exclusions).  ssa.gov 
+
+ Social Security Administration, "Social Security Announces 3.6 Percent Benefit Increase for 2027", 14 October 2026 (31 December 2026 SSI payment).  ssa.gov 
+
+ 
+
+  General information only, checked 21 December 2026 against SSA sources. Your own payment depends on countable income, resources, living arrangement and state supplement.
+
+
+---
+
+# VA Disability Rates 2027: Full 3.6% COLA Pay Chart
+
+URL: https://blog.kluzar.com/va-disability-rates-2027/
+Category: Money & 2027
+Published: 2026-12-21
+Author: Zain Naveed
+
+VA disability rates for 2027 rise 3.6%, effective 1 December 2026, the Department of Veterans Affairs has confirmed. A veteran with a 100% rating and no dependents receives $4,080.37 a month, up $141.79 from 2026. At 10%, the rate is $186.92. The first payment at the new rates arrives 31 December 2026.
+
+ That New Year's Eve deposit is where the raise becomes real, and it is also where confusion starts. The rate is called the 2027 rate and took effect on 1 December 2026, yet the money shows up on the last day of 2026 — because VA pays compensation in arrears, for the month that just ended, and 1 January 2027 is a federal holiday. A veteran checking a bank account on 30 December sees the old amount and may conclude the raise never happened. It did; it is simply dated by the month it pays for, not the day it lands. This guide gives the full 2027 chart by rating and dependents, what the raise is worth across a year, and the dependent rules that make two veterans at the same rating receive very different checks.
+
+ VA disability rates 2027: the confirmed chart
+
+ The 3.6% increase matches the Social Security cost-of-living adjustment announced in October 2026. VA disability compensation does not rise automatically with that announcement: Congress must pass a law applying the same percentage, which it did in the Veterans' Compensation Cost-of-Living Adjustment Act of 2026, signed 23 November 2026. The new rates took effect 1 December 2026 and run through 30 November 2027. They apply to disability compensation, additional amounts for dependents, the clothing allowance, Veterans Pension, Survivors Pension and dependency and indemnity compensation (DIC).
+
+  
+   Disability rating  2026 monthly (veteran alone)  2027 monthly (veteran alone)  Monthly raise  Extra over 12 months 
+ 
+ 
+  10%  $180.42  $186.92  +$6.50  $78.00 
+
+  20%  $356.66  $369.50  +$12.84  $154.08 
+
+  30%  $552.47  $572.36  +$19.89  $238.68 
+
+  40%  $795.84  $824.49  +$28.65  $343.80 
+
+  50%  $1,132.90  $1,173.68  +$40.78  $489.36 
+
+  60%  $1,435.02  $1,486.68  +$51.66  $619.92 
+
+  70%  $1,808.45  $1,873.55  +$65.10  $781.20 
+
+  80%  $2,102.42  $2,177.83  +$75.41  $904.92 
+
+  90%  $2,362.30  $2,447.34  +$85.04  $1,020.48 
+
+  100%  $3,938.58  $4,080.37  +$141.79  $1,701.48 
+
+ 
+  
+
+ Source: VA compensation rate tables effective 1 December 2026, checked 21 December 2026. Two features of the chart deserve attention. First, the jump from 90% to 100% is by far the largest step — $1,633.03 a month in 2027 — because the 100% rate is set well above the progression of the lower ratings. Second, the same 3.6% produces very different dollars: $6.50 a month at 10% against $141.79 at 100%. The percentage is equal; the money is not. The parallel Social Security increase is covered in our  Social Security COLA 2027 guide , and veterans who also receive SSI should note those maximums rise to $1,029 in the same COLA round.
+
+ Dependents: the amounts that only start at 30%
+
+ At a 10% or 20% rating, dependents add nothing: every veteran at those ratings receives $186.92 or $369.50 regardless of a spouse, children or dependent parents. From 30% upward, VA pays additional amounts for a spouse, children and dependent parents, and the table becomes a grid rather than a list. A veteran at 50% receives $1,173.68 alone, $1,286.68 with a spouse, and $1,370.68 with a spouse and one child. At 100%, the same three situations pay $4,080.37, $4,307.87 and $4,474.47.
+
+  
+   Rating  Veteran alone  With spouse  With 1 child only  With spouse and 1 child 
+ 
+ 
+  30%  $572.36  $640.36  $617.36  $690.36 
+
+  40%  $824.49  $915.49  $884.49  $981.49 
+
+  50%  $1,173.68  $1,286.68  $1,249.68  $1,370.68 
+
+  60%  $1,486.68  $1,622.68  $1,577.68  $1,722.68 
+
+  70%  $1,873.55  $2,032.55  $1,979.55  $2,148.55 
+
+  80%  $2,177.83  $2,359.83  $2,298.83  $2,492.83 
+
+  90%  $2,447.34  $2,651.34  $2,583.34  $2,801.34 
+
+  100%  $4,080.37  $4,307.87  $4,232.51  $4,474.47 
+
+ 
+  
+
+ Each additional child under 18 adds a further amount that rises with the rating: $33 a month at 30%, $56 at 50%, $79 at 70% and $113.04 at 100%. A child aged 18 to 23 in a qualifying school program adds more — $109 at 30%, $182 at 50%, $255 at 70% and $365.14 at 100%. Dependent parents add amounts too, and a spouse who requires Aid and Attendance adds $62 at 30%, rising to $208.66 at 100%. One warning about building your own combination: the rows are separate statutory rates, not components to stack. Find the row matching your exact household in VA's table, then add only the additional-child, schoolchild or Aid and Attendance amounts. Adding a spouse column to a child column double-counts and produces a figure VA will never pay.
+
+ Dependent status is not automatic. A veteran rated 30% or higher must claim dependents and keep VA informed of changes — marriage, divorce, a child turning 18, a child starting or leaving school. An unreported spouse at 70% is $159 a month left unclaimed, $1,908 a year. The COLA applies to the dependent amounts as well, so a veteran at 100% with a spouse and one child gains more than the $141.79 headline: 3.6% of $4,474.47 is about $155 a month. Households planning around the January deposit should also check  Medicare premiums for 2027  if a spouse's coverage shares the budget.
+
+ When is the first higher payment — and why December?
+
+ VA compensation is paid monthly in arrears: the payment arriving at the start of a month covers the month that just ended. The 2027 rates took effect 1 December 2026, so December's compensation, paid at the new rate, was scheduled for 31 December 2026 because 1 January 2027 is a federal holiday. Every following month of 2027 pays at the new rate on the usual first-business-day pattern, through the payment for November 2027. Our  2027 federal holidays guide  shows which 2027 payment dates shift early.
+
+ The COLA changes dollars, not ratings. A veteran rated 70% stays rated 70%; the check grows 3.6%. It also does not require any action: no form, no claim, no election. If the 31 December deposit does not reflect the new rate for your rating and dependents, the likely causes are a dependent change VA has not processed, an offset or debt deduction, or a rating decision still in progress — all worth checking in your VA payment history rather than assuming the COLA missed you. Benefits continue during federal funding lapses, as explained in  what a government shutdown does and does not stop .
+
+ Tax-free — and how it interacts with other benefits
+
+ VA disability compensation is exempt from federal income tax, and states do not tax it either. That makes the comparison with wages uneven: $4,080.37 a month tax-free is worth more than the same gross salary, which would lose income tax plus the 6.2% Social Security tax up to the  Social Security wage base for 2027  of $192,300. It also means the compensation does not count as taxable income for purposes like the  2027 tax brackets and standard deduction , and it is not earned income for retirement contributions — a veteran whose only income is VA compensation cannot use it to fund an IRA, a trap covered in our  IRA contribution limit 2027 guide .
+
+ Interactions with other programs vary. VA compensation generally does not reduce Social Security retirement benefits, and the  Social Security earnings limit for 2027  tests wages, not VA pay. For need-based programs the picture differs: VA compensation counts as unearned income for SSI, reducing that payment after the $20 exclusion, and it counts in SNAP household income as well. Special monthly compensation (SMC) sits above the basic chart for certain severe disabilities or combinations: SMC-K, for example, adds $144.91 a month in 2027 to a basic rate, and the higher SMC levels pay well above the 100% basic rate. Surviving spouses should note DIC also rose 3.6%, to $1,760.53 a month for a surviving spouse where the veteran died on or after 1 January 1993. Those rates have their own tables and rules; do not read them off the disability chart.
+
+ Confirmed vs not confirmed
+
+ Confirmed for 2027: the 3.6% increase under the Veterans' Compensation Cost-of-Living Adjustment Act of 2026, signed 23 November 2026; rates effective 1 December 2026 through 30 November 2027; $186.92 at 10% rising to $4,080.37 at 100% for a veteran alone; no dependent additions below 30%; and the first higher payment scheduled 31 December 2026. Confirmed in VA's rate tables: the spouse, child, parent, additional-child and Aid and Attendance amounts quoted above. Not settled by the announcement: your combined rating, which VA decides from your service-connected conditions; whether your dependents are correctly on file; any SMC entitlement; and the 2028 rates, which need next year's Social Security COLA and another act of Congress. Anyone quoting 2028 VA rates today is estimating.
+
+  This article is general information about published VA rates, not benefits or financial advice. For your own payment, check VA.gov or speak to VA or an accredited veterans service organization. 
+
+ Frequently asked questions
+
+ How much is VA disability pay in 2027?
+
+ For a veteran with no dependents: $186.92 a month at 10%, $572.36 at 30%, $1,173.68 at 50%, $1,873.55 at 70% and $4,080.37 at 100%. Rates rose 3.6% effective 1 December 2026, with the first higher payment on 31 December 2026.
+
+ Do dependents increase VA disability pay in 2027?
+
+ Only at ratings of 30% or higher. At 10% and 20% everyone receives the same flat amount. From 30%, a spouse, children and dependent parents add amounts that rise with the rating — at 100%, a spouse and one child bring the rate to $4,474.47.
+
+ Why did the 2027 rate arrive in December 2026?
+
+ VA pays compensation in arrears for the month just ended, and the new rates took effect 1 December 2026. December's payment at the new rate was scheduled for 31 December 2026 because 1 January 2027 is a federal holiday.
+
+ Is VA disability compensation taxable?
+
+ No. VA disability compensation is exempt from federal and state income tax. It is not earned income for IRA contributions, but it does count as unearned income for need-based programs such as SSI and SNAP.
+
+ Do I need to apply for the 2027 COLA increase?
+
+ No. The 3.6% increase is automatic for everyone receiving compensation. What does need action is keeping dependent information current: an unclaimed spouse or child at 30% or above is money VA will not add on its own.
+
+ References
+
+ 
+ Department of Veterans Affairs, "Current Veterans disability compensation rates" (2027 tables, effective 1 December 2026).  va.gov 
+
+ Department of Veterans Affairs, "VA benefits increase 3.6% with 2027 cost-of-living adjustment", VA News, December 2026.  va.gov 
+
+ Department of Veterans Affairs, "Current special monthly compensation rates" (2027 SMC amounts).  va.gov 
+
+ Social Security Administration, "2027 Cost-of-Living Adjustment (COLA) Fact Sheet" (3.6% COLA).  ssa.gov 
+
+ 
+
+  General information only, checked 21 December 2026 against VA sources. Your own payment depends on your combined rating and dependents on file.
+
+
+---
+
+# SNAP Maximum Allotment 2027: $1,023 for a Family of 4
+
+URL: https://blog.kluzar.com/snap-maximum-allotment-2027/
+Category: Money & 2027
+Published: 2026-12-21
+Author: Zain Naveed
+
+The SNAP maximum allotment for 2027 is $306 a month for one person and $1,023 for a household of four in the 48 states and DC, the U.S. Department of Agriculture has confirmed. Fiscal year 2027 amounts run 1 October 2026 to 30 September 2027. Your benefit is the maximum minus 30% of net income.
+
+ That formula explains the gap between the headline and the EBT card. A household with no countable net income receives the full maximum; every $100 of net income above that reduces the benefit by $30, because the program assumes households spend about 30% of their own net income on food. So the real question is never just "what is the maximum?" — it is "what is my net income after SNAP's deductions?" Deductions for earnings, housing, medical costs and dependent care can move the answer by hundreds of dollars, and one of them is routinely left unclaimed by older and disabled households. This guide covers the confirmed FY2027 maximums, the income limits, and a worked calculation you can check against your own award letter.
+
+ SNAP maximum allotment 2027: the confirmed table
+
+ USDA's Food and Nutrition Service published the fiscal year 2027 cost-of-living adjustments in August 2026. Maximum allotments rose in the 48 states and DC, Alaska, Guam and the U.S. Virgin Islands; Hawaii is the exception, where the maximum for a family of four fell to $1,655. The minimum benefit for one- and two-person households in the 48 states and DC rose to $25. Maximums are based on the Thrifty Food Plan, USDA's estimate of a low-cost nutritious diet for a family of four, scaled by household size with economies of scale — which is why the per-person amount falls as households grow: $306 for one person, but about $256 per person in a household of four.
+
+  
+   Household size (48 states and DC)  FY2026 maximum  FY2027 maximum  Change  Per person, FY2027 
+ 
+ 
+  1  $298  $306  +$8  $306.00 
+
+  2  $546  $562  +$16  $281.00 
+
+  3  $785  $808  +$23  $269.33 
+
+  4  $994  $1,023  +$29  $255.75 
+
+  5  $1,183  $1,217  +$34  $243.40 
+
+  6  —  $1,463  —  $243.83 
+
+  7  —  $1,616  —  $230.86 
+
+  8  —  $1,841  —  $230.13 
+
+  Each additional person (9–17)  $218  $225  +$7  — 
+
+  18 or more (cap)  —  $3,887  —  — 
+
+ 
+  
+
+ Source: USDA Food and Nutrition Service, FY2027 COLA tables, checked 21 December 2026. Alaska, Hawaii, Guam and the Virgin Islands have their own higher maximums — a family of four can receive up to $1,306 in urban Alaska, $2,027 in rural Alaska, $1,507 in Guam, $1,315 in the Virgin Islands and $1,655 in Hawaii. Note the calendar trap: "2027" SNAP amounts began on 1 October 2026, because the federal fiscal year starts in October. A household whose benefit changed last autumn was already seeing the 2027 figures. Other January 2027 benefit changes run on a different clock — see our  Social Security COLA 2027 guide .
+
+ Income limits: the two tests before the formula
+
+ Before the benefit formula applies, most households must pass two income tests. Gross monthly income — total non-excluded income before deductions — must be at or below 130% of the federal poverty level for the household size. Net monthly income, after SNAP deductions, must be at or below 100% of poverty. For FY2027 in the 48 states, DC, Guam and the Virgin Islands, the gross limit is $1,729 for one person and $3,575 for four; the net limit is $1,330 for one and $2,750 for four. Households with an elderly or disabled member are exempt from the gross test under federal rules, and many states use broad-based categorical eligibility to raise or remove the gross limit and asset test — which is why a neighbor with higher income may still qualify in the same state.
+
+  
+   Household size  Gross limit (130% of poverty)  Net limit (100% of poverty)  Standard deduction (48 states/DC) 
+ 
+ 
+  1  $1,729  $1,330  $217 
+
+  2  $2,345  $1,804  $217 
+
+  3  $2,960  $2,277  $217 
+
+  4  $3,575  $2,750  $229 
+
+  5  $4,191  $3,224  $268 
+
+  6  $4,806  $3,697  $308 
+
+  8  $6,037  $4,644  $308 
+
+ 
+  
+
+ Asset limits also apply where the state has not waived them: $3,000 in countable resources for most households, $4,750 where at least one member is 60 or older or disabled. SSI recipients should compare that with the stricter SSI resource limit of $2,000, covered in our  SSI payment amounts 2027 guide  — passing the SNAP asset test does not mean passing the SSI one. Income counting has its own edges: Social Security, SSI, unemployment and VA disability compensation count as unearned income, while earnings get the 20% deduction described next. Households where Medicaid is also in play should read the  Medicaid work requirements from January 2027 , which change on a separate timetable.
+
+ The formula, worked to the dollar
+
+ Net income is gross income minus SNAP's deductions, taken in order. The main ones: 20% of earned income; the standard deduction ($217 for households of one to three, $229 for four, $268 for five, $308 for six or more in the 48 states and DC); dependent care costs needed for work, training or education; medical expenses over $35 a month for members 60 or older or disabled; legally owed child support paid; and an excess shelter deduction for housing costs above half of adjusted income, capped at $769 in the 48 states and DC unless the household has an elderly or disabled member, in which case there is no cap. The homeless shelter deduction is $205.66.
+
+ Worked example: a household of four with $2,800 a month in wages, $1,200 rent and utilities, and no other income or deductions. The 20% earned income deduction removes $560, leaving $2,240. The standard deduction removes $229, leaving $2,011. Shelter costs of $1,200 exceed half of $2,011 ($1,005.50) by $194.50, so the shelter deduction is $194.50, leaving net income of $1,816.50. Thirty percent of net income is $544.95, rounded up to $545. The benefit is the $1,023 maximum minus $545:  $478 a month . Check the tests: gross income of $2,800 is under the $3,575 limit, and net income of $1,816.50 is under $2,750, so the household qualifies. Now change one fact — the same household pays $300 a month in dependent care so both parents can work. Net income falls by $300, and the benefit rises by 30% of $300, or $90, to $568. Deductions are worth 30 cents per dollar of benefit, which is why documenting them matters.
+
+ The most commonly missed deduction is medical. A household member who is 60 or older or disabled can deduct medical expenses above $35 a month — prescriptions, premiums, dental, transport to care. A senior paying $135 a month in Medicare premiums and prescriptions has a $100 deduction, worth $30 a month in extra SNAP, $360 a year. Premiums are set to change in January; see  Medicare premiums for 2027 . Utility allowances are the other quiet lever: many states let households claim a standard utility allowance instead of actual bills, which can raise the shelter deduction without a single receipt.
+
+ What changed for FY2027 — and what did not
+
+ The maximums rose modestly: $8 more for one person, $29 more for four, roughly 2.7–2.9%. Because the benefit formula subtracts 30% of net income from the maximum, a household whose income and deductions did not change receives exactly that increase — $8 or $29 — no more, no less. But many households' incomes did change. Social Security and SSI payments rise 3.6% in January 2027, and that higher unearned income flows into SNAP net income, trimming the benefit by 30% of the increase. A senior whose Social Security rises $75 a month could see SNAP fall by about $22, partially offsetting the COLA. The two programs are not coordinated; each applies its own formula to the same dollars.
+
+ Work requirements and eligibility categories are the unsettled part. Federal law changed SNAP work-requirement and noncitizen eligibility rules in 2025, and states have been implementing those changes on different schedules with different exemptions. USDA's FY2027 tables confirm the dollar amounts; they do not settle whether a particular adult must meet a work requirement in a particular state in 2027. Anyone told their case is affected should ask their state agency which rule and which exemption applies to them, and get the answer in writing. State minimum-wage rises in January can also move earnings — see our  minimum wage by state 2027 table  — and because only 80% of earnings count after the 20% deduction, a $100 wage rise reduces SNAP by at most $24, so work still pays.
+
+ Confirmed vs not confirmed
+
+ Confirmed by USDA for FY2027 (1 October 2026 to 30 September 2027): maximum allotments of $306 for one person and $1,023 for four in the 48 states and DC, the full household-size table, the $25 minimum benefit for one- and two-person households, gross and net income limits, standard deductions, the $769 shelter cap, the $205.66 homeless shelter deduction and asset limits of $3,000 and $4,750. Confirmed in longstanding federal rules: the benefit equals the maximum minus 30% of net income, with a 20% earned income deduction. Not settled by the tables: your state's categorical eligibility rules, utility allowances, work-requirement implementation and exemptions, and the FY2028 amounts USDA will publish in 2027. Anyone quoting FY2028 SNAP maximums today is estimating.
+
+  This article is general information about published USDA figures, not benefits or financial advice. Your state agency decides eligibility and benefit amounts; confirm your own case with them. 
+
+ Frequently asked questions
+
+ What is the SNAP maximum allotment for 2027?
+
+ For fiscal year 2027 in the 48 states and DC: $306 a month for one person, $562 for two, $808 for three and $1,023 for four, plus $225 for each additional person up to a $3,887 cap at 18 people. Alaska, Hawaii, Guam and the Virgin Islands have higher maximums.
+
+ Why is my SNAP benefit less than the maximum?
+
+ Because the benefit is the maximum minus 30% of your net income. Net income is gross income minus deductions — 20% of earnings, the standard deduction, dependent care, medical costs over $35 for elderly or disabled members, and excess shelter costs.
+
+ What are the SNAP income limits for 2027?
+
+ In the 48 states, DC, Guam and the Virgin Islands, gross monthly income must generally be at or below $1,729 for one person or $3,575 for four, and net income at or below $1,330 or $2,750. Many states raise or waive the gross limit through categorical eligibility.
+
+ When did the 2027 SNAP amounts start?
+
+ On 1 October 2026. SNAP follows the federal fiscal year, so fiscal year 2027 amounts run from 1 October 2026 through 30 September 2027, even though other benefits such as Social Security change in January.
+
+ Does the Social Security COLA reduce SNAP?
+
+ It can. Higher Social Security or SSI income raises SNAP net income, and the benefit falls by 30% of the increase. A $75 COLA increase could trim SNAP by about $22 a month, while the FY2027 maximum increase adds $8 to $29 depending on household size.
+
+ References
+
+ 
+ U.S. Department of Agriculture, Food and Nutrition Service, "SNAP Cost-of-Living Adjustment (COLA) Information" (FY2027 standards, allotments and deductions).  fns.usda.gov 
+
+ U.S. Department of Agriculture, Food and Nutrition Service, "SNAP Fiscal Year 2027 Maximum Allotments and Deductions" (PDF tables).  fns.usda.gov 
+
+ Social Security Administration, "2027 Cost-of-Living Adjustment (COLA) Fact Sheet" (3.6% COLA affecting SNAP income).  ssa.gov 
+
+ 
+
+  General information only, checked 21 December 2026 against USDA sources. Your own benefit depends on household size, income, deductions and state rules.
+
+
+---
+
+# Child Tax Credit 2027: $2,300 and $1,800 Refundable
+
+URL: https://blog.kluzar.com/child-tax-credit-2027/
+Category: Money & 2027
+Published: 2026-12-21
+Author: Zain Naveed
+
+The child tax credit for 2027 is $2,300 per qualifying child under 17, up $100 from 2026, the IRS confirmed on 5 November 2026. Up to $1,800 per child is refundable as the additional child tax credit. The amounts apply to tax year 2027 — the return filed in early 2028, not the refund arriving in 2027.
+
+ That timing point catches families every year. The refund landing in spring 2027 comes from the 2026 return, which uses $2,200 per child and $1,700 refundable. The higher 2027 figures govern income earned during 2027 and show up a year later. Meanwhile, a quieter change matters more than the $100: a child who turns 17 at any point during 2027 no longer qualifies for the $2,300 credit at all, and the family falls back to the $500 credit for other dependents — an $1,800 drop that dwarfs the increase. This guide covers the confirmed 2027 amounts, how much earned income unlocks the full refundable portion, where the credit phases out, and the Social Security number rules that now apply to parents as well as children.
+
+ Child tax credit 2027: the confirmed amounts
+
+ The IRS set the 2027 figures in Revenue Procedure 2026-35, summarized in news release IR-2026-133 on 5 November 2026. The maximum credit rises to $2,300 per qualifying child, and the refundable portion — the additional child tax credit, or ACTC — rises to $1,800 per child. Both are inflation adjustments required by current law, moving in $100 steps. What did not move: the $500 credit for other dependents, the phaseout thresholds of $200,000 and $400,000, the $2,500 earned-income floor for the refundable portion, and the 15% rate above that floor. Those figures are fixed in statute and are not indexed.
+
+  
+   Child tax credit item  2026  2027  Change 
+ 
+ 
+  Maximum credit per qualifying child under 17  $2,200  $2,300  +$100 
+
+  Maximum refundable portion (ACTC) per child  $1,700  $1,800  +$100 
+
+  Credit for other dependents  $500  $500  No change 
+
+  Earned-income floor for refundable portion  $2,500  $2,500  Not indexed 
+
+  Refundable rate above the floor  15%  15%  No change 
+
+  Phaseout begins, single / head of household  $200,000  $200,000  Not indexed 
+
+  Phaseout begins, married filing jointly  $400,000  $400,000  Not indexed 
+
+  Phaseout rate  $50 per $1,000 over  $50 per $1,000 over  No change 
+
+ 
+  
+
+ Source: IRS IR-2026-133 and Revenue Procedure 2026-35, section 3.05, checked 21 December 2026. The credit works in two stages. First it reduces federal income tax dollar for dollar, down to zero. If credit remains after tax reaches zero, the refundable ACTC can pay part of the remainder as a refund, subject to the earned-income formula below. A family with $3,000 of tax before credits and one qualifying child uses the full $2,300 against tax and owes $700. A family with $900 of tax uses $900, and the remaining $1,400 enters the ACTC calculation. The rest of the 2027 tax picture — brackets and the standard deduction that determine tax before credits — is in our  2027 tax brackets and standard deduction guide .
+
+ How much earned income unlocks the full $1,800?
+
+ The refundable portion is the smaller of three amounts: the unused credit after reducing tax, $1,800 per qualifying child, and 15% of earned income above $2,500. Earned income means wages and net self-employment earnings; pensions, interest, unemployment benefits and Social Security do not count. Because the cap rose $100 while the 15% rate and $2,500 floor stayed fixed, the earnings needed for a full refund rose too. A family with no tax liability needs $14,500 of earned income to reach the full $1,800 for one child in 2027 — 15% of ($14,500 − $2,500) equals $1,800. For two children the full $3,600 requires $26,500 of earnings; for three, the full $5,400 requires $38,500.
+
+  
+   Earned income (2027, no tax liability)  Refundable credit, 1 child  Refundable credit, 2 children 
+ 
+ 
+  $2,500 or less  $0  $0 
+
+  $5,000  $375  $375 
+
+  $10,000  $1,125  $1,125 
+
+  $14,500  $1,800 (full)  $1,800 
+
+  $20,000  $1,800 (full)  $2,625 
+
+  $26,500  $1,800 (full)  $3,600 (full) 
+
+ 
+  
+
+ Notice the second column at $5,000 and $10,000 of earnings: two children do not double the refund at low incomes, because the 15% formula, not the per-child cap, is the binding limit. Each additional $1,000 of earnings adds $150 of refundable credit until the cap is reached. Families with three or more qualifying children have an alternative calculation based on Social Security taxes paid minus any earned income credit, which can produce a larger ACTC; Schedule 8812 works through both and takes the better result. Payroll taxes are part of that comparison — the 6.2% Social Security tax applies up to the  Social Security wage base for 2027  of $192,300. One timing rule surprises first-time claimants: by law the IRS cannot release a refund claiming the ACTC before mid-February, and the hold covers the entire refund, not just the credit portion. Filing in late January does not speed it up.
+
+ Who qualifies in 2027 — and the age-17 cliff
+
+ A qualifying child for the $2,300 credit must be under 17 at the end of 2027, be claimed as a dependent, live with the taxpayer for more than half the year (with exceptions for temporary absences and divorced or separated parents), not provide more than half of their own support, and be a U.S. citizen, national or resident alien. The relationship test covers sons, daughters, stepchildren, eligible foster children, siblings and their descendants. The age test is a cliff, not a slope: a child who turns 17 on 31 December 2027 does not qualify for the child tax credit for 2027, while a child who turns 17 on 1 January 2028 qualifies for the full $2,300. The fallback for a 17-year-old dependent is the $500 credit for other dependents, which is nonrefundable — it can reduce tax but never generate a refund.
+
+ Social Security number rules now apply on both sides of the claim. Each qualifying child needs an SSN valid for employment, issued before the return's due date including extensions. Since tax year 2025, the taxpayer must also have such an SSN; on a joint return, one spouse with a valid SSN is enough, with the other spouse needing an SSN or ITIN by the due date. A child with only an ITIN or adoption taxpayer identification number cannot generate the $2,300 credit or the refundable portion, though the $500 other-dependent credit may still apply. Claiming the refundable ACTC also requires the new Schedule 3-A, Federal Public Benefit, confirming citizenship or qualified status, alongside Schedule 8812, which calculates both credits. Families balancing this against January benefit changes should also check the  SSI payment amounts for 2027  and  SNAP maximum allotment for 2027 , since refundable credits and benefit income interact in household budgets even when the programs do not count each other.
+
+ Where the credit phases out
+
+ Above $200,000 of modified adjusted gross income — $400,000 for married couples filing jointly — the combined child tax credit and other-dependent credit shrink by $50 for each $1,000, or fraction of $1,000, above the threshold. A single filer with one qualifying child and income of $210,000 loses $500, keeping $1,800. The credit for one child disappears entirely at $246,000 for a single filer and $446,000 jointly; each additional child extends the endpoint by $46,000 of income, because $2,300 divided by the 5% phaseout rate is $46,000. The thresholds are not indexed, so as nominal incomes rise with inflation, more families drift into the phaseout each year even though the credit itself is indexed — a slow, silent tightening built into the design.
+
+ Modified adjusted gross income for this purpose adds back certain foreign exclusions to adjusted gross income; for most families it is simply AGI. Decisions that move AGI move the credit: a deductible traditional IRA contribution can pull income below a phaseout step, which connects this credit to the  IRA contribution limit for 2027  of $7,500 and the  401(k) contribution limit for 2027  of $25,500. Near a $1,000 boundary, $1 of extra income can cost $50 of credit because fractions round up — worth knowing before a year-end Roth conversion or capital gain. Parents who work part-time while collecting benefits early should keep the separate  Social Security earnings limit for 2027  in view; it tests earnings for benefit withholding, not for this credit.
+
+ Planning during 2027, not after it
+
+ Because the credit is claimed on the 2027 return, the useful decisions happen during 2027. Check each child's age on 31 December 2027 now, so the age-17 cliff is a known $1,800 step-down rather than a filing-season surprise. Confirm every child's SSN is valid for employment and on file; a missing or late SSN cannot be fixed after the return's due date including extensions. If a newborn arrives in 2027, the child qualifies for the full year if the other tests are met — there is no pro-rating by month of birth — but the SSN application should not wait until filing season. Divorced or separated parents should confirm in writing which parent claims the child for 2027, since the credit follows the dependency claim and duplicate claims delay both refunds.
+
+ Withholding is the other lever. Families who receive a large refund each spring are, in effect, lending the Treasury money interest-free; adjusting Form W-4 to reflect the $2,300 credit spreads it across paychecks instead. The reverse — owing tax because withholding assumed a credit the family no longer qualifies for, after a child turned 17 or income crossed $200,000 — is the expensive version. State child credits sit on top of the federal one in a number of states, with their own amounts and age rules; several had not published 2027 figures when this article was checked, so state amounts are deliberately not quoted here. The federal figures, by contrast, are final unless Congress changes the law.
+
+ Confirmed vs not confirmed
+
+ Confirmed by the IRS for tax year 2027: the $2,300 maximum credit per qualifying child and the $1,800 refundable cap, in Revenue Procedure 2026-35 and IR-2026-133 dated 5 November 2026, applying to returns filed in 2028. Confirmed in statute and longstanding IRS guidance: the $500 other-dependent credit, the $200,000 and $400,000 phaseout thresholds, the $50-per-$1,000 phaseout rate, the $2,500 earned-income floor and 15% refundable rate, the under-17 age test, and the SSN requirements for child and taxpayer. Not settled by the announcement: state child credit amounts for 2027, the exact mid-February 2028 refund-release date, and the 2028 federal amounts, which the IRS will set in its next inflation adjustment. Anyone quoting a 2028 child tax credit today is estimating.
+
+  This article is general information about published IRS figures, not tax or financial advice. Credit eligibility depends on your family and income; consider speaking to a qualified tax adviser. 
+
+ Frequently asked questions
+
+ How much is the child tax credit for 2027?
+
+ $2,300 per qualifying child under 17 at the end of 2027, up $100 from 2026, per IRS Revenue Procedure 2026-35. Up to $1,800 per child is refundable. The amounts apply to tax year 2027, claimed on returns filed in early 2028.
+
+ How much earned income do I need for the full refundable credit?
+
+ With no tax liability, $14,500 of earned income reaches the full $1,800 for one child, because the refundable portion is 15% of earned income above $2,500. Two children need $26,500 for the full $3,600; three need $38,500 for $5,400.
+
+ What happens when my child turns 17 in 2027?
+
+ The child no longer qualifies for the $2,300 credit for 2027, even if the birthday is late in the year. The family may still claim the $500 nonrefundable credit for other dependents if the child remains a dependent.
+
+ At what income does the child tax credit phase out in 2027?
+
+ Above $200,000 of modified adjusted gross income, or $400,000 filing jointly, the credit falls by $50 per $1,000 over the threshold. For one child it reaches zero at $246,000 single or $446,000 joint; each extra child extends the endpoint by $46,000.
+
+ When will the 2027 child tax credit refund arrive?
+
+ On the return filed in early 2028. Refunds claiming the refundable additional child tax credit cannot be released before mid-February by law, and the hold covers the entire refund. The refund arriving in 2027 uses the 2026 amounts of $2,200 and $1,700.
+
+ References
+
+ 
+ Internal Revenue Service, "IRS releases tax inflation adjustments for tax year 2027", IR-2026-133, 5 November 2026 (child tax credit $2,300, refundable $1,800).  irs.gov 
+
+ Internal Revenue Service, Revenue Procedure 2026-35, section 3.05 (2027 child tax credit amounts).  irs.gov 
+
+ Internal Revenue Service, "Refundable tax credits" (additional child tax credit, Schedule 3-A).  irs.gov 
+
+ Internal Revenue Service, Schedule 8812, Credits for Qualifying Children and Other Dependents (phaseout and refundable calculation).  irs.gov 
+
+ 
+
+  General information only, checked 21 December 2026 against IRS sources. Your own credit depends on your children's ages, Social Security numbers, income and filing status.
+
+
+---
+
 # Why Is My Website Not Getting Traffic? 5 Causes
 
 URL: https://blog.kluzar.com/website-getting-no-traffic/
@@ -4836,7 +6760,7 @@ Browse more Cyber Security articles or use the free tools at tech.kluzar.com .
 # Federal Holidays 2027: 11 Dates, Long Weekends, PTO
 
 URL: https://blog.kluzar.com/federal-holidays-2027-long-weekends-pto/
-Category: Money 2027
+Category: Money & 2027
 Published: 2026-12-18
 Author: Zain Naveed
 
@@ -5615,7 +7539,7 @@ Browse more Cyber Security articles or use the free tools at tech.kluzar.com .
 # Minimum Wage by State 2027: 16 Raises on January 1
 
 URL: https://blog.kluzar.com/minimum-wage-increase-2027-states-january-1/
-Category: Money 2027
+Category: Money & 2027
 Published: 2026-12-18
 Author: Zain Naveed
 
@@ -6001,7 +7925,7 @@ Browse more Tech Tools articles or use the free tools at tech.kluzar.com .
 # Social Security COLA 2027: 3.6% Rise and Net Check
 
 URL: https://blog.kluzar.com/social-security-cola-2027-3-6-percent-january-check/
-Category: Money 2027
+Category: Money & 2027
 Published: 2026-12-18
 Author: Zain Naveed
 
@@ -6464,7 +8388,7 @@ Browse more Trending articles or use the free tools at tech.kluzar.com .
 # Medicaid Work Requirements January 2027: 80 Hours Rule
 
 URL: https://blog.kluzar.com/medicaid-work-requirements-january-2027-80-hours/
-Category: Money 2027
+Category: Money & 2027
 Published: 2026-12-17
 Author: Zain Naveed
 
@@ -7887,7 +9811,7 @@ Browse more Trending articles or use the free tools at tech.kluzar.com .
 # Government Shutdown 2026: What Happens Next in the US
 
 URL: https://blog.kluzar.com/government-shutdown-2026-what-happens-next/
-Category: Money 2027
+Category: Money & 2027
 Published: 2026-12-15
 Author: Zain Naveed
 
