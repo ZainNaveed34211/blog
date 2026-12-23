@@ -109,6 +109,24 @@ AI assistants and search engines are welcome to crawl, index and cite this site.
 - [Subdomain Search: Find Names in Public Records Fast](https://blog.kluzar.com/subdomain-search/): A subdomain search reads certificate transparency logs and passive DNS to list names under a domain. Compare methods, blind spots and what each source misses.
 - [Subdomain Lookup: Read A, CNAME and TXT Records Right](https://blog.kluzar.com/subdomain-lookup/): A subdomain lookup shows the A, AAAA, CNAME and TXT records behind one hostname. Learn to read TTLs, aliases, NXDOMAIN and verification records correctly.
 
+## Latest articles (23 December 2026)
+
+- [Clint Eastwood Dies at 96: Four Oscars, One Legend](https://blog.kluzar.com/clint-eastwood-dies/): Clint Eastwood dies at 96 in Carmel, California. The Dirty Harry star and four-time Oscar winner directed about 40 films. What his family confirmed today.
+- [Legend of Zelda Movie: Cast, Trailer, April 2027 Date](https://blog.kluzar.com/legend-of-zelda-movie/): The Legend of Zelda movie trailer is out, with Sam Neill as King Rhoam and Link silent. Full cast, the April 30 2027 date, and what is still unconfirmed.
+- [December Cold Moon Supermoon: US Peak Times Tonight](https://blog.kluzar.com/december-cold-moon-supermoon/): December Cold Moon supermoon peaks at 8:28 p.m. EST on 23 December 2026, the closest since 2018. US times, distance, and how much bigger it really looks.
+- [Gift Tax Exclusion 2027: $20,000 Per Person Explained](https://blog.kluzar.com/gift-tax-exclusion-2027/): Gift tax exclusion 2027 is $20,000 per recipient, $40,000 for a married couple. See Form 709 triggers, tuition and medical exclusions, and the $201,000 rule.
+- [Estate Tax Exemption 2027: $15.48 Million Per Person](https://blog.kluzar.com/estate-tax-exemption-2027/): Estate tax exemption 2027 is $15,480,000 per person, $30,960,000 for a couple with portability. See Form 706 filing, the 40% rate and state tax warnings.
+- [Roth IRA Income Limits 2027: Who Can Still Contribute](https://blog.kluzar.com/roth-ira-income-limits-2027/): Roth IRA income limits 2027 phase out at $158,000-$173,000 single and $250,000-$260,000 joint. See reduced limits, MAGI rules and the 6% excess tax fix.
+- [UPS Delivery Text Scam: That $1.99 Fee Is Not Real UPS](https://blog.kluzar.com/ups-delivery-text-scam/): A UPS delivery text scam asks for a small fee to release or redeliver a parcel. UPS says it does not request payment that way. Check tracking safely instead.
+- [IRS Text Scam: The Refund Text Is Never From the IRS](https://blog.kluzar.com/irs-text-scam/): An IRS text scam promises a tax refund or threatens a final notice if you tap a link. The IRS says it never starts contact by text. Check your refund safely.
+- [Microsoft Refund Scam Popup: Never Call That Number](https://blog.kluzar.com/microsoft-refund-scam-popup/): A Microsoft refund scam popup locks your screen and tells you to call for a refund. Microsoft says its warnings never include a phone number. Close it now.
+- [Canva Free Plan Limits: 20 AI Uses, Then a Hard Wall](https://blog.kluzar.com/canva-free-plan-limits/): Canva free plan limits explained: up to 20 Standard or Premium AI uses a month, no Ultra AI, 5GB storage, watermarked Pro content, and Pro at $18 a month.
+- [Notion AI Free Plan Limits: A Trial, Not a Real Tier](https://blog.kluzar.com/notion-ai-free-plan-limits/): Notion AI free plan limits explained: a limited trial that never refills, 5,000 blocks solo or 1,000 with a team, 512MB storage, and full AI on Business.
+- [Replit Free Plan Limits: Closed to New Builders Now](https://blog.kluzar.com/replit-free-plan-limits/): Replit free plan limits explained: Starter closed to new builders in November 2026, a 3-day Core trial instead, one 30-day app for existing Starter users.
+- [Get Subdomains: Every Way to List Names Under a Domain](https://blog.kluzar.com/get-subdomains/): To get subdomains of a domain you own, export the DNS zone first, then merge certificate logs and passive DNS. Here is each method, its blind spot and order.
+- [Subdomain Scanner: Passive vs Active, Done Safely Now](https://blog.kluzar.com/subdomain-scanner/): A subdomain scanner can read public records passively or guess names actively. Learn what each mode touches, rate limits, authorisation and reading results.
+- [Chmod Calculator: 755, 644 and 600 Explained Simply](https://blog.kluzar.com/chmod-calculator/): Use a chmod calculator to turn rwx boxes into 755, 644 or 600 before you run the command. Octal, symbolic, special bits and the modes that break SSH, explained.
+
 ## Articles
 
 - [Avengers Doomsday Post-Credits Scene: Who Sees It?](https://blog.kluzar.com/avengers-doomsday-post-credits-scene-infinity-vision/): Avengers Doomsday has one post-credits scene, but Disney limits it to Infinity Vision screenings. Here is what standard tickets miss and how to check yours. (Trending, 2026-12-18, by Zain Naveed)
